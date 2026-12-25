@@ -1,0 +1,468 @@
+{
+ "format": 1,
+ "pack": 1,
+ "instruments": {
+  "baby grand": [
+   {
+    "say": "Baby grand",
+    "version": "0be61eaa145faef6",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "baby-grand.instrument",
+    "size": 40884,
+    "sha256": "fd5a6ec465a8605e6d57c0cca0e46275d6a818e70f1ae83d31b40bf37cc28915"
+   }
+  ],
+  "basses": [
+   {
+    "say": "Double basses",
+    "version": "d8f5b8ed62ccbd6c",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "basses.instrument",
+    "size": 60231,
+    "sha256": "c0feb074dba507c658cd03b6dd17ea82a78d7ec17e352de3861256421684539c"
+   }
+  ],
+  "bassoon": [
+   {
+    "say": "Bassoon",
+    "version": "50a560d037b28e2f",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "bassoon.instrument",
+    "size": 46938,
+    "sha256": "f2b601cbb15afb7907ceaaa64fe08f4a484a5fe8ef2cfa6f4cf417b68990a568"
+   }
+  ],
+  "celesta": [
+   {
+    "say": "Celesta",
+    "version": "2073b49152b064fd",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "celesta.instrument",
+    "size": 33622,
+    "sha256": "9c4c5d1a7e9f75add9b6572f746a2c45b47a361b5dd7dd312074b80a9d420efe"
+   }
+  ],
+  "cellos": [
+   {
+    "say": "Cellos",
+    "version": "3212205cb75cea2b",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "cellos.instrument",
+    "size": 57558,
+    "sha256": "ff1347bae813a0675640753b505c0aee9734f9e766b793a148b14bdcc6042582"
+   }
+  ],
+  "clarinet": [
+   {
+    "say": "Clarinet",
+    "version": "f8a845bc98b01b71",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "clarinet.instrument",
+    "size": 45895,
+    "sha256": "e5a5672f2bb7d92bfcf3ddf472d024e79300077947be2af13603060bce180b5b"
+   }
+  ],
+  "classical guitar": [
+   {
+    "say": "Guitar (nylon strings)",
+    "version": "203dca9822c15e92",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "classical-guitar.instrument",
+    "size": 34242,
+    "sha256": "8b42202d889326b1fe3d63f4475b936545348128d0fcf5a6d6fcff2c73b9ce6c"
+   }
+  ],
+  "concert grand": [
+   {
+    "say": "Concert grand",
+    "version": "ebe98f3bf3e8b573",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "concert-grand.instrument",
+    "size": 43708,
+    "sha256": "a6e21d52795c043dffd95f9f3555bf0b4b27852fafe2cc20f8241e1ce7fdae79"
+   }
+  ],
+  "cornet": [
+   {
+    "say": "Cornet",
+    "version": "57d4336bfeda536f",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "cornet.instrument",
+    "size": 69431,
+    "sha256": "1e9df785ab79eb4eb88cccd26a925050e5b5e0c9c7962ac87265b01c2228d6e7"
+   }
+  ],
+  "crash cymbals": [
+   {
+    "say": "Crash cymbals",
+    "version": "7f27b0e55536f96a",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "crash-cymbals.instrument",
+    "size": 37956,
+    "sha256": "8647335ba762ee1a77b2b32b591cede24c070728ab0c35b929b671d2132a58ac"
+   }
+  ],
+  "cymbal": [
+   {
+    "say": "Cymbal",
+    "version": "6de775493d547cd1",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "cymbal.instrument",
+    "size": 41353,
+    "sha256": "00a659697d7dfc396bf4c140beda5b1c1832ed2c0d79aa960467ce5701141f46"
+   }
+  ],
+  "drum": [
+   {
+    "say": "Drum",
+    "version": "132cb867b02da5ab",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "drum.instrument",
+    "size": 33623,
+    "sha256": "4da35db52b029da8e63f61294aea4579288f9c6840da1aa26a000c90e40dacf5"
+   }
+  ],
+  "euphonium": [
+   {
+    "say": "Euphonium",
+    "version": "7272e4211ed85c5c",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "euphonium.instrument",
+    "size": 46344,
+    "sha256": "5be4499a3c7a1f43e8839964b98aa83d0a74197710281bdac5dc6ac612b47af6"
+   }
+  ],
+  "felt piano": [
+   {
+    "say": "Felt piano",
+    "version": "e926ecbdcfc8da1d",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "felt-piano.instrument",
+    "size": 37116,
+    "sha256": "c6f8cf94f1747880949d9fa685ca3190a4a785196804394daed32b39a2a2f3d2"
+   }
+  ],
+  "finger cymbals": [
+   {
+    "say": "Finger cymbals",
+    "version": "79748e5186d67fc6",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "finger-cymbals.instrument",
+    "size": 33772,
+    "sha256": "f8b8411efe670af1b74d9e607ef12d8788250e5ee915dc70f2fafa9275c0b701"
+   }
+  ],
+  "flugelhorn": [
+   {
+    "say": "Flugelhorn",
+    "version": "a0c4ee3270172884",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "flugelhorn.instrument",
+    "size": 46006,
+    "sha256": "dc4da47eaa646b24842dbf8d17e86d31171a9dff86d33baa997eba1c31dfbf3e"
+   }
+  ],
+  "flute": [
+   {
+    "say": "Flute",
+    "version": "cad7c6251229cb03",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "flute.instrument",
+    "size": 43524,
+    "sha256": "ed4615cb085a125587237fd5f51cc9ab0fbfd83162e0b827f8662b6dfdbc0038"
+   }
+  ],
+  "glockenspiel": [
+   {
+    "say": "Glockenspiel",
+    "version": "ed4e8099904eb44e",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "glockenspiel.instrument",
+    "size": 34500,
+    "sha256": "60408c4d39a6a3021a15ef07c755a782516a3ba82bcb0e3254f6cad2260ae024"
+   }
+  ],
+  "grand piano": [
+   {
+    "say": "Grand piano",
+    "version": "ddfe5b4803e13f05",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "grand-piano.instrument",
+    "size": 43705,
+    "sha256": "2e9fed504d14d5c9cf04d4f78f58dfcb52ce6cef2847a90af0b1d4edefaa5fb0"
+   }
+  ],
+  "guitar": [
+   {
+    "say": "Guitar (steel strings)",
+    "version": "8163f1898c146d54",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "guitar.instrument",
+    "size": 34229,
+    "sha256": "ce78d4e395f7086d244aec4fdd8b1319b8ba2fe845cc6dabc340910a33fd8a30"
+   }
+  ],
+  "harp": [
+   {
+    "say": "Harp",
+    "version": "2840bfae80026f77",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "harp.instrument",
+    "size": 51343,
+    "sha256": "b7b5dad5d7b0109ee3773de0172c1cd406dca29e60e5f5492adac6c28e43cd2f"
+   }
+  ],
+  "hi-hat": [
+   {
+    "say": "Hi-hat",
+    "version": "0a3d82adcfc30bcc",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "hi-hat.instrument",
+    "size": 39788,
+    "sha256": "a26e734b10f1e7ca822dff9fe99936d6ffa3e3dd7791a49e079c49ded60e3444"
+   }
+  ],
+  "horn": [
+   {
+    "say": "Horn",
+    "version": "1d9c07c5affe93e1",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "horn.instrument",
+    "size": 46263,
+    "sha256": "757e93c22de061a60d9b2d8cb68dbff0a860393c42976161ab8ef3355389ce12"
+   }
+  ],
+  "oboe": [
+   {
+    "say": "Oboe",
+    "version": "08d5df66706aa5fb",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "oboe.instrument",
+    "size": 45678,
+    "sha256": "525d83eebae6ea5c55379f50498744e800557b25ab71e20c8df6c60d58345676"
+   }
+  ],
+  "piccolo": [
+   {
+    "say": "Piccolo",
+    "version": "351170161548474b",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "piccolo.instrument",
+    "size": 37578,
+    "sha256": "33b48aa461ff0ac3e68214e1a25e3e420061c5e583600fcf2831595ed7671c0b"
+   }
+  ],
+  "ride cymbal": [
+   {
+    "say": "Ride cymbal",
+    "version": "a17f6f4a7b9ca026",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "ride-cymbal.instrument",
+    "size": 36370,
+    "sha256": "ec006f36737ac11b7965f4a5c6e00efcb4a03480f68b526b27b63ddc65b32875"
+   }
+  ],
+  "shaker": [
+   {
+    "say": "Shaker",
+    "version": "4b5e418659001f49",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "shaker.instrument",
+    "size": 33625,
+    "sha256": "9697d25c0ca42cc6e642471edf812d9e270006bbea7b1326be65900855e01b34"
+   }
+  ],
+  "sizzle cymbal": [
+   {
+    "say": "Sizzle cymbal",
+    "version": "3b85346766df6da1",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "sizzle-cymbal.instrument",
+    "size": 35066,
+    "sha256": "1924df276b0c8035b059b6206b179f5755912c3c7b17bf1a91fa15a51ed97804"
+   }
+  ],
+  "snare drum": [
+   {
+    "say": "Snare drum",
+    "version": "853bb8a58a5f40b5",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "snare-drum.instrument",
+    "size": 33640,
+    "sha256": "aa03ec72bfbc0199756465a88553d00aa006516b81a3845bcef53227f9a1f776"
+   }
+  ],
+  "splash cymbal": [
+   {
+    "say": "Splash cymbal",
+    "version": "d703db2b227cbfd3",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "splash-cymbal.instrument",
+    "size": 35111,
+    "sha256": "5b356c1008065cec7d8328bcdfff2bb5ecfa04f1940943faa8677b57bd8280f0"
+   }
+  ],
+  "strings": [
+   {
+    "say": "Strings",
+    "version": "4a2dba7aa179ae8c",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "strings.instrument",
+    "size": 124935,
+    "sha256": "ec0e990d59942b841ca43e59b10ecb89a9ef31be37aa3127489b3b19956927b2"
+   }
+  ],
+  "tam-tam": [
+   {
+    "say": "Tam-tam",
+    "version": "ad99d526479bfbce",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "tam-tam.instrument",
+    "size": 37339,
+    "sha256": "c63bc68b05f0f0a623c5970c2c4af1e466bb84fe4efee8961f8551754e1ffcca"
+   }
+  ],
+  "timpani": [
+   {
+    "say": "Timpani",
+    "version": "6375d80b58900095",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "timpani.instrument",
+    "size": 33633,
+    "sha256": "ba2568cd9a7daa5ce83fbc0ae11186a81766cc39b42c28b050aeba92bc8d71cc"
+   }
+  ],
+  "triangle": [
+   {
+    "say": "Triangle",
+    "version": "86475334e1b2a38e",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "triangle.instrument",
+    "size": 33791,
+    "sha256": "a6a55c4b530ab182fc1a6883518d6b5d40bf725718040f1d67c730e357560ada"
+   }
+  ],
+  "trombone": [
+   {
+    "say": "Trombone",
+    "version": "6208806116ef0be9",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "trombone.instrument",
+    "size": 81517,
+    "sha256": "fdf5e123737b630afcfc57569c573715ea89af6378556903d55b4c446e5aefa1"
+   }
+  ],
+  "trumpet": [
+   {
+    "say": "Trumpet",
+    "version": "70899549b45d22aa",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "trumpet.instrument",
+    "size": 69434,
+    "sha256": "9fe632cb993fad74d5c40796e387bd9518fb808e67178b254f731185236f4fc7"
+   }
+  ],
+  "tuba": [
+   {
+    "say": "Tuba",
+    "version": "63cd29381e796da4",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "tuba.instrument",
+    "size": 46085,
+    "sha256": "a365ef0308d6eeac1947760d0ccdb5786f917618734f079fbdfea786a34dd8f4"
+   }
+  ],
+  "upright piano": [
+   {
+    "say": "Upright piano",
+    "version": "5fa4138e5e4f60bf",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "upright-piano.instrument",
+    "size": 43986,
+    "sha256": "dee3a541cd4e4a59e019e8fa9a3b8c6df42209cb3149871f369e47afbd9bebc7"
+   }
+  ],
+  "violas": [
+   {
+    "say": "Violas",
+    "version": "9f91d4c27db5dcc4",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "violas.instrument",
+    "size": 55358,
+    "sha256": "8d3c96e1840a240df21a86d8bef0789ad837366bc23dec30307c3a7106d6fbcc"
+   }
+  ],
+  "violin": [
+   {
+    "say": "Solo violin",
+    "version": "277678759ae66f84",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "violin.instrument",
+    "size": 54815,
+    "sha256": "ed2e702c0fa1f8ab7eaa74a1fe023cb1a18463023bf58274941dbf7adff7849d"
+   }
+  ],
+  "violins": [
+   {
+    "say": "Violins",
+    "version": "15e82063473f54d8",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "violins.instrument",
+    "size": 53669,
+    "sha256": "0672e7e5a80e8a76cba0457fc8e27dd190e7d589bccd0886c1732f637e714bad"
+   }
+  ],
+  "woodblock": [
+   {
+    "say": "Wood block",
+    "version": "a2066eada1375a2a",
+    "tag": "instruments-1",
+    "date": "2026-12-25",
+    "file": "woodblock.instrument",
+    "size": 33631,
+    "sha256": "06be9ad9f12b589daf08f794d6fefe2ba1deb73c88150910fb4175cbf6e0e948"
+   }
+  ]
+ }
+}

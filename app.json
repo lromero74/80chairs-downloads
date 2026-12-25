@@ -1,0 +1,38 @@
+{
+ "format": 1,
+ "versions": [
+  {
+   "version": "1.1.0",
+   "date": "2026-12-25",
+   "needs": 45,
+   "notes": "The first version that updates itself. Every part shows which version of its instrument plays, each score can use the latest instruments or the ones it was saved with, and the list of scores shows how long each one is.",
+   "code": {
+    "file": "score-player-code-1.1.0.zip",
+    "size": 12659952,
+    "sha256": "4e88b3ee354b312047048ba6cbba0635f570af4de548f032bb14953764644387"
+   },
+   "whole": {
+    "Linux": {
+     "file": "Score-Player-1.1.0-Linux.zip",
+     "size": 136130727,
+     "sha256": "f54ee106a7278a494cc4908f47780c17fc8b8da19f15c41f9fbbfff007a533bf"
+    },
+    "Mac-Apple-chip": {
+     "file": "Score-Player-1.1.0-Mac-Apple-chip.zip",
+     "size": 132776326,
+     "sha256": "f879fbc58d81078376d7551d0a985de981f7dfae049ba9166c976be42a3d1413"
+    },
+    "Mac-Intel-chip": {
+     "file": "Score-Player-1.1.0-Mac-Intel-chip.zip",
+     "size": 138729537,
+     "sha256": "2d117a7c2161c56b07ea8831eeb90f40faab058f096b85a5b44555374b7ac2b1"
+    },
+    "Windows": {
+     "file": "Score-Player-1.1.0-Windows.zip",
+     "size": 160094820,
+     "sha256": "a558fb2ac4936b4a0ee99bddb2c7d203e903392d0256109bb59d9d8ca4baf135"
+    }
+   }
+  }
+ ]
+}
