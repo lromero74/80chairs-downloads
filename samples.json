@@ -65,6 +65,56 @@
    },
    "needs": "1.2.0",
    "older": []
+  },
+  {
+   "id": "a-lantern-in-every-window",
+   "version": 1,
+   "date": "2026-12-25",
+   "news": "The first version.",
+   "title": "A Lantern in Every Window",
+   "by": "Music by Claude, directed by Louis Romero",
+   "copyright": "© 2026 Louis Romero. All rights reserved.",
+   "length": 619.9,
+   "file": "a-lantern-in-every-window-v1.score",
+   "size": 177859,
+   "sha256": "d9c94c825909a960c8835744a9e6fcf90374c20d665cca8ba94f111e63ee8b97",
+   "program": {
+    "text": [
+     "Merry Christmas, and thank you for listening.",
+     "It is Christmas Eve, and snow has just begun to fall on a small valley. One lantern is lit in one window. A clarinet plays its tune. Then an oboe takes it, then the cellos, and the light goes on from house to house.",
+     "There is a waltz for the snow and a dance in the square. Then the dancing stops, because one window is still dark. A cello sits there alone. It tries the lantern tune, but it can't quite reach the high note. A violin comes to the door and plays it the way it should go.",
+     "Listen for how that tune begins: two small steps, and then a big reach upward. Each time, it reaches out a hand. By the end the whole orchestra is reaching together, and a second tune in the brass turns out to fit right on top of the first.",
+     "Every tune here is new, and no carol is quoted. Nothing in it is a recording either. Every instrument is made of code and plays the score on your own computer, so you can open it up, see who has the melody, change a note, and hear what your change does."
+    ],
+    "pictures": [
+     {
+      "caption": "The valley, with almost every window lit.",
+      "file": "a-lantern-in-every-window-v1-1.jpg",
+      "size": 71514,
+      "sha256": "8772a6da9cda4a31d924bb602b50f4a5b0ca2eb74d68426704caa26fa2624e4f"
+     }
+    ],
+    "credits": [
+     [
+      "Music",
+      "Claude (Anthropic)"
+     ],
+     [
+      "Directed by",
+      "Louis Romero"
+     ],
+     [
+      "Instruments",
+      "Built in code by Claude, chosen by ear by Louis Romero"
+     ],
+     [
+      "Instruments measured from",
+      "VSCO 2 Community Edition (Versilian Studios and Ivy Audio), Salamander Grand Piano (Alexander Holm, CC BY 3.0) and other free recordings. None of them is in the sound."
+     ]
+    ]
+   },
+   "needs": "1.3.0",
+   "older": []
   }
  ]
 }

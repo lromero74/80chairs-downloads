@@ -1,12 +1,14 @@
 # Score Player
 
-Welcome! Score Player opens a music score, shows you the notes, and plays them with a whole orchestra. You can follow every player, turn them up or down, change a note, and hear what your change does. Everything you change is kept, so you can always go back.
+Welcome! Score Player opens a music score, shows you the notes, and plays them with a whole orchestra. You can follow every player, turn them up or down, change a note, and hear what your change does. Everything you change is kept, so you can always go back. You can also write a score of your own, and print the whole score or a part for each player.
 
 The orchestra is the unusual part. **Nothing in it is a recording.** Every flute, trumpet, piano and violin is made of code and plays on your own computer.
 
 ## Try it with a real score
 
 Choose **Sample scores** in the app. The first one is the whole score of *The Moon Has the Hiccups*, a children's film that is still being made: 89 pieces, twelve minutes, with notes on every piece of the first five scenes. Follow along, look inside, and see how a hiccup keeps stealing the last note of a lullaby.
+
+The second one is *A Lantern in Every Window*, a ten-minute Christmas piece for full orchestra. One lantern is lit in one window, and its tune goes on from house to house. Give the orchestra a few minutes to get ready the first time: it has a lot to play.
 
 ## Get it
 
@@ -42,4 +44,4 @@ We hope you enjoy it. Thank you for giving it a try.
 
 The instruments were measured from free recordings, with thanks to VSCO 2 Community Edition (Versilian Studios and Ivy Audio) and the Salamander Grand Piano (Alexander Holm, CC BY 3.0). None of them is in the sound.
 
-© 2026 Louis Romero. All rights reserved. The open source parts inside the app are listed in NOTICES.txt.
+A Romero Tech Solutions project. © 2026 Romero Tech Solutions. All rights reserved. Each sample score says whose it is. The open source parts inside the app are listed in NOTICES.txt.

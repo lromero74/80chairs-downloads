@@ -2,6 +2,39 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.3.0",
+   "date": "2026-12-25",
+   "needs": 45,
+   "notes": "See as little or as much as you like, with Simple, Standard and Full. Write your own scores in Compose, with repeats, fermatas and more. Print a score or a part for each player, or save a PDF. Find your scores as cards, look anything up in Help, and get samples from the first window. Marks on the page no longer run into each other, and percussion is written the usual way.",
+   "code": {
+    "file": "score-player-code-1.3.0.zip",
+    "size": 13247892,
+    "sha256": "b447b3c4936f8575481a6c13f04f9dba982f8339a398cd9d31f0c0c4282c8b5e"
+   },
+   "whole": {
+    "Linux": {
+     "file": "Score-Player-1.3.0-Linux.zip",
+     "size": 136911880,
+     "sha256": "2673b9fb0f2bba3a3e3723bf7c42afa8c632caeaef07d009e05d6e3e122f74ac"
+    },
+    "Mac-Apple-chip": {
+     "file": "Score-Player-1.3.0-Mac-Apple-chip.zip",
+     "size": 133558759,
+     "sha256": "f73fc6f5a45c8d0cf43363542bb349f77f02565595de88a4a62db45d526484bd"
+    },
+    "Mac-Intel-chip": {
+     "file": "Score-Player-1.3.0-Mac-Intel-chip.zip",
+     "size": 139511966,
+     "sha256": "8c00ead1265b6f7537d1ab5dd4cc69c8d68e99da6d2d08178056c416a01f8966"
+    },
+    "Windows": {
+     "file": "Score-Player-1.3.0-Windows.zip",
+     "size": 160875987,
+     "sha256": "efd6a1489dd3f89f94eb9a66e4b442c6a2160a2050ec7f40e05ac46f14a6ea57"
+    }
+   }
+  },
+  {
    "version": "1.2.0",
    "date": "2026-12-25",
    "needs": 45,
