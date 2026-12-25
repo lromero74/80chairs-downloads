@@ -1,8 +1,16 @@
-# Score Player: downloads
+# Score Player
 
-Score Player opens music scores (MusicXML, MIDI and its own format), draws them, and plays them with an orchestra whose instruments are made from code. You can edit scores in it, and every change is kept in a history.
+Welcome! Score Player opens a music score, shows you the notes, and plays them with a whole orchestra. You can follow every player, turn them up or down, change a note, and hear what your change does. Everything you change is kept, so you can always go back.
 
-**Get it:** open [the latest release](https://github.com/lromero74/score-player-downloads/releases/latest) and download the file for your computer.
+The orchestra is the unusual part. **Nothing in it is a recording.** Every flute, trumpet, piano and violin is made of code and plays on your own computer.
+
+## Try it with a real score
+
+Choose **Sample scores** in the app. The first one is the whole score of *The Moon Has the Hiccups*, a children's film that is still being made: 89 pieces, twelve minutes, with notes on every piece of the first five scenes. Follow along, look inside, and see how a hiccup keeps stealing the last note of a lullaby.
+
+## Get it
+
+Open [the latest release](https://github.com/lromero74/score-player-downloads/releases/latest) and download the file for your computer.
 
 | Computer | File |
 |---|---|
@@ -11,16 +19,27 @@ Score Player opens music scores (MusicXML, MIDI and its own format), draws them,
 | Windows 10 or later | `Score-Player-…-Windows.zip` |
 | Linux | `Score-Player-…-Linux.zip` |
 
-**The first time you open it:** the application is not signed with a paid certificate, so the computer asks.
+**The first time you open it,** your computer will ask if you're sure, because the app isn't signed with a paid certificate.
 
-- Mac: unzip it, move Score Player to Applications and open it. When the Mac refuses, open System Settings, Privacy & Security, scroll down and choose Open Anyway.
-- Windows: unzip it and open Score Player.exe. When the blue window comes, choose More info, then Run anyway.
+- **Mac:** unzip it, move Score Player to Applications and open it. When the Mac refuses, open System Settings, Privacy & Security, scroll down and choose Open Anyway.
+- **Windows:** unzip it and open Score Player.exe. When the blue window comes, choose More info, then Run anyway.
 
-**Updates:** the application looks here by itself and offers new versions and better instruments. Nothing is installed until you say yes.
+After that it looks here for new versions, better instruments and new samples. Nothing is installed until you say yes.
 
-This place holds only what the application downloads:
+## Made with AI, and with a lot of care
 
-- Releases named `app-…` are versions of the application, listed in `app.json`.
-- Releases named `instruments-…` are packs of instruments, listed in `instruments.json`. Each instrument is a file of its own, and old ones stay, so a score can be played again exactly as it was saved.
+We'd like to be open about how this is made. Louis Romero had the idea for the player and its orchestra, listens to the instruments, and decides what is good enough. Claude, an AI made by Anthropic, writes the code.
 
-All rights reserved. The open source parts inside are listed in NOTICES.txt in the application.
+It isn't one prompt and done. Instruments were measured against real ones, built, listened to, and sent back. The pianos sounded plucked, so they were built again. The trumpets slid from note to note, so they were built again. The flute had too much breath in it. Better instruments keep coming, and your scores will sound better with them.
+
+We hope you enjoy it. Thank you for giving it a try.
+
+## What is in this place
+
+- Releases named `app-…` are versions of the app, listed in `app.json`.
+- Releases named `instruments-…` are packs of instruments, listed in `instruments.json`. Old ones stay, so a score can be played again exactly as it was saved.
+- The sample scores are in `samples`, listed in `samples.json`. Each one says whose it is.
+
+The instruments were measured from free recordings, with thanks to VSCO 2 Community Edition (Versilian Studios and Ivy Audio) and the Salamander Grand Piano (Alexander Holm, CC BY 3.0). None of them is in the sound.
+
+© 2026 Louis Romero. All rights reserved. The open source parts inside the app are listed in NOTICES.txt.

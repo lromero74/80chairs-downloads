@@ -1,0 +1,70 @@
+{
+ "format": 1,
+ "samples": [
+  {
+   "id": "the-moon-has-the-hiccups",
+   "version": 1,
+   "date": "2026-12-25",
+   "news": "The first version.",
+   "title": "The Moon Has the Hiccups, the whole score",
+   "by": "Fourth sketch, in 89 pieces. Music for a film directed by Louis Romero.",
+   "copyright": "© 2026 Louis Romero. All rights reserved.",
+   "length": 721.2,
+   "file": "the-moon-has-the-hiccups-v1.score",
+   "size": 346676,
+   "sha256": "6552cf9dd424b109039d962c3f6832c9d2c68805d923ec2dd015e565e5348e8f",
+   "program": {
+    "text": [
+     "Welcome, and thank you for listening. This is the music for a children's film that is still being made. It is about Pip, a small rabbit who sets out at bedtime to cure the moon's hiccups.",
+     "Every note is here for you to see. Nothing was recorded: the pianos, the trumpets and the strings are made of code, and they play the score on your own computer. So you can look inside it, change it, and hear what your change does.",
+     "The film is made with AI, and we'd like to be open about what that means. ChatGPT thought up the story and wrote the screenplay. Claude wrote the music and built the instruments. Louis Romero directs. Lou chose the main tune out of three, sent instruments back when they sounded wrong, and decided when they were good enough to keep.",
+     "That took many rounds. The pianos sounded plucked, so they were built again. The trumpets slid from note to note, so they were built again too. This is the fourth version of the score, and it is still a sketch.",
+     "Two things to listen for: the moon has two lonely notes that sag and stop, and a hiccup keeps taking away the last note of the lullaby. See if you can hear when it finally comes home.",
+     "A lot of care goes into this little film. We hope you can hear it, and that you'll want to see the rest. The notes below tell the story of the first five scenes. How it ends, we'll leave for the film."
+    ],
+    "pictures": [
+     {
+      "caption": "The moon, just before the first hiccup. From Scene 1, in progress.",
+      "file": "the-moon-has-the-hiccups-v1-1.jpg",
+      "size": 52968,
+      "sha256": "15f635af97adbcd6d50c4892200589a6cffa3e0dba14474692ba4d8022db6e31"
+     },
+     {
+      "caption": "Pip says goodnight to a potato. From Scene 1, in progress.",
+      "file": "the-moon-has-the-hiccups-v1-2.jpg",
+      "size": 85545,
+      "sha256": "ff4c41ea115a1f0762ce9f4a95bd5f1b4b235cd7499bfdc863c843099a82f716"
+     }
+    ],
+    "credits": [
+     [
+      "Film directed by",
+      "Louis Romero"
+     ],
+     [
+      "Music and instruments",
+      "Claude (Anthropic)"
+     ],
+     [
+      "Story and screenplay",
+      "ChatGPT (OpenAI)"
+     ],
+     [
+      "Character design",
+      "Codex and ChatGPT image generation (OpenAI)"
+     ],
+     [
+      "Pictures",
+      "Muse (Meta), from the film's own designs"
+     ],
+     [
+      "Instruments measured from",
+      "VSCO 2 Community Edition (Versilian Studios and Ivy Audio), Salamander Grand Piano (Alexander Holm, CC BY 3.0) and other free recordings. None of them is in the sound."
+     ]
+    ]
+   },
+   "needs": "1.2.0",
+   "older": []
+  }
+ ]
+}

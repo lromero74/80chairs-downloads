@@ -2,6 +2,39 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.2.0",
+   "date": "2026-12-25",
+   "needs": 45,
+   "notes": "Sample scores to download, with notes and pictures beside the music. Scores in many pieces play straight through. If your computer called the application Score Player 2, it offers to put the name right.",
+   "code": {
+    "file": "score-player-code-1.2.0.zip",
+    "size": 12666937,
+    "sha256": "3c254a423777ded78bbf7750cb25a83072733ba0d40d26007a8952144e8e4baa"
+   },
+   "whole": {
+    "Linux": {
+     "file": "Score-Player-1.2.0-Linux.zip",
+     "size": 136329482,
+     "sha256": "95cd3884cb74aafa8f5fdc57fd7f3ad9b6c05a75a0140e4c73205a8dadc00c59"
+    },
+    "Mac-Apple-chip": {
+     "file": "Score-Player-1.2.0-Mac-Apple-chip.zip",
+     "size": 132975286,
+     "sha256": "8effd892a1fb3f1855b515e4ad635d589d80a380d13856780636612ef1587c57"
+    },
+    "Mac-Intel-chip": {
+     "file": "Score-Player-1.2.0-Mac-Intel-chip.zip",
+     "size": 138928490,
+     "sha256": "71cf4970e750ce5c52d639657d3d9bd59a760a7dc5b65429fd6573cbd32d5a0b"
+    },
+    "Windows": {
+     "file": "Score-Player-1.2.0-Windows.zip",
+     "size": 160293577,
+     "sha256": "8c0ab7392bbe9ae72a48611530d31ab6fc50071e06a988da3743225aa279703e"
+    }
+   }
+  },
+  {
    "version": "1.1.0",
    "date": "2026-12-25",
    "needs": 45,
