@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>80Chairs, a whole orchestra made of code</title>
+<meta name="claude:search" content="Welcome page of 80Chairs, a free app for Mac, Windows and Linux that opens a music score, shows the notes and plays them with an orchestra made of code. Visitors see a 3D concert hall of 80 chairs, click a chair to hear its instrument, play a minute of music, look at pictures of the app and download it for their computer.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Open a music score, see the notes, and hear them played by a whole orchestra that is made of code. Free for Mac, Windows and Linux.">
+<meta name="theme-color" content="#171a40">
+<link rel="canonical" href="https://80chairs.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="80Chairs">
+<meta property="og:url" content="https://80chairs.com/">
+<meta property="og:title" content="80Chairs, a whole orchestra made of code">
+<meta property="og:description" content="Open a music score, see the notes, and hear every chair play. Free for Mac, Windows and Linux.">
+<meta property="og:image" content="https://80chairs.com/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A dark concert stage seen from above. Eighty lit chairs stand in a half circle, and the golden aisle between them is a musical note.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preload" href="fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to the text</a>
+
+<header>
+  <a class="name" href="#top"><img src="img/icon.svg" alt="" width="40" height="40">80Chairs</a>
+  <nav aria-label="On this page"><a href="#app">The app</a><a href="#made">How it's made</a><a href="#scores">Scores</a><a class="get" href="#download">Download</a></nav>
+</header>
+
+<main id="top">
+  <div class="hall">
+    <div class="view"><picture><source media="(max-width: 820px)" srcset="img/hall-tall.webp"><img src="img/hall-wide.webp" alt="" fetchpriority="high"></picture><canvas id="hall" aria-hidden="true"></canvas></div>
+    <p id="tip" aria-hidden="true" hidden></p>
+
+    <section class="first">
+      <div>
+        <h1>A whole orchestra, made of code</h1>
+        <p>80Chairs opens a music score, shows you the notes, and plays them with every chair filled. Follow any player, change a note, or write something of your own.</p>
+        <div class="do">
+          <a class="button" id="get" href="#download">Download 80Chairs</a>
+          <a class="button quiet" href="#listen">Hear it first</a>
+        </div>
+        <p class="small" id="get-note">Free for Mac, Windows and Linux.</p>
+      </div>
+    </section>
+
+    <section class="second" id="listen" aria-labelledby="listen-title">
+      <div>
+        <h2 id="listen-title">Now fill the chairs</h2>
+        <p>Press play for a minute of <i>A Lantern in Every Window</i>, a Christmas piece you can open in the app. Each chair lights up when its instrument plays.</p>
+        <div class="do">
+          <button class="button" id="play" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="go" d="M7 4v16l13-8z"/><path class="no" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><span>Play the orchestra</span></button>
+          <span class="bar" aria-hidden="true"><i id="done"></i></span>
+        </div>
+        <p id="chair-say">Or choose any chair to hear who sits there. Each one has a few notes ready.</p>
+        <div class="who"><label for="who">Choose a player</label><select id="who"><option value="">34 instruments to try</option></select></div>
+        <p class="small" id="heard" role="status"></p>
+      </div>
+    </section>
+  </div>
+
+  <section class="app" id="app">
+    <div class="wide">
+      <div class="intro">
+        <h2>Open a score and see who plays what</h2>
+        <p>Every player has a name, an instrument and a staff. Turn someone up, let someone play alone, or watch the notes go by while the orchestra plays. It opens MusicXML and MIDI, so it reads scores from other music programs.</p>
+      </div>
+      <figure><img src="img/app-play.webp" width="2000" height="1250" loading="lazy" alt="80Chairs playing A Lantern in Every Window: the list of players on the left, their staves on the right, and a map of all 53 parts below."><figcaption>All 53 parts of <i>A Lantern in Every Window</i></figcaption></figure>
+      <ul class="three">
+        <li><h3>As much as you like</h3><p>Simple shows who is playing. Standard adds the notes. Full gives you every control.</p></li>
+        <li><h3>Every change is kept</h3><p>Change a note and hear what it does. Any earlier version is there to go back to.</p></li>
+        <li><h3>On your own computer</h3><p>The orchestra plays right there on your machine. Your scores stay in a folder of yours.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="paper">
+    <div class="wide pair">
+      <figure><img src="img/app-compose.webp" width="2000" height="1267" loading="lazy" alt="Compose in 80Chairs: buttons for note lengths and loudness, six staves, and piano keys below."></figure>
+      <div>
+        <h2>Write something of your own</h2>
+        <p>Start from a blank page. Type the notes, click them on the staff, or play them on the piano keys. Nearly all standard notation is there, lyrics too, and the orchestra plays each mark the way it reads.</p>
+      </div>
+    </div>
+    <div class="wide pair turned">
+      <figure><img src="img/app-print.webp" width="2000" height="1250" loading="lazy" alt="The print window of 80Chairs with pages of sheet music."></figure>
+      <div>
+        <h2>Put it on the music stand</h2>
+        <p>Print the whole score, or a part for each player, laid out like real sheet music. Or save it as a PDF and send it to a friend who plays.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="made" id="made">
+    <div class="wide">
+      <div>
+        <h2>Nothing in it is a recording</h2>
+        <p>Every flute, trumpet, piano and violin is made of code. Each one was measured against the real instrument, built, listened to, and sent back until it sounded right.</p>
+        <p>We make 80Chairs with AI, and we're happy to say so. Louis Romero had the idea, listens to the instruments, and decides what is good enough. Claude, an AI made by Anthropic, writes the code.</p>
+        <p>It isn't one prompt and done. It has taken a lot of time and a lot of care, and we hope you can hear it.</p>
+      </div>
+      <dl>
+        <dt>The pianos</dt><dd>sounded plucked, so they were built again.</dd>
+        <dt>The trumpets</dt><dd>slid from note to note, so they were built again.</dd>
+        <dt>The flute</dt><dd>had too much breath in it. Sent back.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="scores" id="scores">
+    <div class="wide">
+      <div class="intro"><h2>Three scores are waiting for you</h2><p>Choose <b>Sample scores</b> in the app. They open like any other score, so look inside, change things, and see who has the tune.</p></div>
+      <div class="trio">
+        <article><img src="img/lantern.webp" width="1280" height="720" loading="lazy" alt="A snowy valley at night with lights in almost every window."><h3>A Lantern in Every Window</h3><p>One lantern is lit in one window, and its tune goes on from house to house. Ten minutes for full orchestra.</p></article>
+        <article><img src="img/moon.webp" width="1280" height="720" loading="lazy" alt="A round, smiling moon with rosy cheeks in a starry sky, and a shooting star."><h3>The Moon Has the Hiccups</h3><p>The music of a children's film we're still making, about a small rabbit who sets out at bedtime to cure the moon's hiccups. Twelve minutes in 89 little pieces.</p></article>
+        <article><img src="img/hour.webp" width="1280" height="720" loading="lazy" alt="A thatched cottage with lit windows in a garden at night, with fireflies and a sleeping moon."><h3>An Hour With the Moon</h3><p>35 pieces that grew out of the film's music, where every little tune gets time to finish what it wanted to say. Play it with the lights low, or pick one before bed.</p></article>
+      </div>
+      <p class="small">The first time you open the Lantern, the orchestra needs a while to get ready. You can listen to a rough version until then.</p>
+    </div>
+  </section>
+
+  <section class="download" id="download">
+    <div class="wide">
+      <div class="intro">
+        <h2>Take a seat</h2>
+        <p id="for-you">80Chairs is free. Choose your computer.</p>
+      </div>
+      <div id="phone" hidden>
+        <p><b>80Chairs needs a computer.</b> It doesn't run on phones and tablets yet. Send yourself this page and open it on your Mac, Windows or Linux computer.</p>
+        <button class="button" id="send" type="button">Send myself the link</button> <span id="sent" role="status"></span>
+      </div>
+      <ul class="files" id="files">
+        <li data-kind="Mac-Apple-chip"><a href="https://github.com/lromero74/80chairs-downloads/releases/download/app-1.6.0/80Chairs-1.6.0-Mac-Apple-chip.zip"><b>Mac with an Apple chip</b><span>M1 or later, <i>137</i> MB</span></a></li>
+        <li data-kind="Mac-Intel-chip"><a href="https://github.com/lromero74/80chairs-downloads/releases/download/app-1.6.0/80Chairs-1.6.0-Mac-Intel-chip.zip"><b>Mac with an Intel chip</b><span>Older Macs, <i>143</i> MB</span></a></li>
+        <li data-kind="Windows"><a href="https://github.com/lromero74/80chairs-downloads/releases/download/app-1.6.0/80Chairs-1.6.0-Windows.zip"><b>Windows</b><span>Windows 10 or later, <i>164</i> MB</span></a></li>
+        <li data-kind="Linux"><a href="https://github.com/lromero74/80chairs-downloads/releases/download/app-1.6.0/80Chairs-1.6.0-Linux.zip"><b>Linux</b><span>64-bit Intel or AMD, <i>140</i> MB</span></a></li>
+      </ul>
+      <p class="which" id="which"><b>Which Mac do you have?</b> Open the Apple menu in the top left corner and choose About This Mac. If it says Chip, with a name like Apple M1, you have an Apple chip. If it says Processor and Intel, you have an Intel chip.</p>
+      <div class="open">
+        <div><h3>The first time you open it</h3><p>Your computer will ask if you're sure. 80Chairs is a small home project without a paid certificate, so your computer doesn't know it yet.</p></div>
+        <ul id="steps">
+          <li data-for="Mac"><h4>On a Mac</h4><p>Unzip it, move 80Chairs to Applications and open it. When the Mac refuses, open System Settings, then Privacy &amp; Security, scroll down and choose <b>Open Anyway</b>.</p></li>
+          <li data-for="Windows"><h4>On Windows</h4><p>Unzip it and open 80Chairs.exe. When the blue window comes, choose <b>More info</b>, then <b>Run anyway</b>.</p></li>
+          <li data-for="Linux"><h4>On Linux</h4><p>Unzip it and open <b>80chairs</b> in the folder.</p></li>
+        </ul>
+      </div>
+      <p class="small">Version <span id="version">1.6.0</span>. After that, the app looks for new versions and better instruments, and asks before it installs anything. <a href="https://github.com/lromero74/80chairs-downloads/releases">All versions</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wide">
+    <div class="bye"><h2>Tell us how it sounds</h2><p>80Chairs is brand new. If something looks or sounds off, please say so. And if you make some music with it, we want to hear it. <a href="https://github.com/lromero74/80chairs-downloads/issues">Write to us on GitHub</a></p></div>
+    <p class="small">A Romero Tech Solutions project. © 2026 Romero Tech Solutions. All rights reserved. The scores and their pictures are © 2026 Louis Romero.</p>
+    <p class="small">The instruments were measured from free recordings, with thanks to VSCO 2 Community Edition (Versilian Studios and Ivy Audio) and the Salamander Grand Piano (Alexander Holm, CC BY 3.0). None of them is in the sound. This page uses Three.js (MIT) and the typefaces Besley and Instrument Sans (SIL Open Font License).</p>
+  </div>
+</footer>
+<script type="module" src="page.js"></script>
+</body>
+</html>
