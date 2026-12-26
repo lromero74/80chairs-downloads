@@ -1,6 +1,6 @@
 # 80Chairs
 
-Welcome! 80Chairs, named after the seats of a full orchestra, opens a music score, shows you the notes, and plays them with a whole orchestra. You can follow every player, turn them up or down, change a note, and hear what your change does. Everything you change is kept, so you can always go back. You can also write a score of your own, and print the whole score or a part for each player.
+Welcome! 80Chairs, named after the seats of a full orchestra, opens a music score, shows you the notes, and plays them with a whole orchestra. You can follow every player, turn them up or down, change a note, and hear what your change does. Everything you change is kept, so you can always go back. You can also write a score of your own, and print the whole score or a part for each player. In the instrument library you can click any of the 67 instruments and hear what it can do.
 
 The orchestra is the unusual part. **Nothing in it is a recording.** Every flute, trumpet, piano and violin is made of code and plays on your own computer.
 
@@ -44,6 +44,6 @@ We hope you enjoy it. Thank you for giving it a try.
 - Releases named `instruments-…` are packs of instruments, listed in `instruments.json`. Old ones stay, so a score can be played again exactly as it was saved.
 - The sample scores are in `samples`, listed in `samples.json`. Each one says whose it is.
 
-The instruments were measured from free recordings, with thanks to VSCO 2 Community Edition (Versilian Studios and Ivy Audio) and the Salamander Grand Piano (Alexander Holm, CC BY 3.0). None of them is in the sound.
+The instruments were measured from free recordings, with thanks to VSCO 2 Community Edition (Versilian Studios and Ivy Audio), the Versilian Community Sample Library, the Salamander Grand Piano (Alexander Holm, CC BY 3.0), MTG Solo Saxophones (Music Technology Group, Universitat Pompeu Fabra, CC BY 4.0), epic-choir by thepok, made from VocalSet (Wilkins, Seetharaman, Wahl and Pardo, both CC BY 4.0), Sonatina Symphonic Orchestra, the Philharmonia Orchestra, the University of Iowa, Virtuosity Drums (Versilian Studios), Swirly Drums (Karoryfer Samples) and FreePats. None of them is in the sound.
 
 A Romero Tech Solutions project. © 2026 Romero Tech Solutions. All rights reserved. Each sample score says whose it is. The open source parts inside the app are listed in NOTICES.txt.

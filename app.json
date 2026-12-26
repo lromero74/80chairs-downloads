@@ -2,6 +2,46 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.6.0",
+   "date": "2026-12-26",
+   "needs": 46,
+   "notes": "Click any instrument in the library and hear it: a scale, a tune that suits it, and a show piece. Find instruments by where in the world they are at home. Drum sets are written the usual way. And 25 instruments are new, from saxophones and marimba to a musical saw.",
+   "news": [
+    "Drum sets are written the usual way: a place for every piece, crosses for cymbals, a circle for the open hi-hat, ghost notes in parentheses, hands up and feet down.",
+    "Write a beat with clicks. A click on a stroke adds a piece to it, and the arrow keys change the piece.",
+    "Click an instrument in the library to hear it: the same scale for all, a tune that suits it, and a show piece.",
+    "Find instruments by where in the world they are at home, in the library and when you choose who plays.",
+    "New to play with: saxophones, bass clarinet, a drum set, xylophone, marimba, vibraphone, tubular bells, crotales, nine more flutes and recorders, accordion, musical saw, a tiny violin and children's voices."
+   ],
+   "code": {
+    "file": "80chairs-code-1.6.0.zip",
+    "size": 13347725,
+    "sha256": "932152ca8feb4de9393e2f125bedb04c6d8111aa7d427ca34686de9c6a843855"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.6.0-Linux.zip",
+     "size": 139640432,
+     "sha256": "b2092ece8af4e5ebebc8d3bd47ef304c75f23a1b866f849702f047c0656db538"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.6.0-Mac-Apple-chip.zip",
+     "size": 136612584,
+     "sha256": "48cefa26747a43b11218f3fae995bf22f682af0179f1f0dd4d0e823a382a36de"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.6.0-Mac-Intel-chip.zip",
+     "size": 142565802,
+     "sha256": "700e5d381c5d2e1b69e02cf247383c5a4c4e1270016245cb7db811a4613b5f5a"
+    },
+    "Windows": {
+     "file": "80Chairs-1.6.0-Windows.zip",
+     "size": 163656014,
+     "sha256": "dea1fb5ab1249e2167848c54cb0b34a8823e3666f4e3a694efe41d072f918c56"
+    }
+   }
+  },
+  {
    "version": "1.5.0",
    "date": "2026-12-26",
    "needs": 46,
