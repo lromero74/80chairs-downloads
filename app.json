@@ -2,6 +2,44 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.5.0",
+   "date": "2026-12-26",
+   "needs": 46,
+   "notes": "Score Player is now called 80Chairs, after the seats of a full orchestra, and has a new icon. This version is downloaded whole, once: open the page, get the file for your computer and open it. Your scores, their history, your instruments and your settings stay as they are. Compose has nearly all standard notation now, with lyrics.",
+   "news": [
+    "Score Player is now called 80Chairs, after the seats of a full orchestra, and has a new icon. This version is downloaded whole, once.",
+    "Your scores, their history, your instruments and your settings stay as they are.",
+    "Compose has nearly all standard notation now, with lyrics, words for the tempo, sudden accents, grace notes, cue notes, clef changes and signs for the hands."
+   ],
+   "code": {
+    "file": "80chairs-code-1.5.0.zip",
+    "size": 13291514,
+    "sha256": "8c37b04dd219675902bce77e3c63198519353ed4dbd89502b9248622a227816f"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.5.0-Linux.zip",
+     "size": 137077860,
+     "sha256": "e21debcdfdb570437ba3e192eaebd1efd58492803e83ff7ac057160633e42b3a"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.5.0-Mac-Apple-chip.zip",
+     "size": 134047506,
+     "sha256": "a723e40cc92338c9aaad2c9a1f86cd317c622902c2f5c91082939124426d3bc8"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.5.0-Mac-Intel-chip.zip",
+     "size": 140000727,
+     "sha256": "20db1c1839afa75d4b8f65e2019253ba4453efc3947330958e0b814961918e08"
+    },
+    "Windows": {
+     "file": "80Chairs-1.5.0-Windows.zip",
+     "size": 161093441,
+     "sha256": "d4cb314dd71348d282ce197607b96d46d06179e1bbda19f6015bf29c40fb2894"
+    }
+   }
+  },
+  {
    "version": "1.4.0",
    "date": "2026-12-25",
    "needs": 45,

@@ -1,6 +1,6 @@
-# Score Player
+# 80Chairs
 
-Welcome! Score Player opens a music score, shows you the notes, and plays them with a whole orchestra. You can follow every player, turn them up or down, change a note, and hear what your change does. Everything you change is kept, so you can always go back. You can also write a score of your own, and print the whole score or a part for each player.
+Welcome! 80Chairs, named after the seats of a full orchestra, opens a music score, shows you the notes, and plays them with a whole orchestra. You can follow every player, turn them up or down, change a note, and hear what your change does. Everything you change is kept, so you can always go back. You can also write a score of your own, and print the whole score or a part for each player.
 
 The orchestra is the unusual part. **Nothing in it is a recording.** Every flute, trumpet, piano and violin is made of code and plays on your own computer.
 
@@ -16,15 +16,17 @@ Open [the latest release](https://github.com/lromero74/score-player-downloads/re
 
 | Computer | File |
 |---|---|
-| Mac with an Apple chip (M1 or later) | `Score-Player-…-Mac-Apple-chip.zip` |
-| Mac with an Intel chip | `Score-Player-…-Mac-Intel-chip.zip` |
-| Windows 10 or later | `Score-Player-…-Windows.zip` |
-| Linux | `Score-Player-…-Linux.zip` |
+| Mac with an Apple chip (M1 or later) | `80Chairs-…-Mac-Apple-chip.zip` |
+| Mac with an Intel chip | `80Chairs-…-Mac-Intel-chip.zip` |
+| Windows 10 or later | `80Chairs-…-Windows.zip` |
+| Linux | `80Chairs-…-Linux.zip` |
 
 **The first time you open it,** your computer will ask if you're sure, because the app isn't signed with a paid certificate.
 
-- **Mac:** unzip it, move Score Player to Applications and open it. When the Mac refuses, open System Settings, Privacy & Security, scroll down and choose Open Anyway.
-- **Windows:** unzip it and open Score Player.exe. When the blue window comes, choose More info, then Run anyway.
+- **Mac:** unzip it, move 80Chairs to Applications and open it. When the Mac refuses, open System Settings, Privacy & Security, scroll down and choose Open Anyway.
+- **Windows:** unzip it and open 80Chairs.exe. When the blue window comes, choose More info, then Run anyway.
+
+**If you had Score Player:** 80Chairs is its new name. Download it once as above. Your scores, their history, your instruments and your settings stay as they are, and the old Score Player can go.
 
 After that it looks here for new versions, better instruments and new samples. It asks before it installs anything, unless you turn on automatic updates in Settings.
 
