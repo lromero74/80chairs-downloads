@@ -12,7 +12,7 @@ The second one is *A Lantern in Every Window*, a ten-minute Christmas piece for 
 
 ## Get it
 
-Open [the latest release](https://github.com/lromero74/score-player-downloads/releases/latest) and download the file for your computer.
+Open [the latest release](https://github.com/lromero74/80chairs-downloads/releases/latest) and download the file for your computer.
 
 | Computer | File |
 |---|---|
