@@ -10,6 +10,8 @@ Choose **Sample scores** in the app. The first one is the whole score of *The Mo
 
 The second one is *A Lantern in Every Window*, a ten-minute Christmas piece for full orchestra. One lantern is lit in one window, and its tune goes on from house to house. Give the orchestra a few minutes to get ready the first time: it has a lot to play.
 
+The third one is *An Hour With the Moon*: 35 pieces that grew out of the film's music, where every little tune gets time to finish what it wanted to say. Play it from beginning to end with the lights low, or pick one before bed. It needs 80Chairs 1.6.0 or newer.
+
 ## Get it
 
 Open [the latest release](https://github.com/lromero74/80chairs-downloads/releases/latest) and download the file for your computer.
