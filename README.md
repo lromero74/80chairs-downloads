@@ -14,6 +14,8 @@ The third one is *An Hour With the Moon*: 35 pieces that grew out of the film's 
 
 Then there are pieces the world already knows, all of them free of copyright. The first movement of Beethoven's *Symphony No. 5* is complete, for the orchestra he wrote it for. *King Porter Stomp* is Jelly Roll Morton's tune in a new version for big band, with a swing you can see in the score. Mute everyone but the violas, or the rhythm section, and hear what holds the music up. King Porter Stomp needs 80Chairs 1.6.1 or newer.
 
+And for dancing there is salsa. *La Escalera Azul* is new, written for 80Chairs, with claves, congas, bongos, timbales, guiro and maracas that each have their own small job. *El Manisero* is the song of the peanut seller that Moisés Simons wrote in 1928, in a new arrangement made from his own handwritten score. Both need 80Chairs 1.6.1 or newer and instrument pack 4, which the app offers when you look for updates.
+
 ## Get it
 
 Open [the latest release](https://github.com/lromero74/80chairs-downloads/releases/latest) and download the file for your computer.

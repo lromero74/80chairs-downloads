@@ -302,6 +302,100 @@
    },
    "needs": "1.6.1",
    "older": []
+  },
+  {
+   "id": "la-escalera-azul",
+   "version": 1,
+   "date": "2026-12-26",
+   "news": "The first version.",
+   "title": "La Escalera Azul",
+   "by": "An original salsa",
+   "copyright": "© 2026 Louis Romero",
+   "length": 183.5,
+   "file": "la-escalera-azul-v1.score",
+   "size": 378328,
+   "sha256": "91f4de0cbf6d3061a84516c6d0d2a86e272a0a388b6e8e9e397b92cccf978f0c",
+   "program": {
+    "text": [
+     "The name means the blue staircase. It is a new piece, written for 80Chairs. The trumpets carry a tune that climbs one step at a time and keeps reaching a little higher, and at the end the whole band runs up to the roof together.",
+     "Underneath is the way salsa is built. The claves tap five strokes over two measures, two and then three, from the first measure to the last, and everybody else fits around them. The piano repeats its montuno, the bass arrives early on purpose, and the congas, bongos, timbales, guiro and maracas each have their own small job.",
+     "A trombone sings the verse. Then the low horns call and a flute answers, the piano takes a solo, the timbales take another, and the brass stack up for the mambo before the tune comes home.",
+     "Try muting everybody but the claves, and add the players back one at a time. You will hear why no one can stand still."
+    ],
+    "pictures": [
+     {
+      "caption": "The band has left its things on the stairs",
+      "file": "la-escalera-azul-v1-1.jpg",
+      "size": 152074,
+      "sha256": "a4c4c7e017bd432cd653abb30d0e422d6ba04b89bb72412bf060bd8a721415f9"
+     }
+    ],
+    "credits": [
+     [
+      "Music and solos",
+      "Claude, directed by Louis Romero"
+     ],
+     [
+      "Rhythms",
+      "The clave, tumbao, cáscara and montuno patterns come from Cuban son and the salsa bands that followed"
+     ],
+     [
+      "Artwork",
+      "Claude, drawn in code"
+     ]
+    ]
+   },
+   "needs": "1.6.1",
+   "older": []
+  },
+  {
+   "id": "el-manisero",
+   "version": 1,
+   "date": "2026-12-26",
+   "news": "The first version.",
+   "title": "El Manisero",
+   "by": "Moisés Simons",
+   "copyright": "Arrangement © 2026 Louis Romero",
+   "length": 175.1,
+   "file": "el-manisero-v1.score",
+   "size": 308631,
+   "sha256": "53557fa870a749e2612a2e45eebcfba6cf9b167954166055b8c15d11557ae522",
+   "program": {
+    "text": [
+     "A man walks down a street in Havana, selling hot peanuts in paper cones and singing so that people come to their windows. Moisés Simons (1889 to 1945) turned that call into a song in 1928. As The Peanut Vendor it went around the world, and it opened the door for Cuban music almost everywhere.",
+     "This is a new arrangement without words, made from Simons's own handwritten score. The piano plays the little pattern he wrote for it, which hardly ever stops. The maracas are his too, and the claves tap the two and three strokes that hold everything together.",
+     "Listen for the muted trumpet: that is the vendor's call, two notes and a long wait. The clarinet starts the song, the flute takes a solo of our own, and then everybody plays the song again in a new key.",
+     "Near the end comes a much older street cry, which Simons wrote on the last page of his manuscript. After that the call is heard twice more, softer each time. He has turned the corner."
+    ],
+    "pictures": [
+     {
+      "caption": "Hot peanuts, fresh from the little stove",
+      "file": "el-manisero-v1-1.jpg",
+      "size": 129976,
+      "sha256": "650b85bfc89b3ea37f783fc162371a71d4d2d3d973706a3fa8e572d2a04a7489"
+     }
+    ],
+    "credits": [
+     [
+      "Music",
+      "Moisés Simons, 1928"
+     ],
+     [
+      "Arrangement and flute solo",
+      "Claude, directed by Louis Romero"
+     ],
+     [
+      "Source",
+      "Simons's manuscript of 1928, in the public domain"
+     ],
+     [
+      "Artwork",
+      "Claude, drawn in code"
+     ]
+    ]
+   },
+   "needs": "1.6.1",
+   "older": []
   }
  ]
 }
