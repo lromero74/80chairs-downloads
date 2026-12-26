@@ -2,6 +2,44 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.7.0",
+   "date": "2026-12-26",
+   "needs": 46,
+   "notes": "See the music three ways: the score, color bars as long as each note and as high as its pitch, or the waveform of every player. In the instrument library, choose a culture, and the scale, the tunes and the rhythms come from there.",
+   "news": [
+    "See the music three ways. Beside the score there are now color bars, as long as each note and as high as its pitch, and the waveform of every player. Click anywhere in them to go there.",
+    "Choose a culture in the instrument library, and the scale, the tunes and the rhythms come from there: old ones that belong to everybody, and a few new ones of ours.",
+    "A score that is timed to a film is played by the orchestra when you open it without the film's list of moments. Until now it kept its rough sound."
+   ],
+   "code": {
+    "file": "80chairs-code-1.7.0.zip",
+    "size": 13373778,
+    "sha256": "53ff56bbef6d8d18c15b4ef72ce7257ff402a7b2f68b0a0bad73e1a699e8a3e5"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.7.0-Linux.zip",
+     "size": 139666701,
+     "sha256": "e27a80ebf5858794b4c378de0bdfdbd0837a116824091b9564997352e11996f6"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.7.0-Mac-Apple-chip.zip",
+     "size": 136639045,
+     "sha256": "2060526dd6f8636fc24db69ea78e0f9857bdf2d112c78a16a430cae760f05272"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.7.0-Mac-Intel-chip.zip",
+     "size": 142592255,
+     "sha256": "5f1beacfdf464953f37fb065602bd6bd29a4694e29734e8042faede3d4485a21"
+    },
+    "Windows": {
+     "file": "80Chairs-1.7.0-Windows.zip",
+     "size": 163682282,
+     "sha256": "f0df59e52c0c9ea8644d2b7cedc0063360f328bba3fba6973c62cc16bfbaee0f"
+    }
+   }
+  },
+  {
    "version": "1.6.1",
    "date": "2026-12-26",
    "needs": 46,
