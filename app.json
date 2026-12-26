@@ -2,6 +2,47 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.6.1",
+   "date": "2026-12-26",
+   "needs": 46,
+   "notes": "Every instrument's examples are full lines now, at their real tempo and with their sheet music. Sharps, flats and naturals that were missing from the page are there. And your scores can move to a folder called 80Chairs.",
+   "news": [
+    "Sharps, flats and naturals that are not in the key are printed now, on the page, on paper and in MusicXML. Until now they were heard but missing from the notes.",
+    "The three examples of every instrument are full lines of at least four measures, at the tempo they are really played.",
+    "The sheet music of the example you pick is shown below it, large enough to read along.",
+    "Scores can swing: in jazz, the second of two eighth notes comes a little later.",
+    "Your scores can move to a folder called 80Chairs. If you still have the older Score Player folder, 80Chairs asks first.",
+    "Words above a drum set played with brushes stand once, and no longer over each other."
+   ],
+   "code": {
+    "file": "80chairs-code-1.6.1.zip",
+    "size": 13352586,
+    "sha256": "2696c1738b0d264a2815125a055c39baf72f4ad2759fcbcae9d9af623e6f77c3"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.6.1-Linux.zip",
+     "size": 139645293,
+     "sha256": "602a83d836ca90325302bd7ae823a0f88a0590acc9c0f71d290c53c70f4e12be"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.6.1-Mac-Apple-chip.zip",
+     "size": 136617448,
+     "sha256": "6cafda63e0fffb9c9950f4319d4e61db32bf90c9dcd2117497b7f5bb12f9696e"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.6.1-Mac-Intel-chip.zip",
+     "size": 142570660,
+     "sha256": "a19b8edc60d7679c1872dde8ec17240d66082327f28aa9956df8f32463941482"
+    },
+    "Windows": {
+     "file": "80Chairs-1.6.1-Windows.zip",
+     "size": 163660874,
+     "sha256": "33dca1cf5df0317c20c3bfdb41084836db904936c040e053bb7ddaddaa71b74d"
+    }
+   }
+  },
+  {
    "version": "1.6.0",
    "date": "2026-12-26",
    "needs": 46,
