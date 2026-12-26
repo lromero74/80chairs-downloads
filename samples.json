@@ -208,6 +208,100 @@
    },
    "needs": "1.6.0",
    "older": []
+  },
+  {
+   "id": "beethoven-symphony-5",
+   "version": 1,
+   "date": "2026-12-26",
+   "news": "The first version.",
+   "title": "Symphony No. 5 in C Minor",
+   "by": "Ludwig van Beethoven",
+   "copyright": "Public domain",
+   "length": 376.1,
+   "file": "beethoven-symphony-5-v1.score",
+   "size": 393081,
+   "sha256": "1389945a31c3bd0a5fed6a361eb5ba12a778c560d487bc62dcbbe231cc6cd2b6",
+   "program": {
+    "text": [
+     "Four notes, three short and one long, and everyone knows what comes next. Ludwig van Beethoven built almost the whole first movement of his Fifth Symphony out of them. They knock, they whisper, they pass from the violas to the violins to the horns, and even under the gentle second theme the cellos and basses keep tapping them out.",
+     "He worked on the symphony for about four years, while his hearing was failing, and led its first performance himself in Vienna on 22 December 1808. The hall was freezing, the concert lasted about four hours, and the orchestra had hardly rehearsed.",
+     "This is the first movement, Allegro con brio, complete and with its repeat, for the orchestra he wrote it for: flutes, oboes, clarinets, bassoons, horns, trumpets, timpani and strings. Mute everyone but the violas and see how often those four notes come by. Then listen for the lone oboe after everything stops, just before the four-minute mark.",
+     "The notes are Beethoven's, with nothing added or left out. How loud each player is inside his marks, and the breathing room on the held notes, are our choices."
+    ],
+    "pictures": [
+     {
+      "caption": "Three short knocks and a long one",
+      "file": "beethoven-symphony-5-v1-1.jpg",
+      "size": 154308,
+      "sha256": "c94d5226973a3e1325bcdd91659e53600f9036eb46ebb86ddb12dc9eb6e8a09b"
+     }
+    ],
+    "credits": [
+     [
+      "Music",
+      "Ludwig van Beethoven, Op. 67, first performed in 1808"
+     ],
+     [
+      "Score",
+      "Read from the free edition by Stelios Samelis and Johannes Heinecke for the Mutopia Project (public domain), after Breitkopf & Härtel, 1862"
+     ],
+     [
+      "Balance and playing",
+      "Claude, directed by Louis Romero"
+     ],
+     [
+      "Artwork",
+      "Claude, drawn in code"
+     ]
+    ]
+   },
+   "needs": "1.6.0",
+   "older": []
+  },
+  {
+   "id": "king-porter-stomp",
+   "version": 1,
+   "date": "2026-12-26",
+   "news": "The first version.",
+   "title": "King Porter Stomp",
+   "by": "Jelly Roll Morton",
+   "copyright": "Music: public domain. This arrangement © 2026 Louis Romero",
+   "length": 172.9,
+   "file": "king-porter-stomp-v1.score",
+   "size": 297717,
+   "sha256": "e727fd0261cd8d96282909211ba7684740b3edc92f44ac85da751a1bc8fb1132",
+   "program": {
+    "text": [
+     "Jelly Roll Morton came up playing piano in New Orleans, and he liked to say that he had invented jazz. He named this stomp after a friend, the pianist Porter King, and in 1923 he recorded it all by himself. A decade later no swing band could do without it.",
+     "This is a new version for big band. The tune, the chords and the bass line come from Morton's own printed piano piece of the 1920s. Who plays what is new, and so are both solos, one for tenor sax and one for trumpet. Nothing is taken from the famous band versions of the 1930s.",
+     "In the middle the whole band steps back and the piano plays Morton's trio almost exactly as he had it printed. The last part is the riff everyone waits for: first the saxophones call and the brass answer, then the trumpets take over and the saxophones run through the gaps.",
+     "The eighth notes are written plainly and played with a swing, the way jazz musicians read them. Try muting everything but the piano, guitar, bass and drums to hear what keeps a big band on its feet."
+    ],
+    "pictures": [
+     {
+      "caption": "The bandstand, about 1925",
+      "file": "king-porter-stomp-v1-1.jpg",
+      "size": 153010,
+      "sha256": "43bca889b58d3159791bc97ed02a37325cf8becdbcb50d56ec24ab7eb4039946"
+     }
+    ],
+    "credits": [
+     [
+      "Music",
+      "Jelly Roll Morton, from his piano version published by Melrose Bros., Chicago"
+     ],
+     [
+      "Arrangement and solos",
+      "Claude, directed by Louis Romero"
+     ],
+     [
+      "Artwork",
+      "Claude, drawn in code"
+     ]
+    ]
+   },
+   "needs": "1.6.1",
+   "older": []
   }
  ]
 }

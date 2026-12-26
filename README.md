@@ -12,6 +12,8 @@ The second one is *A Lantern in Every Window*, a ten-minute Christmas piece for 
 
 The third one is *An Hour With the Moon*: 35 pieces that grew out of the film's music, where every little tune gets time to finish what it wanted to say. Play it from beginning to end with the lights low, or pick one before bed. It needs 80Chairs 1.6.0 or newer.
 
+Then there are pieces the world already knows, all of them free of copyright. The first movement of Beethoven's *Symphony No. 5* is complete, for the orchestra he wrote it for. *King Porter Stomp* is Jelly Roll Morton's tune in a new version for big band, with a swing you can see in the score. Mute everyone but the violas, or the rhythm section, and hear what holds the music up. King Porter Stomp needs 80Chairs 1.6.1 or newer.
+
 ## Get it
 
 Open [the latest release](https://github.com/lromero74/80chairs-downloads/releases/latest) and download the file for your computer.
