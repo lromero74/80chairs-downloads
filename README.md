@@ -26,7 +26,7 @@ Open [the latest release](https://github.com/lromero74/score-player-downloads/re
 - **Mac:** unzip it, move Score Player to Applications and open it. When the Mac refuses, open System Settings, Privacy & Security, scroll down and choose Open Anyway.
 - **Windows:** unzip it and open Score Player.exe. When the blue window comes, choose More info, then Run anyway.
 
-After that it looks here for new versions, better instruments and new samples. Nothing is installed until you say yes.
+After that it looks here for new versions, better instruments and new samples. It asks before it installs anything, unless you turn on automatic updates in Settings.
 
 ## Made with AI, and with a lot of care
 

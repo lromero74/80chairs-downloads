@@ -2,6 +2,48 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.4.0",
+   "date": "2026-12-25",
+   "needs": 45,
+   "notes": "The version of the app now stands at the top: click it to see what's new. Keep your scores in folders, sort and filter them, and search. Updates can install themselves, if you turn that on in Settings. Your scores have a folder of their own in your Documents, or wherever you choose. Big, fast scores scroll smoothly while they play.",
+   "news": [
+    "The version stands beside the name of the score. Click it to see what's new.",
+    "Updates can install themselves. In Settings you choose this for Score Player, the instruments and your samples, each on its own.",
+    "Keep your scores in folders, and folders in folders. Drag a card onto a folder to move it.",
+    "Sort your scores, show only those with an instrument you choose, and search by title, composer, instrument or piece.",
+    "Big, fast scores scroll smoothly while they play.",
+    "Cards of scores say which version they are, and copies with the same name say which file.",
+    "Your scores have a folder of their own, Score Player in your Documents. You can choose another one in Settings."
+   ],
+   "code": {
+    "file": "score-player-code-1.4.0.zip",
+    "size": 13267015,
+    "sha256": "3f7b6b0b229404d1e168c229d6c68eec9af269a128a469729fa8c8154ab40a1e"
+   },
+   "whole": {
+    "Linux": {
+     "file": "Score-Player-1.4.0-Linux.zip",
+     "size": 136931235,
+     "sha256": "7a273bbcad75483fb463b5a5155b1b4aa6c2ac00108938e42e3aaeddd19b3f0a"
+    },
+    "Mac-Apple-chip": {
+     "file": "Score-Player-1.4.0-Mac-Apple-chip.zip",
+     "size": 133578291,
+     "sha256": "c3ec6fd763f7b54345aee3c3f6ca2296a32a384dc53c8a1bc1fcaf5af1ec0c21"
+    },
+    "Mac-Intel-chip": {
+     "file": "Score-Player-1.4.0-Mac-Intel-chip.zip",
+     "size": 139531501,
+     "sha256": "d14ed314d9506f10aac4eefba620e2e0ae36f8e8f18b311d6a6e0354c2c3e80c"
+    },
+    "Windows": {
+     "file": "Score-Player-1.4.0-Windows.zip",
+     "size": 160895340,
+     "sha256": "42ebb4c6e11a0dc78d859ccae8d618c59ed7a4485d6a988d26caa9ff6123b56d"
+    }
+   }
+  },
+  {
    "version": "1.3.0",
    "date": "2026-12-25",
    "needs": 45,
