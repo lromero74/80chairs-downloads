@@ -14,6 +14,8 @@ The third one is *An Hour With the Moon*: 35 pieces that grew out of the film's 
 
 Then there are pieces the world already knows, all of them free of copyright. The first movement of Beethoven's *Symphony No. 5* is complete, for the orchestra he wrote it for. *King Porter Stomp* is Jelly Roll Morton's tune in a new version for big band, with a swing you can see in the score. Mute everyone but the violas, or the rhythm section, and hear what holds the music up. King Porter Stomp needs 80Chairs 1.6.1 or newer.
 
+The longest one is the finale of Dvořák's *New World Symphony*: eleven minutes, for the whole orchestra. It starts like a steam engine, and one cymbal stroke is all the cymbals get. It needs 80Chairs 1.10.0 or newer and instrument pack 6, which brings the bass trombone Dvořák asked for. The notes come from Keith OHara's free edition for the Mutopia Project, so this score file is shared under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), as that edition is.
+
 And for dancing there is salsa. *La Escalera Azul* is new, written for 80Chairs, with claves, congas, bongos, timbales, guiro and maracas that each have their own small job. *El Manisero* is the song of the peanut seller that Moisés Simons wrote in 1928, in a new arrangement made from his own handwritten score. Both need 80Chairs 1.6.1 or newer and instrument pack 4, which the app offers when you look for updates.
 
 ## Get it
