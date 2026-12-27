@@ -31,6 +31,7 @@ Open [the latest release](https://github.com/lromero74/80chairs-downloads/releas
 
 - **Mac:** unzip it, move 80Chairs to Applications and open it. When the Mac refuses, open System Settings, Privacy & Security, scroll down and choose Open Anyway.
 - **Windows:** unzip it and open 80Chairs.exe. When the blue window comes, choose More info, then Run anyway.
+- **Linux:** there is nothing to install. Unzip it, put the folder where you want to keep it, and open `80chairs` in it. The first time, it asks if it may join your applications menu, with its icon.
 
 **If you had Score Player:** 80Chairs is its new name. Download it once as above. Your scores, their history, your instruments and your settings stay as they are, and the old Score Player can go.
 
