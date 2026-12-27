@@ -211,27 +211,27 @@
   },
   {
    "id": "beethoven-symphony-5",
-   "version": 1,
-   "date": "2026-12-26",
-   "news": "The first version.",
+   "version": 2,
+   "date": "2026-12-27",
+   "news": "Played the way a conductor would shape it. The three short notes are short and clear, the whispers are softer, the second theme sings, and the tempo breathes. Every note is still Beethoven's.",
    "title": "Symphony No. 5 in C Minor",
    "by": "Ludwig van Beethoven",
    "copyright": "Public domain",
-   "length": 376.1,
-   "file": "beethoven-symphony-5-v1.score",
-   "size": 393081,
-   "sha256": "1389945a31c3bd0a5fed6a361eb5ba12a778c560d487bc62dcbbe231cc6cd2b6",
+   "length": 421.3,
+   "file": "beethoven-symphony-5-v2.score",
+   "size": 595984,
+   "sha256": "560cb1683eb8fd12bd0a406caf7b6fb2304b9d9d471fc1ec5586b30f50bf33a7",
    "program": {
     "text": [
      "Four notes, three short and one long, and everyone knows what comes next. Ludwig van Beethoven built almost the whole first movement of his Fifth Symphony out of them. They knock, they whisper, they pass from the violas to the violins to the horns, and even under the gentle second theme the cellos and basses keep tapping them out.",
      "He worked on the symphony for about four years, while his hearing was failing, and led its first performance himself in Vienna on 22 December 1808. The hall was freezing, the concert lasted about four hours, and the orchestra had hardly rehearsed.",
-     "This is the first movement, Allegro con brio, complete and with its repeat, for the orchestra he wrote it for: flutes, oboes, clarinets, bassoons, horns, trumpets, timpani and strings. Mute everyone but the violas and see how often those four notes come by. Then listen for the lone oboe after everything stops, just before the four-minute mark.",
-     "The notes are Beethoven's, with nothing added or left out. How loud each player is inside his marks, and the breathing room on the held notes, are our choices."
+     "This is the first movement, Allegro con brio, complete and with its repeat, for the orchestra he wrote it for: flutes, oboes, clarinets, bassoons, horns, trumpets, timpani and strings. Mute everyone but the violas and see how often those four notes come by. Then listen for the lone oboe after everything stops, about four and a half minutes in.",
+     "The notes are Beethoven's, with nothing added or left out. How they are played is our reading, as every conductor has one: how fast each passage goes and where it breathes, how the loudness grows inside his marks, and which notes are short, heavy or sung."
     ],
     "pictures": [
      {
       "caption": "Three short knocks and a long one",
-      "file": "beethoven-symphony-5-v1-1.jpg",
+      "file": "beethoven-symphony-5-v2-1.jpg",
       "size": 154308,
       "sha256": "c94d5226973a3e1325bcdd91659e53600f9036eb46ebb86ddb12dc9eb6e8a09b"
      }
@@ -256,7 +256,17 @@
     ]
    },
    "needs": "1.6.0",
-   "older": []
+   "older": [
+    {
+     "version": 1,
+     "date": "2026-12-26",
+     "news": "The first version.",
+     "file": "beethoven-symphony-5-v1.score",
+     "size": 393081,
+     "sha256": "1389945a31c3bd0a5fed6a361eb5ba12a778c560d487bc62dcbbe231cc6cd2b6",
+     "needs": "1.6.0"
+    }
+   ]
   },
   {
    "id": "king-porter-stomp",
