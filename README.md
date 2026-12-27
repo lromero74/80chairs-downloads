@@ -45,6 +45,18 @@ It isn't one prompt and done. Instruments were measured against real ones, built
 
 We hope you enjoy it. Thank you for giving it a try.
 
+## Support 80Chairs
+
+80Chairs is free, and nothing in it is locked. If it makes you happy and you'd like to help us build the next instrument, any amount is welcome. Thank you.
+
+- **PayPal:** [@farolito74](https://paypal.me/farolito74)
+- **Venmo:** [@Louis-Romero-5](https://venmo.com/Louis-Romero-5)
+- **Cash App:** [$Farolito74](https://cash.app/$Farolito74)
+- **Bitcoin (BTC):** `3LehBoma3aeDwdgMYK3hyr2TGfxkJs55MV`
+- **USDC, only on the Ethereum network (ERC-20):** `0x8B7Ff39C772c90AB58A3d74dCd17F1425b4001c0`
+
+All of these go to Louis Romero, who makes 80Chairs. A crypto payment can't be taken back, so compare the address before you send. There are codes to scan at [80chairs.com](https://80chairs.com/#support).
+
 ## What is in this place
 
 - Releases named `app-…` are versions of the app, listed in `app.json`.

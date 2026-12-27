@@ -28,7 +28,7 @@
 
 <header>
   <a class="name" href="#top"><img src="img/icon.svg" alt="" width="40" height="40">80Chairs</a>
-  <nav aria-label="On this page"><a href="#app">The app</a><a href="#made">How it's made</a><a href="#scores">Scores</a><a class="get" href="#download">Download</a></nav>
+  <nav aria-label="On this page"><a href="#app">The app</a><a href="#made">How it's made</a><a href="#scores">Scores</a><a href="#support">Support us</a><a class="get" href="#download">Download</a></nav>
 </header>
 
 <main id="top">
@@ -139,10 +139,10 @@
         <button class="button" id="send" type="button">Send myself the link</button> <span id="sent" role="status"></span>
       </div>
       <ul class="files" id="files">
-        <li data-kind="Mac-Apple-chip"><a href="https://github.com/lromero74/80chairs-downloads/releases/download/app-1.7.0/80Chairs-1.7.0-Mac-Apple-chip.zip"><b>Mac with an Apple chip</b><span>M1 or later, <i>137</i> MB</span></a></li>
-        <li data-kind="Mac-Intel-chip"><a href="https://github.com/lromero74/80chairs-downloads/releases/download/app-1.7.0/80Chairs-1.7.0-Mac-Intel-chip.zip"><b>Mac with an Intel chip</b><span>Older Macs, <i>143</i> MB</span></a></li>
-        <li data-kind="Windows"><a href="https://github.com/lromero74/80chairs-downloads/releases/download/app-1.7.0/80Chairs-1.7.0-Windows.zip"><b>Windows</b><span>Windows 10 or later, <i>164</i> MB</span></a></li>
-        <li data-kind="Linux"><a href="https://github.com/lromero74/80chairs-downloads/releases/download/app-1.7.0/80Chairs-1.7.0-Linux.zip"><b>Linux</b><span>64-bit Intel or AMD, <i>140</i> MB</span></a></li>
+        <li data-kind="Mac-Apple-chip"><a href="https://github.com/lromero74/80chairs-downloads/releases/download/app-1.9.1/80Chairs-1.9.1-Mac-Apple-chip.zip"><b>Mac with an Apple chip</b><span>M1 or later, <i>145</i> MB</span></a></li>
+        <li data-kind="Mac-Intel-chip"><a href="https://github.com/lromero74/80chairs-downloads/releases/download/app-1.9.1/80Chairs-1.9.1-Mac-Intel-chip.zip"><b>Mac with an Intel chip</b><span>Older Macs, <i>151</i> MB</span></a></li>
+        <li data-kind="Windows"><a href="https://github.com/lromero74/80chairs-downloads/releases/download/app-1.9.1/80Chairs-1.9.1-Windows.zip"><b>Windows</b><span>Windows 10 or later, <i>172</i> MB</span></a></li>
+        <li data-kind="Linux"><a href="https://github.com/lromero74/80chairs-downloads/releases/download/app-1.9.1/80Chairs-1.9.1-Linux.zip"><b>Linux</b><span>64-bit Intel or AMD, <i>148</i> MB</span></a></li>
       </ul>
       <p class="which" id="which"><b>Which Mac do you have?</b> Open the Apple menu in the top left corner and choose About This Mac. If it says Chip, with a name like Apple M1, you have an Apple chip. If it says Processor and Intel, you have an Intel chip.</p>
       <div class="open">
@@ -153,7 +153,26 @@
           <li data-for="Linux"><h4>On Linux</h4><p>Unzip it and open <b>80chairs</b> in the folder.</p></li>
         </ul>
       </div>
-      <p class="small">Version <span id="version">1.7.0</span>. After that, the app looks for new versions and better instruments, and asks before it installs anything. <a href="https://github.com/lromero74/80chairs-downloads/releases">All versions</a></p>
+      <p class="small">Version <span id="version">1.9.1</span>. After that, the app looks for new versions and better instruments, and asks before it installs anything. <a href="https://github.com/lromero74/80chairs-downloads/releases">All versions</a></p>
+    </div>
+  </section>
+  <section class="support" id="support">
+    <div class="wide">
+      <div class="intro">
+        <h2>Help us keep playing</h2>
+        <p>80Chairs is free, and nothing in it is locked. If it makes you happy and you'd like to help us build the next instrument, any amount is welcome. Thank you.</p>
+      </div>
+      <ul class="ways">
+        <li><a href="https://paypal.me/farolito74"><b>PayPal</b><span>@farolito74</span></a></li>
+        <li><a href="https://venmo.com/Louis-Romero-5"><b>Venmo</b><span>@Louis-Romero-5</span></a></li>
+        <li><a href="https://cash.app/$Farolito74"><b>Cash App</b><span>$Farolito74</span></a></li>
+      </ul>
+      <ul class="coins">
+        <li><img src="img/pay-bitcoin.svg" width="148" height="148" loading="lazy" alt="A code to scan with the Bitcoin address"><div><h3>Bitcoin</h3><p>Send only Bitcoin (BTC) to this address.</p><code>3LehBoma3aeDwdgMYK3hyr2TGfxkJs55MV</code><button class="button" type="button">Copy<span class="for"> the Bitcoin address</span></button></div></li>
+        <li><img src="img/pay-usdc.svg" width="148" height="148" loading="lazy" alt="A code to scan with the USDC address"><div><h3>USDC</h3><p>Send only USDC, and only on the Ethereum network (ERC-20).</p><code>0x8B7Ff39C772c90AB58A3d74dCd17F1425b4001c0</code><button class="button" type="button">Copy<span class="for"> the USDC address</span></button></div></li>
+      </ul>
+      <p id="copied" role="status"></p>
+      <p class="small">All of these go to Louis Romero, who makes 80Chairs. A crypto payment can't be taken back, so compare the address before you send.</p>
     </div>
   </section>
 </main>

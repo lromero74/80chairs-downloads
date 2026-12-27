@@ -30,6 +30,12 @@ $('send').addEventListener('click', async () => {
   try { await navigator.clipboard.writeText(url); $('sent').textContent = 'The link is copied.' } catch { $('sent').textContent = 'The address is 80chairs.com' }
 });
 
+for (const b of document.querySelectorAll('.coins button')) b.addEventListener('click', async () => {
+  const code = b.previousElementSibling, coin = b.closest('li').querySelector('h3').textContent;
+  try { await navigator.clipboard.writeText(code.textContent); $('copied').textContent = `The ${coin} address is copied.` }
+  catch { getSelection().selectAllChildren(code); $('copied').textContent = `Copying didn't work. The ${coin} address is selected, so copy it yourself.` }
+});
+
 /* ---- the hall ---- */
 const data = await (await fetch('hall.json')).json(), {names, seats, levels, fps} = data, tune = new Audio(), one = new Audio(), tip = $('tip'), stage = document.querySelector('.hall'); tune.preload = one.preload = 'none'; tune.src = 'sound/lantern.mp3';
 const track = names.map(([id]) => levels[id] || ''), count = names.map((_, i) => seats.filter(s => s[3] === i).length); let room = null;
