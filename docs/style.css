@@ -51,10 +51,14 @@ dl{margin:0}dt{font:600 clamp(26px,3vw,38px)/1.1 Besley,Georgia,serif;color:var(
 .open{display:grid;grid-template-columns:1fr 1.6fr;gap:24px clamp(24px,5vw,72px);margin-top:48px;padding-top:40px;border-top:1.5px solid #231a0540}.open p{margin-top:8px}#steps{display:grid;gap:20px}#steps li:not(.yours){font-size:16px}#steps .yours{padding:18px 20px;border-radius:14px;background:#fff5d6}
 .download .wide>.small{margin-top:36px;max-width:90ch}
 
+.support{background:var(--night);padding:clamp(64px,8vw,120px) var(--pad)}.ways,.coins{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.ways a{display:block;padding:20px;border-radius:14px;background:#ffffff14;text-decoration:none}.ways a:hover b{text-decoration:underline}.ways b{display:block;font:600 20px/1.2 Besley,Georgia,serif}.ways span{display:block;margin-top:6px;font-size:15px;overflow-wrap:anywhere}
+.coins{grid-template-columns:1fr 1fr;margin-top:14px}.coins li{display:flex;gap:20px;padding:20px;border-radius:14px;background:#ffffff14}.coins li>div{min-width:0}.coins img{flex:none;width:148px;height:148px;border-radius:8px}.coins p{margin:4px 0 0;font-size:15px}.coins code{display:block;margin:10px 0 14px;font-size:14px;line-height:1.5;text-wrap:balance;overflow-wrap:anywhere;user-select:all}.for{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}#copied{min-height:1.6em;margin:12px 0}
+
 footer{background:var(--deep)}.bye{margin-bottom:44px}.bye p{font-size:19px}footer .small{max-width:90ch}
 
 @media(max-width:1000px){.files{grid-template-columns:1fr 1fr}.pair,.turned,.made .wide{grid-template-columns:1fr}.turned figure{order:0}.intro{grid-template-columns:1fr}}
 @media(max-width:820px){nav a:not(.get){display:none}.hall section{align-items:flex-start;padding-top:92px}.hall section>div{width:100%;max-width:560px}.hall .first p,.hall .second p{margin-top:12px}.do{margin-top:18px}.three,.shelf,.open{grid-template-columns:1fr}.shelf article:nth-child(n){grid-column:auto}.who{margin-top:12px}.who label{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}#heard:not(.bad){position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.button{min-height:50px;padding:10px 20px;font-size:17px}}
 @media(max-width:820px) and (max-height:700px){h1{font-size:33px}body{font-size:16px}}
-@media(max-width:480px){.files{grid-template-columns:1fr}}
+@media(max-width:820px){.coins{grid-template-columns:1fr}}
+@media(max-width:480px){.files,.ways{grid-template-columns:1fr}.coins li{flex-direction:column}}
 @media(max-height:560px) and (min-width:600px){.hall section{align-items:flex-start;padding-top:76px}h1{font-size:34px}.hall section>div{width:46%}}
