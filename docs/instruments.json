@@ -1,6 +1,6 @@
 {
  "format": 1,
- "pack": 5,
+ "pack": 6,
  "instruments": {
   "baby grand": [
    {
@@ -32,6 +32,15 @@
    }
   ],
   "basses": [
+   {
+    "say": "Double basses",
+    "version": "2f8037d1d4e8ea32",
+    "tag": "instruments-6",
+    "date": "2026-12-27T11:04:03+00:00",
+    "file": "basses.instrument",
+    "size": 138108,
+    "sha256": "52ed1cca333d57921a271e860c08df93b4df7456c517ee9eb52b8b76303985c8"
+   },
    {
     "say": "Double basses",
     "version": "77cd5faf084009d9",
@@ -146,6 +155,15 @@
    }
   ],
   "cellos": [
+   {
+    "say": "Cellos",
+    "version": "d6ff213d5ae04b7e",
+    "tag": "instruments-6",
+    "date": "2026-12-27T11:04:03+00:00",
+    "file": "cellos.instrument",
+    "size": 135456,
+    "sha256": "6e230020067df2f7e8c55f18da415f4c55eb17d646cd8c9df87fc31da49bb1fb"
+   },
    {
     "say": "Cellos",
     "version": "d05f2ffc3d5fb8f2",
@@ -956,6 +974,15 @@
   "strings": [
    {
     "say": "Strings",
+    "version": "805fe6bf1869d480",
+    "tag": "instruments-6",
+    "date": "2026-12-27T11:04:03+00:00",
+    "file": "strings.instrument",
+    "size": 256586,
+    "sha256": "49424f7ea1d7953eb962fe1bd71d48a378498a45e6e10d28dd232bb8000546f9"
+   },
+   {
+    "say": "Strings",
     "version": "fa8950116736e3f6",
     "tag": "instruments-5",
     "date": "2026-12-27T09:18:41+00:00",
@@ -1070,6 +1097,15 @@
    }
   ],
   "trombone": [
+   {
+    "say": "Trombone",
+    "version": "e12188e34533456e",
+    "tag": "instruments-6",
+    "date": "2026-12-27T11:04:03+00:00",
+    "file": "trombone.instrument",
+    "size": 123730,
+    "sha256": "af959fbd41b084f2dca6706bf909a64d4b96814b51c888258fbe17783950b215"
+   },
    {
     "say": "Trombone",
     "version": "a538fbd47340acd5",
@@ -1242,6 +1278,15 @@
   "violas": [
    {
     "say": "Violas",
+    "version": "57a4e326e3a73681",
+    "tag": "instruments-6",
+    "date": "2026-12-27T11:04:03+00:00",
+    "file": "violas.instrument",
+    "size": 186555,
+    "sha256": "deb2bb629fd2a79de8b08933964b7bf6e9e68825c41f6802422fdfe391417fe1"
+   },
+   {
+    "say": "Violas",
     "version": "ad621d61ec6d0975",
     "tag": "instruments-5",
     "date": "2026-12-27T09:18:41+00:00",
@@ -1289,6 +1334,15 @@
   "violin": [
    {
     "say": "Solo violin",
+    "version": "f11beaa2cdbfca68",
+    "tag": "instruments-6",
+    "date": "2026-12-27T11:04:03+00:00",
+    "file": "violin.instrument",
+    "size": 222609,
+    "sha256": "bf6ef1ca60ea7c5bc9312454873cd6d9eb381e19e9971e517d21641ee142d6bc"
+   },
+   {
+    "say": "Solo violin",
     "version": "b12219989c296ca7",
     "tag": "instruments-5",
     "date": "2026-12-27T09:18:41+00:00",
@@ -1334,6 +1388,15 @@
    }
   ],
   "violins": [
+   {
+    "say": "Violins",
+    "version": "e030e147ba6ea903",
+    "tag": "instruments-6",
+    "date": "2026-12-27T11:04:03+00:00",
+    "file": "violins.instrument",
+    "size": 184861,
+    "sha256": "89999ec419e7c6cd05b97ae65e60a67efb8a759230d45bed0e9b17ebf6fb5650"
+   },
    {
     "say": "Violins",
     "version": "7dfbee6d65ca3e68",
@@ -1902,6 +1965,15 @@
   "tiny violin": [
    {
     "say": "Tiny violin",
+    "version": "a9327207a2a291bd",
+    "tag": "instruments-6",
+    "date": "2026-12-27T11:04:03+00:00",
+    "file": "tiny-violin.instrument",
+    "size": 223574,
+    "sha256": "a728f7f4393c1e696e69db7be4b158cd984a84fa20168db5b3a503e2f03952a3"
+   },
+   {
+    "say": "Tiny violin",
     "version": "7e627647f8333096",
     "tag": "instruments-5",
     "date": "2026-12-27T09:18:41+00:00",
@@ -2303,6 +2375,17 @@
     "file": "toy-piano.instrument",
     "size": 93997,
     "sha256": "157f85b0bbc0b4659b30c0f30237f918d23e7a7cc7cc0f9988c0706325f9a218"
+   }
+  ],
+  "bass trombone": [
+   {
+    "say": "Bass trombone",
+    "version": "4aee63983c05b919",
+    "tag": "instruments-6",
+    "date": "2026-12-27T11:04:03+00:00",
+    "file": "bass-trombone.instrument",
+    "size": 124213,
+    "sha256": "8122a75f321dee103733fbdf936c257e9b16a009bb77d818acb863e50b49abd5"
    }
   ]
  }

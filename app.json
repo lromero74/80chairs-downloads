@@ -2,6 +2,45 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.10.0",
+   "date": "2026-12-27",
+   "needs": 46,
+   "notes": "Choose the room you hear the music in, let the orchestra warm up while you wait, and start long pieces much sooner. The bass trombone joins, too.",
+   "news": [
+    "Choose the room you hear the music in, from a living room to a cathedral, or no room at all, also while it plays.",
+    "While the orchestra gets ready you can hear it warm up, until the conductor taps three times. A switch under the chairs turns that off.",
+    "Long pieces start much sooner. The orchestra plays the beginning first and gets the rest ready while you listen.",
+    "A new instrument: the bass trombone, down to its deepest notes, with two pieces and its story in the library."
+   ],
+   "code": {
+    "file": "80chairs-code-1.10.0.zip",
+    "size": 13667839,
+    "sha256": "aa1289c8ff7e2dab63206cd26ec4b93e3fc481b06c5c623d2603feb40c4b48b4"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.10.0-Linux.zip",
+     "size": 148403627,
+     "sha256": "240f9df60a37c98ce0a86ff965eeb6dc9308834bb3341cc9a7655061f2f40983"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.10.0-Mac-Apple-chip.zip",
+     "size": 145379508,
+     "sha256": "5f0db92ee28c9449ce0105cf0aa9b6b54d0b1e7f082f1f68ce3e1c621879fb23"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.10.0-Mac-Intel-chip.zip",
+     "size": 151332715,
+     "sha256": "f9754dbd93ed9925faa9bb6affa26f4433c0ddff834959c44c037bd0c8749366"
+    },
+    "Windows": {
+     "file": "80Chairs-1.10.0-Windows.zip",
+     "size": 172419114,
+     "sha256": "b798a423b2f9e39e916633645736aac9c52ecb4e30825912067cd5b5af7cbc48"
+    }
+   }
+  },
+  {
    "version": "1.9.1",
    "date": "2026-12-27",
    "needs": 46,
