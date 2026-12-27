@@ -2,6 +2,51 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.9.0",
+   "date": "2026-12-27",
+   "needs": 46,
+   "notes": "Hear every instrument with the others, read its story, find instruments by genre, and sit in the concert hall while the chairs light up. Also new: the names of the instruments stand in one even column, and 80 chairs show how far a download or the orchestra is.",
+   "news": [
+    "Hear an instrument in its place. In the instrument library, both pieces come again with the instruments that would usually play along, each with its own part, and the sheet music of everybody. It begins where it belongs among them, comes to the front for a while, and goes back. In every culture, too. And every piece now plays to the end of its phrase.",
+    "Every instrument has a story. Click one in the instrument library and read where it comes from, and about its life in the culture you have chosen, with the sources below.",
+    "Find instruments by genre, such as jazz, big band, salsa or folk, also together with the culture, in the instrument library and when you choose who plays.",
+    "Sit in the concert hall. Beside the score, the color bars and the waveform there is now a hall with a chair for every musician of the piece, and the chairs light up while they play.",
+    "While something takes a while, 80 chairs light up: for updates, sample scores and the orchestra getting ready. They show what is really done and what is left.",
+    "The names of the instruments stand in one even column, and the music fades out softly before it reaches them.",
+    "Our instruments have a name now: 80HD fonts.",
+    "Very long scores no longer stop the window while their notes are drawn.",
+    "When GitHub, where the updates are kept, is too busy to answer, 80Chairs asks again and then tries another way before it bothers you.",
+    "On Linux, 80Chairs shows its icon, and can add itself to your applications menu. It asks once."
+   ],
+   "code": {
+    "file": "80chairs-code-1.9.0.zip",
+    "size": 13652136,
+    "sha256": "6c64b3189aab17524eda238579be5fd3c00cbc209c24ad648ebe3b3343482b43"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.9.0-Linux.zip",
+     "size": 148258455,
+     "sha256": "7bd66644671e25e0e124811b0c67d9b79c07b161c0676e7f30523ba8f45cf615"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.9.0-Mac-Apple-chip.zip",
+     "size": 145234029,
+     "sha256": "e39ccf69c08fe631c27850e23873f749d32df2542d89b0dddf07241f275a15f0"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.9.0-Mac-Intel-chip.zip",
+     "size": 151187243,
+     "sha256": "b8c06ebd4655cfb52b39ec314af64083484943eab0cfc3c1d0600cca5faf1663"
+    },
+    "Windows": {
+     "file": "80Chairs-1.9.0-Windows.zip",
+     "size": 172274036,
+     "sha256": "4f417484aaaeca2f13a3108215135a175aa9b634c63a234ef69711d864dbd3dc"
+    }
+   }
+  },
+  {
    "version": "1.8.0",
    "date": "2026-12-26",
    "needs": 46,
