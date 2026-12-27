@@ -211,16 +211,16 @@
   },
   {
    "id": "beethoven-symphony-5",
-   "version": 2,
+   "version": 3,
    "date": "2026-12-27",
-   "news": "Played the way a conductor would shape it. The three short notes are short and clear, the whispers are softer, the second theme sings, and the tempo breathes. Every note is still Beethoven's.",
+   "news": "Every instrument has more room: the loudest places are no longer squeezed, so the piece sounds a little softer. The notes are the same.",
    "title": "Symphony No. 5 in C Minor",
    "by": "Ludwig van Beethoven",
    "copyright": "Public domain",
    "length": 421.3,
-   "file": "beethoven-symphony-5-v2.score",
-   "size": 595984,
-   "sha256": "560cb1683eb8fd12bd0a406caf7b6fb2304b9d9d471fc1ec5586b30f50bf33a7",
+   "file": "beethoven-symphony-5-v3.score",
+   "size": 595974,
+   "sha256": "ed59fa9cb7e831eeb12b937bcd91916c07be1aab8b6b6b5cf989483fbbe5eaa1",
    "program": {
     "text": [
      "Four notes, three short and one long, and everyone knows what comes next. Ludwig van Beethoven built almost the whole first movement of his Fifth Symphony out of them. They knock, they whisper, they pass from the violas to the violins to the horns, and even under the gentle second theme the cellos and basses keep tapping them out.",
@@ -231,7 +231,7 @@
     "pictures": [
      {
       "caption": "Three short knocks and a long one",
-      "file": "beethoven-symphony-5-v2-1.jpg",
+      "file": "beethoven-symphony-5-v3-1.jpg",
       "size": 154308,
       "sha256": "c94d5226973a3e1325bcdd91659e53600f9036eb46ebb86ddb12dc9eb6e8a09b"
      }
@@ -258,6 +258,15 @@
    "needs": "1.6.0",
    "older": [
     {
+     "version": 2,
+     "date": "2026-12-27",
+     "news": "Played the way a conductor would shape it. The three short notes are short and clear, the whispers are softer, the second theme sings, and the tempo breathes. Every note is still Beethoven's.",
+     "file": "beethoven-symphony-5-v2.score",
+     "size": 595984,
+     "sha256": "560cb1683eb8fd12bd0a406caf7b6fb2304b9d9d471fc1ec5586b30f50bf33a7",
+     "needs": "1.6.0"
+    },
+    {
      "version": 1,
      "date": "2026-12-26",
      "news": "The first version.",
@@ -270,16 +279,16 @@
   },
   {
    "id": "king-porter-stomp",
-   "version": 1,
-   "date": "2026-12-26",
-   "news": "The first version.",
+   "version": 2,
+   "date": "2026-12-27",
+   "news": "Every instrument has more room: the loudest places are no longer squeezed, so the piece sounds a little softer. The notes are the same.",
    "title": "King Porter Stomp",
    "by": "Jelly Roll Morton",
    "copyright": "Music: public domain. This arrangement © 2026 Louis Romero",
    "length": 172.9,
-   "file": "king-porter-stomp-v1.score",
-   "size": 297717,
-   "sha256": "e727fd0261cd8d96282909211ba7684740b3edc92f44ac85da751a1bc8fb1132",
+   "file": "king-porter-stomp-v2.score",
+   "size": 297713,
+   "sha256": "c99843d3e6fd1659dea473cf9bdcc7d77db10fd0d4872b58e3750d854f169a01",
    "program": {
     "text": [
      "Jelly Roll Morton came up playing piano in New Orleans, and he liked to say that he had invented jazz. He named this stomp after a friend, the pianist Porter King, and in 1923 he recorded it all by himself. A decade later no swing band could do without it.",
@@ -290,7 +299,7 @@
     "pictures": [
      {
       "caption": "The bandstand, about 1925",
-      "file": "king-porter-stomp-v1-1.jpg",
+      "file": "king-porter-stomp-v2-1.jpg",
       "size": 153010,
       "sha256": "43bca889b58d3159791bc97ed02a37325cf8becdbcb50d56ec24ab7eb4039946"
      }
@@ -311,20 +320,30 @@
     ]
    },
    "needs": "1.6.1",
-   "older": []
+   "older": [
+    {
+     "version": 1,
+     "date": "2026-12-26",
+     "news": "The first version.",
+     "file": "king-porter-stomp-v1.score",
+     "size": 297717,
+     "sha256": "e727fd0261cd8d96282909211ba7684740b3edc92f44ac85da751a1bc8fb1132",
+     "needs": "1.6.1"
+    }
+   ]
   },
   {
    "id": "la-escalera-azul",
-   "version": 1,
-   "date": "2026-12-26",
-   "news": "The first version.",
+   "version": 2,
+   "date": "2026-12-27",
+   "news": "Every instrument has more room: the loudest places are no longer squeezed, so the piece sounds a little softer. The notes are the same.",
    "title": "La Escalera Azul",
    "by": "An original salsa",
    "copyright": "© 2026 Louis Romero",
    "length": 183.5,
-   "file": "la-escalera-azul-v1.score",
-   "size": 378328,
-   "sha256": "91f4de0cbf6d3061a84516c6d0d2a86e272a0a388b6e8e9e397b92cccf978f0c",
+   "file": "la-escalera-azul-v2.score",
+   "size": 378322,
+   "sha256": "b0eb97e8b1f5d67a4f1083ea455f5e805dda075b740dc2c751cd5c11e73ee0d5",
    "program": {
     "text": [
      "The name means the blue staircase. It is a new piece, written for 80Chairs. The trumpets carry a tune that climbs one step at a time and keeps reaching a little higher, and at the end the whole band runs up to the roof together.",
@@ -335,7 +354,7 @@
     "pictures": [
      {
       "caption": "The band has left its things on the stairs",
-      "file": "la-escalera-azul-v1-1.jpg",
+      "file": "la-escalera-azul-v2-1.jpg",
       "size": 152074,
       "sha256": "a4c4c7e017bd432cd653abb30d0e422d6ba04b89bb72412bf060bd8a721415f9"
      }
@@ -356,20 +375,30 @@
     ]
    },
    "needs": "1.6.1",
-   "older": []
+   "older": [
+    {
+     "version": 1,
+     "date": "2026-12-26",
+     "news": "The first version.",
+     "file": "la-escalera-azul-v1.score",
+     "size": 378328,
+     "sha256": "91f4de0cbf6d3061a84516c6d0d2a86e272a0a388b6e8e9e397b92cccf978f0c",
+     "needs": "1.6.1"
+    }
+   ]
   },
   {
    "id": "el-manisero",
-   "version": 1,
-   "date": "2026-12-26",
-   "news": "The first version.",
+   "version": 2,
+   "date": "2026-12-27",
+   "news": "Every instrument has more room: the loudest places are no longer squeezed, so the piece sounds a little softer. The notes are the same.",
    "title": "El Manisero",
    "by": "Moisés Simons",
    "copyright": "Arrangement © 2026 Louis Romero",
    "length": 175.1,
-   "file": "el-manisero-v1.score",
-   "size": 308631,
-   "sha256": "53557fa870a749e2612a2e45eebcfba6cf9b167954166055b8c15d11557ae522",
+   "file": "el-manisero-v2.score",
+   "size": 308616,
+   "sha256": "7d5f8cdaa6ad871be9a406780a78a927d60ae807559b99bbfa61224ce5f5c17a",
    "program": {
     "text": [
      "A man walks down a street in Havana, selling hot peanuts in paper cones and singing so that people come to their windows. Moisés Simons (1889 to 1945) turned that call into a song in 1928. As The Peanut Vendor it went around the world, and it opened the door for Cuban music almost everywhere.",
@@ -380,7 +409,7 @@
     "pictures": [
      {
       "caption": "Hot peanuts, fresh from the little stove",
-      "file": "el-manisero-v1-1.jpg",
+      "file": "el-manisero-v2-1.jpg",
       "size": 129976,
       "sha256": "650b85bfc89b3ea37f783fc162371a71d4d2d3d973706a3fa8e572d2a04a7489"
      }
@@ -405,7 +434,17 @@
     ]
    },
    "needs": "1.6.1",
-   "older": []
+   "older": [
+    {
+     "version": 1,
+     "date": "2026-12-26",
+     "news": "The first version.",
+     "file": "el-manisero-v1.score",
+     "size": 308631,
+     "sha256": "53557fa870a749e2612a2e45eebcfba6cf9b167954166055b8c15d11557ae522",
+     "needs": "1.6.1"
+    }
+   ]
   }
  ]
 }
