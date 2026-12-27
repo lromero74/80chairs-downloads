@@ -2,6 +2,44 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.9.1",
+   "date": "2026-12-27",
+   "needs": 46,
+   "notes": "Updates and sample scores come from 80chairs.com now, with GitHub as the way around when it does not answer, so a bad day on one server no longer keeps them from you. The pictures of the sample scores stay on your computer once they have arrived.",
+   "news": [
+    "Updates and sample scores come from 80chairs.com now, with GitHub as the way around when it does not answer. So a bad day on one server no longer keeps them from you.",
+    "The pictures of the sample scores stay on your computer once they have arrived, and no longer go missing when 80Chairs opens.",
+    "The note between the waiting chairs is one clean shape."
+   ],
+   "code": {
+    "file": "80chairs-code-1.9.1.zip",
+    "size": 13652717,
+    "sha256": "91cb56cbb77ea5231ff9454cdf3876916097fef783de95918d96a37b79e34d96"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.9.1-Linux.zip",
+     "size": 148259036,
+     "sha256": "0a881ff3865a0d324b36ab9e6227fb9fc4ad70c8c0abb1e2c34d3b834dcae2c0"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.9.1-Mac-Apple-chip.zip",
+     "size": 145234627,
+     "sha256": "ffeb5faea86d8a8f72b759eb95d808af5d1b4e0b65373a8b4935fe3616b1ed02"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.9.1-Mac-Intel-chip.zip",
+     "size": 151187829,
+     "sha256": "93285d0b4d2d729cca667cf9b973f1ca3c2dacb2fe899f97f4cb6be18fc33e26"
+    },
+    "Windows": {
+     "file": "80Chairs-1.9.1-Windows.zip",
+     "size": 172274617,
+     "sha256": "a4c0be82491e0647d76b42435dd458758309a74b1c0a345d6c0e52e1098413b9"
+    }
+   }
+  },
+  {
    "version": "1.9.0",
    "date": "2026-12-27",
    "needs": 46,

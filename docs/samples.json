@@ -1,0 +1,411 @@
+{
+ "format": 1,
+ "samples": [
+  {
+   "id": "the-moon-has-the-hiccups",
+   "version": 3,
+   "date": "2026-12-26",
+   "news": "The sixth sketch. New instruments play in it: an accordion for Grandma Willow, a musical saw for the moon's two sad notes, tiny violins, and wordless children's voices for the lullaby. New pictures, too.",
+   "title": "The Moon Has the Hiccups, the Whole Score",
+   "by": "Sixth sketch, in 89 pieces. Music for a film directed by Louis Romero.",
+   "copyright": "© 2026 Louis Romero. All rights reserved.",
+   "length": 721.2,
+   "file": "the-moon-has-the-hiccups-v3.score",
+   "size": 450869,
+   "sha256": "9d5b7bdee328eec7bc5c41e469b48f0a13173efcdea0d5b73a69ba016a7726f9",
+   "program": {
+    "text": [
+     "Welcome, and thank you for listening. This is the music for a children's film that is still being made. It is about Pip, a small rabbit who sets out at bedtime to cure the moon's hiccups.",
+     "Every note is here for you to see. Nothing was recorded: the pianos, the trumpets, the strings and the children who sing are made of code, and they play the score on your own computer. So you can look inside it, change it, and hear what your change does.",
+     "The film is made with AI, and we'd like to be open about what that means. ChatGPT thought up the story and wrote the screenplay. Claude wrote the music and built the instruments. Louis Romero directs. Lou chose the main tune out of three, sent instruments back when they sounded wrong, and decided when they were good enough to keep.",
+     "That took many rounds. The pianos sounded plucked, so they were built again. The trumpets slid from note to note, so they were built again too. This is the sixth version of the score, and it is still a sketch. New in it: a small accordion for Grandma Willow's midnight tea, tiny violins for the hedgehogs, Pip humming the lullaby, and the whole valley singing along without words.",
+     "Two things to listen for: the moon has two lonely notes that sag and stop, and a hiccup keeps taking away the last note of the lullaby. See if you can hear when it finally comes home.",
+     "A lot of care goes into this little film. We hope you can hear it, and that you'll want to see the rest. The notes below tell the story of the first five scenes. How it ends, we'll leave for the film."
+    ],
+    "pictures": [
+     {
+      "caption": "The moon, just as it happens. From Scene 1, in progress.",
+      "file": "the-moon-has-the-hiccups-v3-1.jpg",
+      "size": 50039,
+      "sha256": "0dc1b77dad3244ff26fae2b93dbd4431fd752d477418747fcc14a94d325d8ac2"
+     },
+     {
+      "caption": "Pip at the window, wondering how to help. From Scene 1, in progress.",
+      "file": "the-moon-has-the-hiccups-v3-2.jpg",
+      "size": 56737,
+      "sha256": "95e583ae46c9d54b9674f77e5858924e67fdac987911562be3d375abd4a8fb07"
+     },
+     {
+      "caption": "Every hiccup is a little bit of magic. From Scene 1, in progress.",
+      "file": "the-moon-has-the-hiccups-v3-3.jpg",
+      "size": 99785,
+      "sha256": "dff7dcd4e401303c992e2d4c475ac3f1e238973bc4f839ab59133b27909c6f14"
+     }
+    ],
+    "credits": [
+     [
+      "Film directed by",
+      "Louis Romero"
+     ],
+     [
+      "Music and instruments",
+      "Claude (Anthropic)"
+     ],
+     [
+      "Story and screenplay",
+      "ChatGPT (OpenAI)"
+     ],
+     [
+      "Character design",
+      "Codex and ChatGPT image generation (OpenAI)"
+     ],
+     [
+      "Pictures",
+      "Muse (Meta), from the film's own designs"
+     ],
+     [
+      "Instruments measured from",
+      "VSCO 2 Community Edition (Versilian Studios and Ivy Audio), Salamander Grand Piano (Alexander Holm, CC BY 3.0), MTG Solo Saxophones (Music Technology Group, Universitat Pompeu Fabra, CC BY 4.0), epic-choir by thepok, made from VocalSet (Wilkins, Seetharaman, Wahl and Pardo, both CC BY 4.0), and other free recordings. None of them is in the sound."
+     ]
+    ]
+   },
+   "needs": "1.6.0",
+   "older": [
+    {
+     "version": 2,
+     "date": "2026-12-25",
+     "news": "Titles written properly, a composer's line for printing, and nothing on the page that hints at how the film ends. The music is the same.",
+     "file": "the-moon-has-the-hiccups-v2.score",
+     "size": 347318,
+     "sha256": "6d0ff0e11ac8f52f60a2018b5d3943d9bca0c671ca43bf870bd3408c57172ca7",
+     "needs": "1.2.0"
+    }
+   ]
+  },
+  {
+   "id": "a-lantern-in-every-window",
+   "version": 1,
+   "date": "2026-12-25",
+   "news": "The first version.",
+   "title": "A Lantern in Every Window",
+   "by": "Music by Claude, directed by Louis Romero",
+   "copyright": "© 2026 Louis Romero. All rights reserved.",
+   "length": 619.9,
+   "file": "a-lantern-in-every-window-v1.score",
+   "size": 177859,
+   "sha256": "d9c94c825909a960c8835744a9e6fcf90374c20d665cca8ba94f111e63ee8b97",
+   "program": {
+    "text": [
+     "Merry Christmas, and thank you for listening.",
+     "It is Christmas Eve, and snow has just begun to fall on a small valley. One lantern is lit in one window. A clarinet plays its tune. Then an oboe takes it, then the cellos, and the light goes on from house to house.",
+     "There is a waltz for the snow and a dance in the square. Then the dancing stops, because one window is still dark. A cello sits there alone. It tries the lantern tune, but it can't quite reach the high note. A violin comes to the door and plays it the way it should go.",
+     "Listen for how that tune begins: two small steps, and then a big reach upward. Each time, it reaches out a hand. By the end the whole orchestra is reaching together, and a second tune in the brass turns out to fit right on top of the first.",
+     "Every tune here is new, and no carol is quoted. Nothing in it is a recording either. Every instrument is made of code and plays the score on your own computer, so you can open it up, see who has the melody, change a note, and hear what your change does."
+    ],
+    "pictures": [
+     {
+      "caption": "The valley, with almost every window lit.",
+      "file": "a-lantern-in-every-window-v1-1.jpg",
+      "size": 71514,
+      "sha256": "8772a6da9cda4a31d924bb602b50f4a5b0ca2eb74d68426704caa26fa2624e4f"
+     }
+    ],
+    "credits": [
+     [
+      "Music",
+      "Claude (Anthropic)"
+     ],
+     [
+      "Directed by",
+      "Louis Romero"
+     ],
+     [
+      "Instruments",
+      "Built in code by Claude, chosen by ear by Louis Romero"
+     ],
+     [
+      "Instruments measured from",
+      "VSCO 2 Community Edition (Versilian Studios and Ivy Audio), Salamander Grand Piano (Alexander Holm, CC BY 3.0) and other free recordings. None of them is in the sound."
+     ]
+    ]
+   },
+   "needs": "1.3.0",
+   "older": []
+  },
+  {
+   "id": "an-hour-with-the-moon",
+   "version": 1,
+   "date": "2026-12-26",
+   "news": "",
+   "title": "An Hour With the Moon",
+   "by": "35 pieces. Music by Claude, directed by Louis Romero.",
+   "copyright": "© 2026 Louis Romero. All rights reserved.",
+   "length": 3561.0,
+   "file": "an-hour-with-the-moon-v1.score",
+   "size": 827576,
+   "sha256": "0931e6e82503cbf9e17666995ae5dbf34fd578cf350750a1ef0741be5df2a18b",
+   "program": {
+    "text": [
+     "Welcome to a whole hour in Clover Valley, where the moon has the hiccups and a small rabbit named Pip has made up his mind to help.",
+     "These pieces grew out of the music for The Moon Has the Hiccups, a children's film that is still being made. In a film, a tune often gets only a few seconds before something falls into a flowerpot. Here every tune may finish what it wanted to say.",
+     "So the snail gets all the way across the garden. The hedgehogs sing a round in which nobody is ever wrong. The frogs jump in, the pillows march, very proud and slightly soft underfoot, and long after bedtime a muted trumpet finds the blue side of the moon.",
+     "If you like to look under the hood, follow the scales. Almost every piece tries a different one, from the friendly Mixolydian of the valley at dusk to the shaky Locrian of a mouse who must not be heard near the cheese. The notes with each piece say what to listen for.",
+     "Nothing here was recorded. Every instrument is made of code and plays the score on your own computer, so you can open any piece, see who has the tune, change a note, and hear what your change does. Claude wrote the music. Louis Romero listened, asked for more, and decided what stays.",
+     "Play it from beginning to end with the lights low, or pick one piece before bed. Thank you for listening."
+    ],
+    "pictures": [
+     {
+      "caption": "Clover Valley folds itself up for the night.",
+      "file": "an-hour-with-the-moon-v1-1.jpg",
+      "size": 83062,
+      "sha256": "ca3871ae6eaafd2f271058d98f7e358d455d2cb1a14d42f0e7b5d01094ba6d3f"
+     },
+     {
+      "caption": "Something seen for one second, and wished on for a year.",
+      "file": "an-hour-with-the-moon-v1-2.jpg",
+      "size": 56246,
+      "sha256": "939537996efa1afd3240e4860a0ca6812d65b7d3ab4aa97249914f860187b29d"
+     },
+     {
+      "caption": "Papa, Mama and Hoglet, long asleep.",
+      "file": "an-hour-with-the-moon-v1-3.jpg",
+      "size": 96192,
+      "sha256": "94bf10d16144601db7d802f3da2dcba1abda0006a2a866f45da112024f9d6693"
+     },
+     {
+      "caption": "The snail tucks himself in.",
+      "file": "an-hour-with-the-moon-v1-4.jpg",
+      "size": 64571,
+      "sha256": "bb73bedfe33152607fd6299b3f0a2e07bd61fe627019d9645af003631042d93e"
+     }
+    ],
+    "credits": [
+     [
+      "Directed by",
+      "Louis Romero"
+     ],
+     [
+      "Music and instruments",
+      "Claude (Anthropic)"
+     ],
+     [
+      "Story and screenplay of the film",
+      "ChatGPT (OpenAI)"
+     ],
+     [
+      "Character design",
+      "Codex and ChatGPT image generation (OpenAI)"
+     ],
+     [
+      "Pictures",
+      "Muse (Meta), from the film's own designs"
+     ],
+     [
+      "Instruments measured from",
+      "VSCO 2 Community Edition (Versilian Studios and Ivy Audio), Salamander Grand Piano (Alexander Holm, CC BY 3.0), MTG Solo Saxophones (Music Technology Group, Universitat Pompeu Fabra, CC BY 4.0), epic-choir by thepok, made from VocalSet (Wilkins, Seetharaman, Wahl and Pardo, both CC BY 4.0), and other free recordings. None of them is in the sound."
+     ]
+    ]
+   },
+   "needs": "1.6.0",
+   "older": []
+  },
+  {
+   "id": "beethoven-symphony-5",
+   "version": 2,
+   "date": "2026-12-27",
+   "news": "Played the way a conductor would shape it. The three short notes are short and clear, the whispers are softer, the second theme sings, and the tempo breathes. Every note is still Beethoven's.",
+   "title": "Symphony No. 5 in C Minor",
+   "by": "Ludwig van Beethoven",
+   "copyright": "Public domain",
+   "length": 421.3,
+   "file": "beethoven-symphony-5-v2.score",
+   "size": 595984,
+   "sha256": "560cb1683eb8fd12bd0a406caf7b6fb2304b9d9d471fc1ec5586b30f50bf33a7",
+   "program": {
+    "text": [
+     "Four notes, three short and one long, and everyone knows what comes next. Ludwig van Beethoven built almost the whole first movement of his Fifth Symphony out of them. They knock, they whisper, they pass from the violas to the violins to the horns, and even under the gentle second theme the cellos and basses keep tapping them out.",
+     "He worked on the symphony for about four years, while his hearing was failing, and led its first performance himself in Vienna on 22 December 1808. The hall was freezing, the concert lasted about four hours, and the orchestra had hardly rehearsed.",
+     "This is the first movement, Allegro con brio, complete and with its repeat, for the orchestra he wrote it for: flutes, oboes, clarinets, bassoons, horns, trumpets, timpani and strings. Mute everyone but the violas and see how often those four notes come by. Then listen for the lone oboe after everything stops, about four and a half minutes in.",
+     "The notes are Beethoven's, with nothing added or left out. How they are played is our reading, as every conductor has one: how fast each passage goes and where it breathes, how the loudness grows inside his marks, and which notes are short, heavy or sung."
+    ],
+    "pictures": [
+     {
+      "caption": "Three short knocks and a long one",
+      "file": "beethoven-symphony-5-v2-1.jpg",
+      "size": 154308,
+      "sha256": "c94d5226973a3e1325bcdd91659e53600f9036eb46ebb86ddb12dc9eb6e8a09b"
+     }
+    ],
+    "credits": [
+     [
+      "Music",
+      "Ludwig van Beethoven, Op. 67, first performed in 1808"
+     ],
+     [
+      "Score",
+      "Read from the free edition by Stelios Samelis and Johannes Heinecke for the Mutopia Project (public domain), after Breitkopf & Härtel, 1862"
+     ],
+     [
+      "Balance and playing",
+      "Claude, directed by Louis Romero"
+     ],
+     [
+      "Artwork",
+      "Claude, drawn in code"
+     ]
+    ]
+   },
+   "needs": "1.6.0",
+   "older": [
+    {
+     "version": 1,
+     "date": "2026-12-26",
+     "news": "The first version.",
+     "file": "beethoven-symphony-5-v1.score",
+     "size": 393081,
+     "sha256": "1389945a31c3bd0a5fed6a361eb5ba12a778c560d487bc62dcbbe231cc6cd2b6",
+     "needs": "1.6.0"
+    }
+   ]
+  },
+  {
+   "id": "king-porter-stomp",
+   "version": 1,
+   "date": "2026-12-26",
+   "news": "The first version.",
+   "title": "King Porter Stomp",
+   "by": "Jelly Roll Morton",
+   "copyright": "Music: public domain. This arrangement © 2026 Louis Romero",
+   "length": 172.9,
+   "file": "king-porter-stomp-v1.score",
+   "size": 297717,
+   "sha256": "e727fd0261cd8d96282909211ba7684740b3edc92f44ac85da751a1bc8fb1132",
+   "program": {
+    "text": [
+     "Jelly Roll Morton came up playing piano in New Orleans, and he liked to say that he had invented jazz. He named this stomp after a friend, the pianist Porter King, and in 1923 he recorded it all by himself. A decade later no swing band could do without it.",
+     "This is a new version for big band. The tune, the chords and the bass line come from Morton's own printed piano piece of the 1920s. Who plays what is new, and so are both solos, one for tenor sax and one for trumpet. Nothing is taken from the famous band versions of the 1930s.",
+     "In the middle the whole band steps back and the piano plays Morton's trio almost exactly as he had it printed. The last part is the riff everyone waits for: first the saxophones call and the brass answer, then the trumpets take over and the saxophones run through the gaps.",
+     "The eighth notes are written plainly and played with a swing, the way jazz musicians read them. Try muting everything but the piano, guitar, bass and drums to hear what keeps a big band on its feet."
+    ],
+    "pictures": [
+     {
+      "caption": "The bandstand, about 1925",
+      "file": "king-porter-stomp-v1-1.jpg",
+      "size": 153010,
+      "sha256": "43bca889b58d3159791bc97ed02a37325cf8becdbcb50d56ec24ab7eb4039946"
+     }
+    ],
+    "credits": [
+     [
+      "Music",
+      "Jelly Roll Morton, from his piano version published by Melrose Bros., Chicago"
+     ],
+     [
+      "Arrangement and solos",
+      "Claude, directed by Louis Romero"
+     ],
+     [
+      "Artwork",
+      "Claude, drawn in code"
+     ]
+    ]
+   },
+   "needs": "1.6.1",
+   "older": []
+  },
+  {
+   "id": "la-escalera-azul",
+   "version": 1,
+   "date": "2026-12-26",
+   "news": "The first version.",
+   "title": "La Escalera Azul",
+   "by": "An original salsa",
+   "copyright": "© 2026 Louis Romero",
+   "length": 183.5,
+   "file": "la-escalera-azul-v1.score",
+   "size": 378328,
+   "sha256": "91f4de0cbf6d3061a84516c6d0d2a86e272a0a388b6e8e9e397b92cccf978f0c",
+   "program": {
+    "text": [
+     "The name means the blue staircase. It is a new piece, written for 80Chairs. The trumpets carry a tune that climbs one step at a time and keeps reaching a little higher, and at the end the whole band runs up to the roof together.",
+     "Underneath is the way salsa is built. The claves tap five strokes over two measures, two and then three, from the first measure to the last, and everybody else fits around them. The piano repeats its montuno, the bass arrives early on purpose, and the congas, bongos, timbales, guiro and maracas each have their own small job.",
+     "A trombone sings the verse. Then the low horns call and a flute answers, the piano takes a solo, the timbales take another, and the brass stack up for the mambo before the tune comes home.",
+     "Try muting everybody but the claves, and add the players back one at a time. You will hear why no one can stand still."
+    ],
+    "pictures": [
+     {
+      "caption": "The band has left its things on the stairs",
+      "file": "la-escalera-azul-v1-1.jpg",
+      "size": 152074,
+      "sha256": "a4c4c7e017bd432cd653abb30d0e422d6ba04b89bb72412bf060bd8a721415f9"
+     }
+    ],
+    "credits": [
+     [
+      "Music and solos",
+      "Claude, directed by Louis Romero"
+     ],
+     [
+      "Rhythms",
+      "The clave, tumbao, cáscara and montuno patterns come from Cuban son and the salsa bands that followed"
+     ],
+     [
+      "Artwork",
+      "Claude, drawn in code"
+     ]
+    ]
+   },
+   "needs": "1.6.1",
+   "older": []
+  },
+  {
+   "id": "el-manisero",
+   "version": 1,
+   "date": "2026-12-26",
+   "news": "The first version.",
+   "title": "El Manisero",
+   "by": "Moisés Simons",
+   "copyright": "Arrangement © 2026 Louis Romero",
+   "length": 175.1,
+   "file": "el-manisero-v1.score",
+   "size": 308631,
+   "sha256": "53557fa870a749e2612a2e45eebcfba6cf9b167954166055b8c15d11557ae522",
+   "program": {
+    "text": [
+     "A man walks down a street in Havana, selling hot peanuts in paper cones and singing so that people come to their windows. Moisés Simons (1889 to 1945) turned that call into a song in 1928. As The Peanut Vendor it went around the world, and it opened the door for Cuban music almost everywhere.",
+     "This is a new arrangement without words, made from Simons's own handwritten score. The piano plays the little pattern he wrote for it, which hardly ever stops. The maracas are his too, and the claves tap the two and three strokes that hold everything together.",
+     "Listen for the muted trumpet: that is the vendor's call, two notes and a long wait. The clarinet starts the song, the flute takes a solo of our own, and then everybody plays the song again in a new key.",
+     "Near the end comes a much older street cry, which Simons wrote on the last page of his manuscript. After that the call is heard twice more, softer each time. He has turned the corner."
+    ],
+    "pictures": [
+     {
+      "caption": "Hot peanuts, fresh from the little stove",
+      "file": "el-manisero-v1-1.jpg",
+      "size": 129976,
+      "sha256": "650b85bfc89b3ea37f783fc162371a71d4d2d3d973706a3fa8e572d2a04a7489"
+     }
+    ],
+    "credits": [
+     [
+      "Music",
+      "Moisés Simons, 1928"
+     ],
+     [
+      "Arrangement and flute solo",
+      "Claude, directed by Louis Romero"
+     ],
+     [
+      "Source",
+      "Simons's manuscript of 1928, in the public domain"
+     ],
+     [
+      "Artwork",
+      "Claude, drawn in code"
+     ]
+    ]
+   },
+   "needs": "1.6.1",
+   "older": []
+  }
+ ]
+}

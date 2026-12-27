@@ -1,0 +1,427 @@
+{
+ "format": 1,
+ "versions": [
+  {
+   "version": "1.9.1",
+   "date": "2026-12-27",
+   "needs": 46,
+   "notes": "Updates and sample scores come from 80chairs.com now, with GitHub as the way around when it does not answer, so a bad day on one server no longer keeps them from you. The pictures of the sample scores stay on your computer once they have arrived.",
+   "news": [
+    "Updates and sample scores come from 80chairs.com now, with GitHub as the way around when it does not answer. So a bad day on one server no longer keeps them from you.",
+    "The pictures of the sample scores stay on your computer once they have arrived, and no longer go missing when 80Chairs opens.",
+    "The note between the waiting chairs is one clean shape."
+   ],
+   "code": {
+    "file": "80chairs-code-1.9.1.zip",
+    "size": 13652717,
+    "sha256": "91cb56cbb77ea5231ff9454cdf3876916097fef783de95918d96a37b79e34d96"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.9.1-Linux.zip",
+     "size": 148259036,
+     "sha256": "0a881ff3865a0d324b36ab9e6227fb9fc4ad70c8c0abb1e2c34d3b834dcae2c0"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.9.1-Mac-Apple-chip.zip",
+     "size": 145234627,
+     "sha256": "ffeb5faea86d8a8f72b759eb95d808af5d1b4e0b65373a8b4935fe3616b1ed02"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.9.1-Mac-Intel-chip.zip",
+     "size": 151187829,
+     "sha256": "93285d0b4d2d729cca667cf9b973f1ca3c2dacb2fe899f97f4cb6be18fc33e26"
+    },
+    "Windows": {
+     "file": "80Chairs-1.9.1-Windows.zip",
+     "size": 172274617,
+     "sha256": "a4c0be82491e0647d76b42435dd458758309a74b1c0a345d6c0e52e1098413b9"
+    }
+   }
+  },
+  {
+   "version": "1.9.0",
+   "date": "2026-12-27",
+   "needs": 46,
+   "notes": "Hear every instrument with the others, read its story, find instruments by genre, and sit in the concert hall while the chairs light up. Also new: the names of the instruments stand in one even column, and 80 chairs show how far a download or the orchestra is.",
+   "news": [
+    "Hear an instrument in its place. In the instrument library, both pieces come again with the instruments that would usually play along, each with its own part, and the sheet music of everybody. It begins where it belongs among them, comes to the front for a while, and goes back. In every culture, too. And every piece now plays to the end of its phrase.",
+    "Every instrument has a story. Click one in the instrument library and read where it comes from, and about its life in the culture you have chosen, with the sources below.",
+    "Find instruments by genre, such as jazz, big band, salsa or folk, also together with the culture, in the instrument library and when you choose who plays.",
+    "Sit in the concert hall. Beside the score, the color bars and the waveform there is now a hall with a chair for every musician of the piece, and the chairs light up while they play.",
+    "While something takes a while, 80 chairs light up: for updates, sample scores and the orchestra getting ready. They show what is really done and what is left.",
+    "The names of the instruments stand in one even column, and the music fades out softly before it reaches them.",
+    "Our instruments have a name now: 80HD fonts.",
+    "Very long scores no longer stop the window while their notes are drawn.",
+    "When GitHub, where the updates are kept, is too busy to answer, 80Chairs asks again and then tries another way before it bothers you.",
+    "On Linux, 80Chairs shows its icon, and can add itself to your applications menu. It asks once."
+   ],
+   "code": {
+    "file": "80chairs-code-1.9.0.zip",
+    "size": 13652136,
+    "sha256": "6c64b3189aab17524eda238579be5fd3c00cbc209c24ad648ebe3b3343482b43"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.9.0-Linux.zip",
+     "size": 148258455,
+     "sha256": "7bd66644671e25e0e124811b0c67d9b79c07b161c0676e7f30523ba8f45cf615"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.9.0-Mac-Apple-chip.zip",
+     "size": 145234029,
+     "sha256": "e39ccf69c08fe631c27850e23873f749d32df2542d89b0dddf07241f275a15f0"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.9.0-Mac-Intel-chip.zip",
+     "size": 151187243,
+     "sha256": "b8c06ebd4655cfb52b39ec314af64083484943eab0cfc3c1d0600cca5faf1663"
+    },
+    "Windows": {
+     "file": "80Chairs-1.9.0-Windows.zip",
+     "size": 172274036,
+     "sha256": "4f417484aaaeca2f13a3108215135a175aa9b634c63a234ef69711d864dbd3dc"
+    }
+   }
+  },
+  {
+   "version": "1.8.0",
+   "date": "2026-12-26",
+   "needs": 46,
+   "notes": "Long scores open many times faster and no longer freeze the window, and going between the sheet music, the color bars and the waveform happens at once. New: pin a comment to the measure you hear, see who has the melody, and compare with the version before in one click.",
+   "news": [
+    "Say what you hear, where you hear it. Press Comment while the music plays and type, for example, too loud here. The music goes on, and your words are pinned to the measure. One click copies all of them for whoever writes the score.",
+    "See who has the melody. Press Melody, and whoever has it is marked in color, in the score and in the color bars, with a warning where another player may cover it.",
+    "Before and after in one click. Press Before while the music plays, and the version before goes on from the same place, equally loud. Press it again to come back.",
+    "Every score you open is remembered, so when someone changes the file, you can hear how it was.",
+    "Long scores open many times faster, and the window no longer freezes when they open or when its size changes.",
+    "Going from the sheet music to the color bars or the waveform and back happens at once, also while the music plays."
+   ],
+   "code": {
+    "file": "80chairs-code-1.8.0.zip",
+    "size": 13394055,
+    "sha256": "9388a55eb6cfc2d77c074f5e40739289ccb70b1085227292569882e25924ad70"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.8.0-Linux.zip",
+     "size": 147558876,
+     "sha256": "60b9dddc2a39843d7bce5295b2c1d90239b2a242c75d3e39d986f7a6036b6c47"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.8.0-Mac-Apple-chip.zip",
+     "size": 144533850,
+     "sha256": "21ab36477b8d21a1688d614975166348b1b0516a269ddc2e8b4074fcbbbf0386"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.8.0-Mac-Intel-chip.zip",
+     "size": 150487076,
+     "sha256": "44aa7368bf2b242aeb2621adde9cfe3c03e2424d6147dd40717a57b54da440fe"
+    },
+    "Windows": {
+     "file": "80Chairs-1.8.0-Windows.zip",
+     "size": 171574458,
+     "sha256": "a7618fabe229f465603f9582a23bc2d94d2d655ecfc4519c0976925244ba1527"
+    }
+   }
+  },
+  {
+   "version": "1.7.0",
+   "date": "2026-12-26",
+   "needs": 46,
+   "notes": "See the music three ways: the score, color bars as long as each note and as high as its pitch, or the waveform of every player. In the instrument library, choose a culture, and the scale, the tunes and the rhythms come from there.",
+   "news": [
+    "See the music three ways. Beside the score there are now color bars, as long as each note and as high as its pitch, and the waveform of every player. Click anywhere in them to go there.",
+    "Choose a culture in the instrument library, and the scale, the tunes and the rhythms come from there: old ones that belong to everybody, and a few new ones of ours.",
+    "A score that is timed to a film is played by the orchestra when you open it without the film's list of moments. Until now it kept its rough sound."
+   ],
+   "code": {
+    "file": "80chairs-code-1.7.0.zip",
+    "size": 13373778,
+    "sha256": "53ff56bbef6d8d18c15b4ef72ce7257ff402a7b2f68b0a0bad73e1a699e8a3e5"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.7.0-Linux.zip",
+     "size": 139666701,
+     "sha256": "e27a80ebf5858794b4c378de0bdfdbd0837a116824091b9564997352e11996f6"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.7.0-Mac-Apple-chip.zip",
+     "size": 136639045,
+     "sha256": "2060526dd6f8636fc24db69ea78e0f9857bdf2d112c78a16a430cae760f05272"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.7.0-Mac-Intel-chip.zip",
+     "size": 142592255,
+     "sha256": "5f1beacfdf464953f37fb065602bd6bd29a4694e29734e8042faede3d4485a21"
+    },
+    "Windows": {
+     "file": "80Chairs-1.7.0-Windows.zip",
+     "size": 163682282,
+     "sha256": "f0df59e52c0c9ea8644d2b7cedc0063360f328bba3fba6973c62cc16bfbaee0f"
+    }
+   }
+  },
+  {
+   "version": "1.6.1",
+   "date": "2026-12-26",
+   "needs": 46,
+   "notes": "Every instrument's examples are full lines now, at their real tempo and with their sheet music. Sharps, flats and naturals that were missing from the page are there. And your scores can move to a folder called 80Chairs.",
+   "news": [
+    "Sharps, flats and naturals that are not in the key are printed now, on the page, on paper and in MusicXML. Until now they were heard but missing from the notes.",
+    "The three examples of every instrument are full lines of at least four measures, at the tempo they are really played.",
+    "The sheet music of the example you pick is shown below it, large enough to read along.",
+    "Scores can swing: in jazz, the second of two eighth notes comes a little later.",
+    "Your scores can move to a folder called 80Chairs. If you still have the older Score Player folder, 80Chairs asks first.",
+    "Words above a drum set played with brushes stand once, and no longer over each other."
+   ],
+   "code": {
+    "file": "80chairs-code-1.6.1.zip",
+    "size": 13352586,
+    "sha256": "2696c1738b0d264a2815125a055c39baf72f4ad2759fcbcae9d9af623e6f77c3"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.6.1-Linux.zip",
+     "size": 139645293,
+     "sha256": "602a83d836ca90325302bd7ae823a0f88a0590acc9c0f71d290c53c70f4e12be"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.6.1-Mac-Apple-chip.zip",
+     "size": 136617448,
+     "sha256": "6cafda63e0fffb9c9950f4319d4e61db32bf90c9dcd2117497b7f5bb12f9696e"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.6.1-Mac-Intel-chip.zip",
+     "size": 142570660,
+     "sha256": "a19b8edc60d7679c1872dde8ec17240d66082327f28aa9956df8f32463941482"
+    },
+    "Windows": {
+     "file": "80Chairs-1.6.1-Windows.zip",
+     "size": 163660874,
+     "sha256": "33dca1cf5df0317c20c3bfdb41084836db904936c040e053bb7ddaddaa71b74d"
+    }
+   }
+  },
+  {
+   "version": "1.6.0",
+   "date": "2026-12-26",
+   "needs": 46,
+   "notes": "Click any instrument in the library and hear it: a scale, a tune that suits it, and a show piece. Find instruments by where in the world they are at home. Drum sets are written the usual way. And 25 instruments are new, from saxophones and marimba to a musical saw.",
+   "news": [
+    "Drum sets are written the usual way: a place for every piece, crosses for cymbals, a circle for the open hi-hat, ghost notes in parentheses, hands up and feet down.",
+    "Write a beat with clicks. A click on a stroke adds a piece to it, and the arrow keys change the piece.",
+    "Click an instrument in the library to hear it: the same scale for all, a tune that suits it, and a show piece.",
+    "Find instruments by where in the world they are at home, in the library and when you choose who plays.",
+    "New to play with: saxophones, bass clarinet, a drum set, xylophone, marimba, vibraphone, tubular bells, crotales, nine more flutes and recorders, accordion, musical saw, a tiny violin and children's voices."
+   ],
+   "code": {
+    "file": "80chairs-code-1.6.0.zip",
+    "size": 13347725,
+    "sha256": "932152ca8feb4de9393e2f125bedb04c6d8111aa7d427ca34686de9c6a843855"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.6.0-Linux.zip",
+     "size": 139640432,
+     "sha256": "b2092ece8af4e5ebebc8d3bd47ef304c75f23a1b866f849702f047c0656db538"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.6.0-Mac-Apple-chip.zip",
+     "size": 136612584,
+     "sha256": "48cefa26747a43b11218f3fae995bf22f682af0179f1f0dd4d0e823a382a36de"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.6.0-Mac-Intel-chip.zip",
+     "size": 142565802,
+     "sha256": "700e5d381c5d2e1b69e02cf247383c5a4c4e1270016245cb7db811a4613b5f5a"
+    },
+    "Windows": {
+     "file": "80Chairs-1.6.0-Windows.zip",
+     "size": 163656014,
+     "sha256": "dea1fb5ab1249e2167848c54cb0b34a8823e3666f4e3a694efe41d072f918c56"
+    }
+   }
+  },
+  {
+   "version": "1.5.0",
+   "date": "2026-12-26",
+   "needs": 46,
+   "notes": "Score Player is now called 80Chairs, after the seats of a full orchestra, and has a new icon. This version is downloaded whole, once: open the page, get the file for your computer and open it. Your scores, their history, your instruments and your settings stay as they are. Compose has nearly all standard notation now, with lyrics.",
+   "news": [
+    "Score Player is now called 80Chairs, after the seats of a full orchestra, and has a new icon. This version is downloaded whole, once.",
+    "Your scores, their history, your instruments and your settings stay as they are.",
+    "Compose has nearly all standard notation now, with lyrics, words for the tempo, sudden accents, grace notes, cue notes, clef changes and signs for the hands."
+   ],
+   "code": {
+    "file": "80chairs-code-1.5.0.zip",
+    "size": 13291514,
+    "sha256": "8c37b04dd219675902bce77e3c63198519353ed4dbd89502b9248622a227816f"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.5.0-Linux.zip",
+     "size": 137077860,
+     "sha256": "e21debcdfdb570437ba3e192eaebd1efd58492803e83ff7ac057160633e42b3a"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.5.0-Mac-Apple-chip.zip",
+     "size": 134047506,
+     "sha256": "a723e40cc92338c9aaad2c9a1f86cd317c622902c2f5c91082939124426d3bc8"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.5.0-Mac-Intel-chip.zip",
+     "size": 140000727,
+     "sha256": "20db1c1839afa75d4b8f65e2019253ba4453efc3947330958e0b814961918e08"
+    },
+    "Windows": {
+     "file": "80Chairs-1.5.0-Windows.zip",
+     "size": 161093441,
+     "sha256": "d4cb314dd71348d282ce197607b96d46d06179e1bbda19f6015bf29c40fb2894"
+    }
+   }
+  },
+  {
+   "version": "1.4.0",
+   "date": "2026-12-25",
+   "needs": 45,
+   "notes": "The version of the app now stands at the top: click it to see what's new. Keep your scores in folders, sort and filter them, and search. Updates can install themselves, if you turn that on in Settings. Your scores have a folder of their own in your Documents, or wherever you choose. Big, fast scores scroll smoothly while they play.",
+   "news": [
+    "The version stands beside the name of the score. Click it to see what's new.",
+    "Updates can install themselves. In Settings you choose this for Score Player, the instruments and your samples, each on its own.",
+    "Keep your scores in folders, and folders in folders. Drag a card onto a folder to move it.",
+    "Sort your scores, show only those with an instrument you choose, and search by title, composer, instrument or piece.",
+    "Big, fast scores scroll smoothly while they play.",
+    "Cards of scores say which version they are, and copies with the same name say which file.",
+    "Your scores have a folder of their own, Score Player in your Documents. You can choose another one in Settings."
+   ],
+   "code": {
+    "file": "score-player-code-1.4.0.zip",
+    "size": 13267015,
+    "sha256": "3f7b6b0b229404d1e168c229d6c68eec9af269a128a469729fa8c8154ab40a1e"
+   },
+   "whole": {
+    "Linux": {
+     "file": "Score-Player-1.4.0-Linux.zip",
+     "size": 136931235,
+     "sha256": "7a273bbcad75483fb463b5a5155b1b4aa6c2ac00108938e42e3aaeddd19b3f0a"
+    },
+    "Mac-Apple-chip": {
+     "file": "Score-Player-1.4.0-Mac-Apple-chip.zip",
+     "size": 133578291,
+     "sha256": "c3ec6fd763f7b54345aee3c3f6ca2296a32a384dc53c8a1bc1fcaf5af1ec0c21"
+    },
+    "Mac-Intel-chip": {
+     "file": "Score-Player-1.4.0-Mac-Intel-chip.zip",
+     "size": 139531501,
+     "sha256": "d14ed314d9506f10aac4eefba620e2e0ae36f8e8f18b311d6a6e0354c2c3e80c"
+    },
+    "Windows": {
+     "file": "Score-Player-1.4.0-Windows.zip",
+     "size": 160895340,
+     "sha256": "42ebb4c6e11a0dc78d859ccae8d618c59ed7a4485d6a988d26caa9ff6123b56d"
+    }
+   }
+  },
+  {
+   "version": "1.3.0",
+   "date": "2026-12-25",
+   "needs": 45,
+   "notes": "See as little or as much as you like, with Simple, Standard and Full. Write your own scores in Compose, with repeats, fermatas and more. Print a score or a part for each player, or save a PDF. Find your scores as cards, look anything up in Help, and get samples from the first window. Marks on the page no longer run into each other, and percussion is written the usual way.",
+   "code": {
+    "file": "score-player-code-1.3.0.zip",
+    "size": 13247892,
+    "sha256": "b447b3c4936f8575481a6c13f04f9dba982f8339a398cd9d31f0c0c4282c8b5e"
+   },
+   "whole": {
+    "Linux": {
+     "file": "Score-Player-1.3.0-Linux.zip",
+     "size": 136911880,
+     "sha256": "2673b9fb0f2bba3a3e3723bf7c42afa8c632caeaef07d009e05d6e3e122f74ac"
+    },
+    "Mac-Apple-chip": {
+     "file": "Score-Player-1.3.0-Mac-Apple-chip.zip",
+     "size": 133558759,
+     "sha256": "f73fc6f5a45c8d0cf43363542bb349f77f02565595de88a4a62db45d526484bd"
+    },
+    "Mac-Intel-chip": {
+     "file": "Score-Player-1.3.0-Mac-Intel-chip.zip",
+     "size": 139511966,
+     "sha256": "8c00ead1265b6f7537d1ab5dd4cc69c8d68e99da6d2d08178056c416a01f8966"
+    },
+    "Windows": {
+     "file": "Score-Player-1.3.0-Windows.zip",
+     "size": 160875987,
+     "sha256": "efd6a1489dd3f89f94eb9a66e4b442c6a2160a2050ec7f40e05ac46f14a6ea57"
+    }
+   }
+  },
+  {
+   "version": "1.2.0",
+   "date": "2026-12-25",
+   "needs": 45,
+   "notes": "Sample scores to download, with notes and pictures beside the music. Scores in many pieces play straight through. If your computer called the application Score Player 2, it offers to put the name right.",
+   "code": {
+    "file": "score-player-code-1.2.0.zip",
+    "size": 12666937,
+    "sha256": "3c254a423777ded78bbf7750cb25a83072733ba0d40d26007a8952144e8e4baa"
+   },
+   "whole": {
+    "Linux": {
+     "file": "Score-Player-1.2.0-Linux.zip",
+     "size": 136329482,
+     "sha256": "95cd3884cb74aafa8f5fdc57fd7f3ad9b6c05a75a0140e4c73205a8dadc00c59"
+    },
+    "Mac-Apple-chip": {
+     "file": "Score-Player-1.2.0-Mac-Apple-chip.zip",
+     "size": 132975286,
+     "sha256": "8effd892a1fb3f1855b515e4ad635d589d80a380d13856780636612ef1587c57"
+    },
+    "Mac-Intel-chip": {
+     "file": "Score-Player-1.2.0-Mac-Intel-chip.zip",
+     "size": 138928490,
+     "sha256": "71cf4970e750ce5c52d639657d3d9bd59a760a7dc5b65429fd6573cbd32d5a0b"
+    },
+    "Windows": {
+     "file": "Score-Player-1.2.0-Windows.zip",
+     "size": 160293577,
+     "sha256": "8c0ab7392bbe9ae72a48611530d31ab6fc50071e06a988da3743225aa279703e"
+    }
+   }
+  },
+  {
+   "version": "1.1.0",
+   "date": "2026-12-25",
+   "needs": 45,
+   "notes": "The first version that updates itself. Every part shows which version of its instrument plays, each score can use the latest instruments or the ones it was saved with, and the list of scores shows how long each one is.",
+   "code": {
+    "file": "score-player-code-1.1.0.zip",
+    "size": 12659952,
+    "sha256": "4e88b3ee354b312047048ba6cbba0635f570af4de548f032bb14953764644387"
+   },
+   "whole": {
+    "Linux": {
+     "file": "Score-Player-1.1.0-Linux.zip",
+     "size": 136130727,
+     "sha256": "f54ee106a7278a494cc4908f47780c17fc8b8da19f15c41f9fbbfff007a533bf"
+    },
+    "Mac-Apple-chip": {
+     "file": "Score-Player-1.1.0-Mac-Apple-chip.zip",
+     "size": 132776326,
+     "sha256": "f879fbc58d81078376d7551d0a985de981f7dfae049ba9166c976be42a3d1413"
+    },
+    "Mac-Intel-chip": {
+     "file": "Score-Player-1.1.0-Mac-Intel-chip.zip",
+     "size": 138729537,
+     "sha256": "2d117a7c2161c56b07ea8831eeb90f40faab058f096b85a5b44555374b7ac2b1"
+    },
+    "Windows": {
+     "file": "Score-Player-1.1.0-Windows.zip",
+     "size": 160094820,
+     "sha256": "a558fb2ac4936b4a0ee99bddb2c7d203e903392d0256109bb59d9d8ca4baf135"
+    }
+   }
+  }
+ ]
+}
