@@ -2,6 +2,47 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.8.0",
+   "date": "2026-12-26",
+   "needs": 46,
+   "notes": "Long scores open many times faster and no longer freeze the window, and going between the sheet music, the color bars and the waveform happens at once. New: pin a comment to the measure you hear, see who has the melody, and compare with the version before in one click.",
+   "news": [
+    "Say what you hear, where you hear it. Press Comment while the music plays and type, for example, too loud here. The music goes on, and your words are pinned to the measure. One click copies all of them for whoever writes the score.",
+    "See who has the melody. Press Melody, and whoever has it is marked in color, in the score and in the color bars, with a warning where another player may cover it.",
+    "Before and after in one click. Press Before while the music plays, and the version before goes on from the same place, equally loud. Press it again to come back.",
+    "Every score you open is remembered, so when someone changes the file, you can hear how it was.",
+    "Long scores open many times faster, and the window no longer freezes when they open or when its size changes.",
+    "Going from the sheet music to the color bars or the waveform and back happens at once, also while the music plays."
+   ],
+   "code": {
+    "file": "80chairs-code-1.8.0.zip",
+    "size": 13394055,
+    "sha256": "9388a55eb6cfc2d77c074f5e40739289ccb70b1085227292569882e25924ad70"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.8.0-Linux.zip",
+     "size": 147558876,
+     "sha256": "60b9dddc2a39843d7bce5295b2c1d90239b2a242c75d3e39d986f7a6036b6c47"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.8.0-Mac-Apple-chip.zip",
+     "size": 144533850,
+     "sha256": "21ab36477b8d21a1688d614975166348b1b0516a269ddc2e8b4074fcbbbf0386"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.8.0-Mac-Intel-chip.zip",
+     "size": 150487076,
+     "sha256": "44aa7368bf2b242aeb2621adde9cfe3c03e2424d6147dd40717a57b54da440fe"
+    },
+    "Windows": {
+     "file": "80Chairs-1.8.0-Windows.zip",
+     "size": 171574458,
+     "sha256": "a7618fabe229f465603f9582a23bc2d94d2d655ecfc4519c0976925244ba1527"
+    }
+   }
+  },
+  {
    "version": "1.7.0",
    "date": "2026-12-26",
    "needs": 46,
