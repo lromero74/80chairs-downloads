@@ -448,27 +448,27 @@
   },
   {
    "id": "new-world-finale",
-   "version": 1,
+   "version": 2,
    "date": "2026-12-27",
-   "news": "",
+   "news": "Long notes are held all the way through, such as the violins' high note at 3:30, and four wrong notes in the second violins are put right.",
    "title": "Symphony No. 9 in E Minor, Finale",
    "by": "Antonín Dvořák",
    "copyright": "Music: public domain. Edition: CC BY-SA 3.0, Keith OHara, Mutopia Project",
    "length": 647.8,
-   "file": "new-world-finale-v1.score",
-   "size": 848155,
-   "sha256": "846356b981a94c3fe92dfac94b0ca2b6d6b1d4f07746e574a55189aadd871ba1",
+   "file": "new-world-finale-v2.score",
+   "size": 848355,
+   "sha256": "8ebd591e75be6e27649a91b0a612ae43e80f27ac1afa83d650672eb77a929714",
    "program": {
     "text": [
      "It starts like a great steam engine: two notes, slow and heavy, then again, then faster, until the trumpets and horns burst in with one of the grandest tunes there is. Antonín Dvořák loved trains, so that is how we like to picture it, though he never said so himself.",
      "He came to New York from Bohemia in 1892 to lead a music school, and wrote this symphony there the following winter and spring. He called it From the New World. The New York Philharmonic played it for the first time at Carnegie Hall in December 1893. Much later, Neil Armstrong took a recording of it along to the moon.",
      "This is the last movement, complete. Dvořák gathers up the whole symphony in it: tunes from the three movements before come back one after another, and near the end they are heard on top of each other. Listen for the clarinet, which begins to sing just before the two-minute mark while the cellos answer. And listen closely, or you will miss it, for the cymbals. They play one single note.",
-     "The notes are Dvořák's. We put right two slips that we found in the free edition. How they are played is our reading, as every conductor has one: how fast each passage goes and where it breathes, how the loudness grows inside his marks, and which notes are short, heavy or sung."
+     "The notes are Dvořák's. We put right three slips that we found in the free edition, and let some long notes sound on where it starts them again. How they are played is our reading, as every conductor has one: how fast each passage goes and where it breathes, how the loudness grows inside his marks, and which notes are short, heavy or sung."
     ],
     "pictures": [
      {
       "caption": "Under way in the New World, with the great theme in the steam",
-      "file": "new-world-finale-v1-1.jpg",
+      "file": "new-world-finale-v2-1.jpg",
       "size": 146176,
       "sha256": "3aa708f55fdbf6ef45ecf9818637690e8fa296622c0304d50095d5210d2ff233"
      }
@@ -484,7 +484,7 @@
      ],
      [
       "License",
-      "That edition is shared under Creative Commons Attribution-ShareAlike 3.0 (creativecommons.org/licenses/by-sa/3.0). We changed its format, corrected two notes and shaped how it is played, and this score file is shared under the same license"
+      "That edition is shared under Creative Commons Attribution-ShareAlike 3.0 (creativecommons.org/licenses/by-sa/3.0). We changed its format, corrected three slips, joined some long notes and shaped how it is played, and this score file is shared under the same license"
      ],
      [
       "Balance and playing",
@@ -497,7 +497,17 @@
     ]
    },
    "needs": "1.10.0",
-   "older": []
+   "older": [
+    {
+     "version": 1,
+     "date": "2026-12-27",
+     "news": "",
+     "file": "new-world-finale-v1.score",
+     "size": 848155,
+     "sha256": "846356b981a94c3fe92dfac94b0ca2b6d6b1d4f07746e574a55189aadd871ba1",
+     "needs": "1.10.0"
+    }
+   ]
   }
  ]
 }
