@@ -1,6 +1,6 @@
 # 80Chairs
 
-Welcome! 80Chairs, named after the seats of a full orchestra, opens a music score, shows you the notes, and plays them with a whole orchestra. You can follow every player, turn them up or down, change a note, and hear what your change does. Everything you change is kept, so you can always go back. You can also write a score of your own, and print the whole score or a part for each player. In the instrument library you can click any of the 94 instruments and hear what it can do.
+Welcome! 80Chairs, named after the seats of a full orchestra, opens a music score, shows you the notes, and plays them with a whole orchestra. You can follow every player, turn them up or down, change a note, and hear what your change does. Everything you change is kept, so you can always go back. You can also write a score of your own, and print the whole score or a part for each player. In the instrument library you can click any of the 95 instruments and hear what it can do.
 
 The orchestra is the unusual part. **Nothing in it is a recording.** Every flute, trumpet, piano and violin is made of code and plays on your own computer.
 
