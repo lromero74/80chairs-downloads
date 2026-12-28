@@ -2,6 +2,47 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.11.0",
+   "date": "2026-12-27",
+   "needs": 46,
+   "notes": "Every instrument has its picture, the warm-up is calmer and the conductor counts everyone in, real stage lights follow the music in the Hall, and the scores can show only their latest version.",
+   "news": [
+    "Every instrument has its picture now, drawn from a real one. Its story says whose photo it was.",
+    "While you wait, the musicians practice the tricky bits of the piece you are about to hear. Some play a few notes, some try it together with a neighbor, and some just wait. Then the conductor taps, and counts them in. In a set of pieces they warm up only once.",
+    "In the Hall, real stage lights follow the soloist, and percussion has its own corner, where every drum and cymbal lights up when it is struck. A score can say that two or three drummers share a drum set.",
+    "See only the latest version of every score. The arrows on a card show the older ones, ready to open.",
+    "Credits for everybody whose recordings and research taught our instruments: click the version number, then Credits. Our address and phone number are there too.",
+    "In instrument pack 7, all the brass speaks more like real players. Long trembling notes of the strings and long snare rolls are one unbroken sound. And a guitarist's fingers are heard only where they really slide along a string, much more softly."
+   ],
+   "code": {
+    "file": "80chairs-code-1.11.0.zip",
+    "size": 15289067,
+    "sha256": "0d23eece3011134a455b129f9eba03d26eff155eed5fc72f74f1ef9e49262749"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.11.0-Linux.zip",
+     "size": 150075852,
+     "sha256": "e46455ef5d6bf67da1bdf1879aed46166f11e8c29e1f529f05943238bbc0d586"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.11.0-Mac-Apple-chip.zip",
+     "size": 147061046,
+     "sha256": "5ff1000de9419c8ddc4e2a512a99d654be4f387d0f8484e6a0b353866b173bee"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.11.0-Mac-Intel-chip.zip",
+     "size": 153014254,
+     "sha256": "d32f9064fa7701626a0c144c25afb051b3e451f025cfe03aee9c41ca211f7d3b"
+    },
+    "Windows": {
+     "file": "80Chairs-1.11.0-Windows.zip",
+     "size": 174091338,
+     "sha256": "57eaba73a600490ccfcba9d2f47752a79a1b49f931fb885c4bb3312921f7781d"
+    }
+   }
+  },
+  {
    "version": "1.10.0",
    "date": "2026-12-27",
    "needs": 46,

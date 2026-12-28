@@ -1,6 +1,6 @@
 {
  "format": 1,
- "pack": 6,
+ "pack": 7,
  "instruments": {
   "baby grand": [
    {
@@ -32,6 +32,15 @@
    }
   ],
   "basses": [
+   {
+    "say": "Double basses",
+    "version": "6e4b32d68c4c7bbd",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "basses.instrument",
+    "size": 139564,
+    "sha256": "d1e552e6d7b5bf2a00c5f8a5a8722c0d5d0abefca32f32d5ad96c2cd2b56507b"
+   },
    {
     "say": "Double basses",
     "version": "2f8037d1d4e8ea32",
@@ -157,6 +166,15 @@
   "cellos": [
    {
     "say": "Cellos",
+    "version": "e546783d14c978db",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "cellos.instrument",
+    "size": 136914,
+    "sha256": "f5bb09fe46ef79d692a30c27c6f3bb922b50ea44412e3c0b0b7fc524c45fa886"
+   },
+   {
+    "say": "Cellos",
     "version": "d6ff213d5ae04b7e",
     "tag": "instruments-6",
     "date": "2026-12-27T11:04:03+00:00",
@@ -260,6 +278,15 @@
   "classical guitar": [
    {
     "say": "Guitar (nylon strings)",
+    "version": "4089a866bd09ef3c",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "classical-guitar.instrument",
+    "size": 92644,
+    "sha256": "ce1fbdf4b535d0d6c090abe1dacc98defdc8325aa6abb91508ed1944170f3a36"
+   },
+   {
+    "say": "Guitar (nylon strings)",
     "version": "72ee39f95ff88c6e",
     "tag": "instruments-4",
     "date": "2026-12-26T19:55:54+00:00",
@@ -325,6 +352,15 @@
    }
   ],
   "cornet": [
+   {
+    "say": "Cornet",
+    "version": "debea1575802a4e3",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "cornet.instrument",
+    "size": 123624,
+    "sha256": "4647e6dda9252cecce921d3b49a5d3132685b8d08cd71580b76cece4f2e38251"
+   },
    {
     "say": "Cornet",
     "version": "f3d6410c10b688c1",
@@ -434,6 +470,15 @@
   "euphonium": [
    {
     "say": "Euphonium",
+    "version": "c135f0a39a9034b3",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "euphonium.instrument",
+    "size": 88737,
+    "sha256": "9e384ff27dc96b8344ec6ac3e8127d8dfd9a7783f1c6924d3a7c1c332d98c141"
+   },
+   {
+    "say": "Euphonium",
     "version": "7b631d397d159dd5",
     "tag": "instruments-5",
     "date": "2026-12-27T09:18:41+00:00",
@@ -528,6 +573,15 @@
    }
   ],
   "flugelhorn": [
+   {
+    "say": "Flugelhorn",
+    "version": "f1671317293a7acd",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "flugelhorn.instrument",
+    "size": 87604,
+    "sha256": "b4a1107619c4626f56b3e50c0fb4e9aa60598c22f9ac30c2d90315f428cf7434"
+   },
    {
     "say": "Flugelhorn",
     "version": "036cd38417af9c29",
@@ -673,6 +727,15 @@
   "guitar": [
    {
     "say": "Guitar (steel strings)",
+    "version": "8d945aaa41ccfedf",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "guitar.instrument",
+    "size": 84843,
+    "sha256": "58845416bd87a27814b2e8db37ad891437ef3fb7878e0bf3f3248e572cc83884"
+   },
+   {
+    "say": "Guitar (steel strings)",
     "version": "2441a64083331ecf",
     "tag": "instruments-4",
     "date": "2026-12-26T19:55:54+00:00",
@@ -740,6 +803,15 @@
    }
   ],
   "horn": [
+   {
+    "say": "Horn",
+    "version": "f5f1f6f86fe2536f",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "horn.instrument",
+    "size": 91637,
+    "sha256": "1309194e1a73ad823737c671d0004286f3917b0b2979308153d6becaf0b859b4"
+   },
    {
     "say": "Horn",
     "version": "bd3cd27724b7e016",
@@ -934,6 +1006,15 @@
   "snare drum": [
    {
     "say": "Snare drum",
+    "version": "f173c0762890e1cd",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "snare-drum.instrument",
+    "size": 184785,
+    "sha256": "a5a32bc117dfb6c4e1db077e787d24c02816513b0b4bda19814fd1fa7e042c65"
+   },
+   {
+    "say": "Snare drum",
     "version": "dfa0086cb41971a8",
     "tag": "instruments-4",
     "date": "2026-12-26T19:55:54+00:00",
@@ -972,6 +1053,15 @@
    }
   ],
   "strings": [
+   {
+    "say": "Strings",
+    "version": "9e1afd575fa7a43b",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "strings.instrument",
+    "size": 258042,
+    "sha256": "524a924e12bebb563631d2e383cc6c48aa38d65423e015cfc19e6628c8691984"
+   },
    {
     "say": "Strings",
     "version": "805fe6bf1869d480",
@@ -1099,6 +1189,15 @@
   "trombone": [
    {
     "say": "Trombone",
+    "version": "32514d19dd154df2",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "trombone.instrument",
+    "size": 124014,
+    "sha256": "a76bebb8431975ef5ff6d55589efe7698673b03f08b64e0e964011b52d4e999a"
+   },
+   {
+    "say": "Trombone",
     "version": "e12188e34533456e",
     "tag": "instruments-6",
     "date": "2026-12-27T11:04:03+00:00",
@@ -1155,6 +1254,15 @@
   "trumpet": [
    {
     "say": "Trumpet",
+    "version": "89d6624d81c34bbd",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "trumpet.instrument",
+    "size": 125344,
+    "sha256": "e19fc7cb650fd87632383a1b6743a1b534a4dda8feb5b91ec9f457370ed1469e"
+   },
+   {
+    "say": "Trumpet",
     "version": "1725cd4dc05a325c",
     "tag": "instruments-5",
     "date": "2026-12-27T09:18:41+00:00",
@@ -1200,6 +1308,15 @@
    }
   ],
   "tuba": [
+   {
+    "say": "Tuba",
+    "version": "477c8a31457c7b14",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "tuba.instrument",
+    "size": 89635,
+    "sha256": "8b6a0947139b54f3fc8444199faa8808a0213719389504cfc8dc29d6de39cce2"
+   },
    {
     "say": "Tuba",
     "version": "460952bb64fa58ff",
@@ -1278,6 +1395,15 @@
   "violas": [
    {
     "say": "Violas",
+    "version": "efa24973ab63e596",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "violas.instrument",
+    "size": 188012,
+    "sha256": "15fcd7611abd4dbdf361c78b6a003c579a635b9bbc9a6355fff46daa2902f830"
+   },
+   {
+    "say": "Violas",
     "version": "57a4e326e3a73681",
     "tag": "instruments-6",
     "date": "2026-12-27T11:04:03+00:00",
@@ -1334,6 +1460,15 @@
   "violin": [
    {
     "say": "Solo violin",
+    "version": "1520d0444d256ff3",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "violin.instrument",
+    "size": 224070,
+    "sha256": "b13075e9fef3a93d29353a2c544d626004039b49cda298b2bac8e0eff2205f9f"
+   },
+   {
+    "say": "Solo violin",
     "version": "f11beaa2cdbfca68",
     "tag": "instruments-6",
     "date": "2026-12-27T11:04:03+00:00",
@@ -1388,6 +1523,15 @@
    }
   ],
   "violins": [
+   {
+    "say": "Violins",
+    "version": "164fdd3a4573c052",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "violins.instrument",
+    "size": 186319,
+    "sha256": "2817765360bd2a8b15032982d9a790393eb44026656afc2417761a5e4c23b93a"
+   },
    {
     "say": "Violins",
     "version": "e030e147ba6ea903",
@@ -1965,6 +2109,15 @@
   "tiny violin": [
    {
     "say": "Tiny violin",
+    "version": "fdebea4512eaa2ce",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "tiny-violin.instrument",
+    "size": 225028,
+    "sha256": "c90e641fd79d65c291ac85ba47cdf539968283a588e1ed86a7b9a0c290e2c172"
+   },
+   {
+    "say": "Tiny violin",
     "version": "a9327207a2a291bd",
     "tag": "instruments-6",
     "date": "2026-12-27T11:04:03+00:00",
@@ -2063,6 +2216,15 @@
    }
   ],
   "12-string guitar": [
+   {
+    "say": "12-string guitar",
+    "version": "4a2b7833962de8f4",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "12-string-guitar.instrument",
+    "size": 84838,
+    "sha256": "6c2ea098c2f0ae55f3fb4903d30a59e83919f1018fb6f92c6a5789157ad66efb"
+   },
    {
     "say": "12-string guitar",
     "version": "90b7356027accfcd",
@@ -2378,6 +2540,15 @@
    }
   ],
   "bass trombone": [
+   {
+    "say": "Bass trombone",
+    "version": "8bb8f092b0d9fa49",
+    "tag": "instruments-7",
+    "date": "2026-12-28T04:19:04+00:00",
+    "file": "bass-trombone.instrument",
+    "size": 124497,
+    "sha256": "f55a83b49433d0f7d3e5cc3e960d05233decc4985e69c996b769189636041c8a"
+   },
    {
     "say": "Bass trombone",
     "version": "4aee63983c05b919",
