@@ -3,16 +3,16 @@
  "samples": [
   {
    "id": "the-moon-has-the-hiccups",
-   "version": 3,
-   "date": "2026-12-26",
-   "news": "The sixth sketch. New instruments play in it: an accordion for Grandma Willow, a musical saw for the moon's two sad notes, tiny violins, and wordless children's voices for the lullaby. New pictures, too.",
+   "version": 4,
+   "date": "2026-12-29",
+   "news": "Clarified the copyright notice and business name. The music is unchanged.",
    "title": "The Moon Has the Hiccups, the Whole Score",
    "by": "Sixth sketch, in 89 pieces. Music for a film directed by Louis Romero.",
-   "copyright": "© 2026 Louis Romero. All rights reserved.",
+   "copyright": "© 2026 Louis Romero d/b/a Romero Tech Solutions. Original human contributions only.",
    "length": 721.2,
-   "file": "the-moon-has-the-hiccups-v3.score",
-   "size": 450869,
-   "sha256": "9d5b7bdee328eec7bc5c41e469b48f0a13173efcdea0d5b73a69ba016a7726f9",
+   "file": "the-moon-has-the-hiccups-v4.score",
+   "size": 534346,
+   "sha256": "4542af9e7c13b94c6b840ab485ad565beb42698b4c9196251c3f208b9a8bf966",
    "program": {
     "text": [
      "Welcome, and thank you for listening. This is the music for a children's film that is still being made. It is about Pip, a small rabbit who sets out at bedtime to cure the moon's hiccups.",
@@ -25,19 +25,19 @@
     "pictures": [
      {
       "caption": "The moon, just as it happens. From Scene 1, in progress.",
-      "file": "the-moon-has-the-hiccups-v3-1.jpg",
+      "file": "the-moon-has-the-hiccups-v4-1.jpg",
       "size": 50039,
       "sha256": "0dc1b77dad3244ff26fae2b93dbd4431fd752d477418747fcc14a94d325d8ac2"
      },
      {
       "caption": "Pip at the window, wondering how to help. From Scene 1, in progress.",
-      "file": "the-moon-has-the-hiccups-v3-2.jpg",
+      "file": "the-moon-has-the-hiccups-v4-2.jpg",
       "size": 56737,
       "sha256": "95e583ae46c9d54b9674f77e5858924e67fdac987911562be3d375abd4a8fb07"
      },
      {
       "caption": "Every hiccup is a little bit of magic. From Scene 1, in progress.",
-      "file": "the-moon-has-the-hiccups-v3-3.jpg",
+      "file": "the-moon-has-the-hiccups-v4-3.jpg",
       "size": 99785,
       "sha256": "dff7dcd4e401303c992e2d4c475ac3f1e238973bc4f839ab59133b27909c6f14"
      }
@@ -72,6 +72,15 @@
    "needs": "1.6.0",
    "older": [
     {
+     "version": 3,
+     "date": "2026-12-26",
+     "news": "The sixth sketch. New instruments play in it: an accordion for Grandma Willow, a musical saw for the moon's two sad notes, tiny violins, and wordless children's voices for the lullaby. New pictures, too.",
+     "file": "the-moon-has-the-hiccups-v3.score",
+     "size": 450869,
+     "sha256": "9d5b7bdee328eec7bc5c41e469b48f0a13173efcdea0d5b73a69ba016a7726f9",
+     "needs": "1.6.0"
+    },
+    {
      "version": 2,
      "date": "2026-12-25",
      "news": "Titles written properly, a composer's line for printing, and nothing on the page that hints at how the film ends. The music is the same.",
@@ -84,16 +93,16 @@
   },
   {
    "id": "a-lantern-in-every-window",
-   "version": 1,
-   "date": "2026-12-25",
-   "news": "The first version.",
+   "version": 2,
+   "date": "2026-12-29",
+   "news": "Clarified the copyright notice and business name. The music is unchanged.",
    "title": "A Lantern in Every Window",
    "by": "Music by Claude, directed by Louis Romero",
-   "copyright": "© 2026 Louis Romero. All rights reserved.",
+   "copyright": "© 2026 Louis Romero d/b/a Romero Tech Solutions. Original human contributions only.",
    "length": 619.9,
-   "file": "a-lantern-in-every-window-v1.score",
-   "size": 177859,
-   "sha256": "d9c94c825909a960c8835744a9e6fcf90374c20d665cca8ba94f111e63ee8b97",
+   "file": "a-lantern-in-every-window-v2.score",
+   "size": 177901,
+   "sha256": "3862565fb7e74486efcf2a9ee143cf516d6db9bc62eb28b1ec8bd92b8dfd4456",
    "program": {
     "text": [
      "Merry Christmas, and thank you for listening.",
@@ -105,7 +114,7 @@
     "pictures": [
      {
       "caption": "The valley, with almost every window lit.",
-      "file": "a-lantern-in-every-window-v1-1.jpg",
+      "file": "a-lantern-in-every-window-v2-1.jpg",
       "size": 71514,
       "sha256": "8772a6da9cda4a31d924bb602b50f4a5b0ca2eb74d68426704caa26fa2624e4f"
      }
@@ -130,20 +139,30 @@
     ]
    },
    "needs": "1.3.0",
-   "older": []
+   "older": [
+    {
+     "version": 1,
+     "date": "2026-12-25",
+     "news": "The first version.",
+     "file": "a-lantern-in-every-window-v1.score",
+     "size": 177859,
+     "sha256": "d9c94c825909a960c8835744a9e6fcf90374c20d665cca8ba94f111e63ee8b97",
+     "needs": "1.3.0"
+    }
+   ]
   },
   {
    "id": "an-hour-with-the-moon",
-   "version": 1,
-   "date": "2026-12-26",
-   "news": "",
+   "version": 2,
+   "date": "2026-12-29",
+   "news": "Clarified the copyright notice and business name. The music is unchanged.",
    "title": "An Hour With the Moon",
    "by": "35 pieces. Music by Claude, directed by Louis Romero.",
-   "copyright": "© 2026 Louis Romero. All rights reserved.",
+   "copyright": "© 2026 Louis Romero d/b/a Romero Tech Solutions. Original human contributions only.",
    "length": 3561.0,
-   "file": "an-hour-with-the-moon-v1.score",
-   "size": 827576,
-   "sha256": "0931e6e82503cbf9e17666995ae5dbf34fd578cf350750a1ef0741be5df2a18b",
+   "file": "an-hour-with-the-moon-v2.score",
+   "size": 1057991,
+   "sha256": "6dad4a91b9f24a5e5d1b4cba8c94ddd7683ed3ef057fa1eb6a65a9360448fced",
    "program": {
     "text": [
      "Welcome to a whole hour in Clover Valley, where the moon has the hiccups and a small rabbit named Pip has made up his mind to help.",
@@ -156,25 +175,25 @@
     "pictures": [
      {
       "caption": "Clover Valley folds itself up for the night.",
-      "file": "an-hour-with-the-moon-v1-1.jpg",
+      "file": "an-hour-with-the-moon-v2-1.jpg",
       "size": 83062,
       "sha256": "ca3871ae6eaafd2f271058d98f7e358d455d2cb1a14d42f0e7b5d01094ba6d3f"
      },
      {
       "caption": "Something seen for one second, and wished on for a year.",
-      "file": "an-hour-with-the-moon-v1-2.jpg",
+      "file": "an-hour-with-the-moon-v2-2.jpg",
       "size": 56246,
       "sha256": "939537996efa1afd3240e4860a0ca6812d65b7d3ab4aa97249914f860187b29d"
      },
      {
       "caption": "Papa, Mama and Hoglet, long asleep.",
-      "file": "an-hour-with-the-moon-v1-3.jpg",
+      "file": "an-hour-with-the-moon-v2-3.jpg",
       "size": 96192,
       "sha256": "94bf10d16144601db7d802f3da2dcba1abda0006a2a866f45da112024f9d6693"
      },
      {
       "caption": "The snail tucks himself in.",
-      "file": "an-hour-with-the-moon-v1-4.jpg",
+      "file": "an-hour-with-the-moon-v2-4.jpg",
       "size": 64571,
       "sha256": "bb73bedfe33152607fd6299b3f0a2e07bd61fe627019d9645af003631042d93e"
      }
@@ -207,7 +226,17 @@
     ]
    },
    "needs": "1.6.0",
-   "older": []
+   "older": [
+    {
+     "version": 1,
+     "date": "2026-12-26",
+     "news": "",
+     "file": "an-hour-with-the-moon-v1.score",
+     "size": 827576,
+     "sha256": "0931e6e82503cbf9e17666995ae5dbf34fd578cf350750a1ef0741be5df2a18b",
+     "needs": "1.6.0"
+    }
+   ]
   },
   {
    "id": "beethoven-symphony-5",
@@ -279,16 +308,16 @@
   },
   {
    "id": "king-porter-stomp",
-   "version": 2,
-   "date": "2026-12-27",
-   "news": "Every instrument has more room: the loudest places are no longer squeezed, so the piece sounds a little softer. The notes are the same.",
+   "version": 3,
+   "date": "2026-12-29",
+   "news": "Clarified the copyright notice and business name. The music is unchanged.",
    "title": "King Porter Stomp",
    "by": "Jelly Roll Morton",
-   "copyright": "Music: public domain. This arrangement © 2026 Louis Romero",
+   "copyright": "Music: public domain. This arrangement © 2026 Louis Romero d/b/a Romero Tech Solutions. Original human contributions only.",
    "length": 172.9,
-   "file": "king-porter-stomp-v2.score",
-   "size": 297713,
-   "sha256": "c99843d3e6fd1659dea473cf9bdcc7d77db10fd0d4872b58e3750d854f169a01",
+   "file": "king-porter-stomp-v3.score",
+   "size": 317086,
+   "sha256": "c748397aa0839f0bc4c3ce346ab84e2fa16e98f0fdbfc82c70c04ab5126d0ec1",
    "program": {
     "text": [
      "Jelly Roll Morton came up playing piano in New Orleans, and he liked to say that he had invented jazz. He named this stomp after a friend, the pianist Porter King, and in 1923 he recorded it all by himself. A decade later no swing band could do without it.",
@@ -299,7 +328,7 @@
     "pictures": [
      {
       "caption": "The bandstand, about 1925",
-      "file": "king-porter-stomp-v2-1.jpg",
+      "file": "king-porter-stomp-v3-1.jpg",
       "size": 153010,
       "sha256": "43bca889b58d3159791bc97ed02a37325cf8becdbcb50d56ec24ab7eb4039946"
      }
@@ -322,6 +351,15 @@
    "needs": "1.6.1",
    "older": [
     {
+     "version": 2,
+     "date": "2026-12-27",
+     "news": "Every instrument has more room: the loudest places are no longer squeezed, so the piece sounds a little softer. The notes are the same.",
+     "file": "king-porter-stomp-v2.score",
+     "size": 297713,
+     "sha256": "c99843d3e6fd1659dea473cf9bdcc7d77db10fd0d4872b58e3750d854f169a01",
+     "needs": "1.6.1"
+    },
+    {
      "version": 1,
      "date": "2026-12-26",
      "news": "The first version.",
@@ -334,16 +372,16 @@
   },
   {
    "id": "la-escalera-azul",
-   "version": 2,
-   "date": "2026-12-27",
-   "news": "Every instrument has more room: the loudest places are no longer squeezed, so the piece sounds a little softer. The notes are the same.",
+   "version": 3,
+   "date": "2026-12-29",
+   "news": "Clarified the copyright notice and business name. The music is unchanged.",
    "title": "La Escalera Azul",
    "by": "An original salsa",
-   "copyright": "© 2026 Louis Romero",
+   "copyright": "© 2026 Louis Romero d/b/a Romero Tech Solutions. Original human contributions only.",
    "length": 183.5,
-   "file": "la-escalera-azul-v2.score",
-   "size": 378322,
-   "sha256": "b0eb97e8b1f5d67a4f1083ea455f5e805dda075b740dc2c751cd5c11e73ee0d5",
+   "file": "la-escalera-azul-v3.score",
+   "size": 431933,
+   "sha256": "2d3e9d0761c266ef2f6c20cd72a17aca8cc8b37eff532f040701fb53880dbf12",
    "program": {
     "text": [
      "The name means the blue staircase. It is a new piece, written for 80Chairs. The trumpets carry a tune that climbs one step at a time and keeps reaching a little higher, and at the end the whole band runs up to the roof together.",
@@ -354,7 +392,7 @@
     "pictures": [
      {
       "caption": "The band has left its things on the stairs",
-      "file": "la-escalera-azul-v2-1.jpg",
+      "file": "la-escalera-azul-v3-1.jpg",
       "size": 152074,
       "sha256": "a4c4c7e017bd432cd653abb30d0e422d6ba04b89bb72412bf060bd8a721415f9"
      }
@@ -377,6 +415,15 @@
    "needs": "1.6.1",
    "older": [
     {
+     "version": 2,
+     "date": "2026-12-27",
+     "news": "Every instrument has more room: the loudest places are no longer squeezed, so the piece sounds a little softer. The notes are the same.",
+     "file": "la-escalera-azul-v2.score",
+     "size": 378322,
+     "sha256": "b0eb97e8b1f5d67a4f1083ea455f5e805dda075b740dc2c751cd5c11e73ee0d5",
+     "needs": "1.6.1"
+    },
+    {
      "version": 1,
      "date": "2026-12-26",
      "news": "The first version.",
@@ -389,16 +436,16 @@
   },
   {
    "id": "el-manisero",
-   "version": 2,
-   "date": "2026-12-27",
-   "news": "Every instrument has more room: the loudest places are no longer squeezed, so the piece sounds a little softer. The notes are the same.",
+   "version": 3,
+   "date": "2026-12-29",
+   "news": "Clarified the copyright notice and business name. The music is unchanged.",
    "title": "El Manisero",
    "by": "Moisés Simons",
-   "copyright": "Arrangement © 2026 Louis Romero",
+   "copyright": "Arrangement © 2026 Louis Romero d/b/a Romero Tech Solutions. Original human contributions only.",
    "length": 175.1,
-   "file": "el-manisero-v2.score",
-   "size": 308616,
-   "sha256": "7d5f8cdaa6ad871be9a406780a78a927d60ae807559b99bbfa61224ce5f5c17a",
+   "file": "el-manisero-v3.score",
+   "size": 350784,
+   "sha256": "499538586c826ac913b8b21e3194708825433579024cbaa99e939e7fccfaa65e",
    "program": {
     "text": [
      "A man walks down a street in Havana, selling hot peanuts in paper cones and singing so that people come to their windows. Moisés Simons (1889 to 1945) turned that call into a song in 1928. As The Peanut Vendor it went around the world, and it opened the door for Cuban music almost everywhere.",
@@ -409,7 +456,7 @@
     "pictures": [
      {
       "caption": "Hot peanuts, fresh from the little stove",
-      "file": "el-manisero-v2-1.jpg",
+      "file": "el-manisero-v3-1.jpg",
       "size": 129976,
       "sha256": "650b85bfc89b3ea37f783fc162371a71d4d2d3d973706a3fa8e572d2a04a7489"
      }
@@ -435,6 +482,15 @@
    },
    "needs": "1.6.1",
    "older": [
+    {
+     "version": 2,
+     "date": "2026-12-27",
+     "news": "Every instrument has more room: the loudest places are no longer squeezed, so the piece sounds a little softer. The notes are the same.",
+     "file": "el-manisero-v2.score",
+     "size": 308616,
+     "sha256": "7d5f8cdaa6ad871be9a406780a78a927d60ae807559b99bbfa61224ce5f5c17a",
+     "needs": "1.6.1"
+    },
     {
      "version": 1,
      "date": "2026-12-26",

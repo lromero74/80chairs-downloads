@@ -2,6 +2,45 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.12.0",
+   "date": "2026-12-29",
+   "needs": 46,
+   "notes": "Watch the orchestra in full-screen Cinematic, with controls that fade as you listen. Repeat a whole song or a playlist. Faster instrument preparation helps the music start sooner.",
+   "news": [
+    "Choose Cinematic in the Hall to fill the screen. The camera follows the music. Tap or move the mouse to show the controls. Pause, go back to the start, or leave Cinematic while the orchestra keeps playing.",
+    "Drag the timeline to see the time and bar. See the title, piece number, and how far you are through the set. Jump to the first, previous or next piece.",
+    "Choose Piece or Set to repeat one piece or the whole set. Choose it again to turn repeat off. When you reopen a set, resume where you left off or start over.",
+    "The orchestra gets ready faster. When the volume is known in advance, the opening can play while the musicians prepare later passages. Replaying a piece also skips work the players have already done."
+   ],
+   "code": {
+    "file": "80chairs-code-1.12.0.zip",
+    "size": 15302441,
+    "sha256": "e0be3b05c33a6bf140482b13ca1c7714e7fd5363da42b0e313a531fe7690b01d"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.12.0-Linux.zip",
+     "size": 149778792,
+     "sha256": "7762d4ea0c5288e4b9eaba387fc26c507a7a0cf946f5de30b7c9cd4c9159ce08"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.12.0-Mac-Apple-chip.zip",
+     "size": 145530275,
+     "sha256": "40fe90f227b7ab186aaef9257443cb23aa4c3c1c0983890cb4caa980fd78a758"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.12.0-Mac-Intel-chip.zip",
+     "size": 152650637,
+     "sha256": "3786e6387736a5f5ddfe2dc52bbb593b1eb45c2855ef66ea1c0c94e325b7e491"
+    },
+    "Windows": {
+     "file": "80Chairs-1.12.0-Windows.zip",
+     "size": 173792263,
+     "sha256": "a3b5f29638b7101975d02f5a8087d2f793e03bd867e80688bb4fbcd0e36b91b4"
+    }
+   }
+  },
+  {
    "version": "1.11.0",
    "date": "2026-12-27",
    "needs": 46,
