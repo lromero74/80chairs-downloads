@@ -2,6 +2,48 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.13.0",
+   "date": "2026-12-30",
+   "needs": 46,
+   "notes": "The Cinematic hall grows up: music stands with reading lights, drumsticks and mallets that strike, violins on the shoulder, full-size harps, fresh bows after rests, section cuts like soloist cuts, chairs that keep their spacing around the golden note, and room lights that dim once, deeper.",
+   "news": [
+    "Every seated player has a music stand with pages and a little reading light. A Stands switch shows or hides them.",
+    "Drums, cymbals, chimes and the xylophone family show their sticks and mallets, traveling to each head and coming down through the hit.",
+    "Violins and violas sit on the player's left shoulder, and harps stand full-size at their players' knees.",
+    "After a rest the bow takes a fresh downstroke, traveling back while there is time, the way the trombone slide does.",
+    "Chairs keep their spacing around the golden note instead of bunching up, and the left group sits closer as one.",
+    "The camera cuts to a section entrance the way it cuts to a soloist: just before it when the shot has held, just after it otherwise.",
+    "The room dims once for the first piece, twice as deeply, and later pieces of the set start dimmed."
+   ],
+   "code": {
+    "file": "80chairs-code-1.13.0.zip",
+    "size": 15326754,
+    "sha256": "34fc99dd62036c0971f5f067cee740d702638669e9dc0bec96c570184b88d818"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.13.0-Linux.zip",
+     "size": 149801136,
+     "sha256": "91bd3c23b3e2eeb4c5394835780535bfb5a2ed6d923a982a109185a477fbc3d7"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.13.0-Mac-Apple-chip.zip",
+     "size": 146744906,
+     "sha256": "f0295d8bfb2ce9f41a32db42aef726fad3ac785ba9dd0fb3ecaabd696fcdcaa7"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.13.0-Mac-Intel-chip.zip",
+     "size": 150867199,
+     "sha256": "00808d4fa6877e4b80c27583f847185d1c67da4a14af6d185073bae756835f88"
+    },
+    "Windows": {
+     "file": "80Chairs-1.13.0-Windows.zip",
+     "size": 173814607,
+     "sha256": "289da44da36fc21eb47b97642df4f41bf0b041bb823963d4be612aed8acb8c27"
+    }
+   }
+  },
+  {
    "version": "1.12.0",
    "date": "2026-12-29",
    "needs": 46,
