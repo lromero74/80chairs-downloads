@@ -2,6 +2,43 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.13.3",
+   "date": "2026-12-31",
+   "needs": 46,
+   "notes": "Resume a saved set without repeating the opening warmup. Stop a pending start and try Play again immediately.",
+   "news": [
+    "Resume skips the opening warmup when you return to a saved set. You can stop a pending start and press Play again immediately.",
+    "On iPhone, the player saves a short local diagnostic after a playback restart, a memory warning or a long wait to start. It leaves out titles and score content."
+   ],
+   "code": {
+    "file": "80chairs-code-1.13.3.zip",
+    "size": 15337066,
+    "sha256": "cc0617d07b69183a7906bad1a408fb8e63607f1931a3addb6f92f16c1c65c063"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.13.3-Linux.zip",
+     "size": 149813525,
+     "sha256": "5937e7e673d927e276218e50fbe8291648939937db2e100d0369cee503eff3a2"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.13.3-Mac-Apple-chip.zip",
+     "size": 145565129,
+     "sha256": "fe700b98519c8d104668cdcc37b93643ad23fab4a075c650556fd5a4927d69d6"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.13.3-Mac-Intel-chip.zip",
+     "size": 152685475,
+     "sha256": "e8235339cd2b1dd6a56e2ced9ced0394612174c213abf1441a1a5f778fc89451"
+    },
+    "Windows": {
+     "file": "80Chairs-1.13.3-Windows.zip",
+     "size": 173826996,
+     "sha256": "99f174ddc35e35ab3e18d695159115ca002f98abb088d1ca004b56b6f013ad92"
+    }
+   }
+  },
+  {
    "version": "1.13.2",
    "date": "2026-12-31",
    "needs": 46,
