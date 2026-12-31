@@ -2,6 +2,45 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.13.1",
+   "date": "2026-12-30",
+   "needs": 46,
+   "notes": "Cinematic percussion lands on the beat, keeps its hands consistent after seeking, and gives bows and slides room to move. Each performance gets its own auditorium lighting fade.",
+   "news": [
+    "In Cinematic, the felt heads strike the concert bass drum and tam-tam, and mallets bounce above the bars during rolls.",
+    "Fast snare strikes land on the beat. Scrub back and the same hand takes the same note.",
+    "Each new performance gets its own lighting fade. The auditorium stays dim between pieces in a set.",
+    "Music stands leave room for violin bows and trombone slides. The portrait camera follows distant sections again."
+   ],
+   "code": {
+    "file": "80chairs-code-1.13.1.zip",
+    "size": 15336116,
+    "sha256": "17d8c5b5a2bcf261a18d51a866fc0ea9b9e14d3995ee0af1020c96b532509f92"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.13.1-Linux.zip",
+     "size": 149812575,
+     "sha256": "47e2f57db7459049cef771dd3df71accb5c6c9885abaff9fe4fba9a5e828bdbc"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.13.1-Mac-Apple-chip.zip",
+     "size": 145564174,
+     "sha256": "001e8f523e28708ee384d59b702918c966428e197c7bd1bf4817d65329c99df1"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.13.1-Mac-Intel-chip.zip",
+     "size": 152684523,
+     "sha256": "d48c447efc319b1b3b379543e9ed090ed09dc6bd90fb16b92fc452c97c7c4664"
+    },
+    "Windows": {
+     "file": "80Chairs-1.13.1-Windows.zip",
+     "size": 173826046,
+     "sha256": "34616b4068572c11d8bbd50ac3b1329f7122c261e2b6fc4f511e93b1c3f579fa"
+    }
+   }
+  },
+  {
    "version": "1.13.0",
    "date": "2026-12-30",
    "needs": 46,
