@@ -2,6 +2,45 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.13.2",
+   "date": "2026-12-31",
+   "needs": 46,
+   "notes": "This update reduces unnecessary audio work when stopping a warmup or moving between pieces. It also improves cache accounting and reduces per-frame work in the hall.",
+   "news": [
+    "Stopping a warmup cancels the remaining audio reads for that window.",
+    "When a new piece takes over, the old one releases its audio cache while its last sounds fade.",
+    "The hall does less work each frame to follow mute and solo changes.",
+    "The browser player counts replacement recordings correctly when managing its cache."
+   ],
+   "code": {
+    "file": "80chairs-code-1.13.2.zip",
+    "size": 15336596,
+    "sha256": "f0124817453c6288f38364b45d7c730e9344aec44e463a701bc0810951b8f391"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.13.2-Linux.zip",
+     "size": 149813055,
+     "sha256": "bd9383755f614e90827dee3040522d84af6c21ea858df447ea657b13fba43e94"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.13.2-Mac-Apple-chip.zip",
+     "size": 145564652,
+     "sha256": "bb9b4e7b7ef5ab6040823ebf8ba4bfa5c7b3713e2d152f6c8a91129d21281538"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.13.2-Mac-Intel-chip.zip",
+     "size": 152684999,
+     "sha256": "19697ac48cb13f455cf1a4f4a355b0e075f07f4f9418c2608c8f6357d61abe66"
+    },
+    "Windows": {
+     "file": "80Chairs-1.13.2-Windows.zip",
+     "size": 173826527,
+     "sha256": "7ad09ccc810a176ce1ba8f312893be10e7fd38cbeb2f652f2c37a861a3eb4862"
+    }
+   }
+  },
+  {
    "version": "1.13.1",
    "date": "2026-12-30",
    "needs": 46,
