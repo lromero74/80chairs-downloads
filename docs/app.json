@@ -2,6 +2,42 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.13.6",
+   "date": "2027-01-01",
+   "needs": 46,
+   "notes": "Prepare long instrument passages faster on supported devices. More detailed local diagnostics for stalled starts on iPhone.",
+   "news": [
+    "Long string passages can prepare faster on compatible devices. On iPhone, the player can release memory between instruments and keeps more detail on the device about stalled starts."
+   ],
+   "code": {
+    "file": "80chairs-code-1.13.6.zip",
+    "size": 15343243,
+    "sha256": "6f11ba71a34da3152a8835c7c176b21fbf0a9da1c18a2a3a9aae727dd3ccd7ae"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.13.6-Linux.zip",
+     "size": 149819702,
+     "sha256": "e077e7b1921de86ad7ec42e937eb2186b7ba54142ecde0dd7a96545f65c1369f"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.13.6-Mac-Apple-chip.zip",
+     "size": 145571283,
+     "sha256": "e0b0a047c1cc666135ff01e4e1faa9d32889c66079f04abbb622ba3bc59819eb"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.13.6-Mac-Intel-chip.zip",
+     "size": 152691639,
+     "sha256": "5a31fb569b7c93bcc90b421d05ca9bbdeccd280b949be09ef2ffea5410e38875"
+    },
+    "Windows": {
+     "file": "80Chairs-1.13.6-Windows.zip",
+     "size": 173833174,
+     "sha256": "eb50da9c4a0921c4ae804a44b1187af461936f304c8b95ea6666586ddbdbdcca"
+    }
+   }
+  },
+  {
    "version": "1.13.5",
    "date": "2026-12-31",
    "needs": 46,
