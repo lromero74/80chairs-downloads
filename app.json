@@ -2,6 +2,42 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.13.5",
+   "date": "2026-12-31",
+   "needs": 46,
+   "notes": "Long phrases use less temporary memory during preparation. Switching scores releases old audio buffers sooner.",
+   "news": [
+    "Long phrases use less temporary memory during instrument preparation. Switching scores releases the old playback buffers sooner."
+   ],
+   "code": {
+    "file": "80chairs-code-1.13.5.zip",
+    "size": 15341292,
+    "sha256": "c979898520c27cb8406046f5fe335fe1276553c6e0b18fa4c9aedbe44db8e84b"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.13.5-Linux.zip",
+     "size": 149817752,
+     "sha256": "7f60917f8809f1e98c1b238162e64681c12ca6f795af89d202bb878e53135e43"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.13.5-Mac-Apple-chip.zip",
+     "size": 145569339,
+     "sha256": "459e98dfa4ca2fa73ea227069c5259ecaf4927e8dd1cceb35205e42727eca87d"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.13.5-Mac-Intel-chip.zip",
+     "size": 152689695,
+     "sha256": "afbafca6462769b2887eae9b39b9e4fa6650284a0f67299ca27fe61dd8ba2808"
+    },
+    "Windows": {
+     "file": "80Chairs-1.13.5-Windows.zip",
+     "size": 173831224,
+     "sha256": "8edd68f0cd0a860324aa2dcde46356ec5b8dd805c1cfc07a8cbc1f5e6b5c530c"
+    }
+   }
+  },
+  {
    "version": "1.13.4",
    "date": "2026-12-31",
    "needs": 46,
