@@ -2,6 +2,42 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.13.7",
+   "date": "2027-01-01",
+   "needs": 46,
+   "notes": "Less temporary memory for long notes and less wasted preparation after skipping through a set. The cinematic house lights fade over four seconds and the orchestra waits two more seconds before the downbeat.",
+   "news": [
+    "Skipping through a set clears queued work for pieces you left behind. Preparing long notes uses less temporary memory. In cinema, the house lights fade gently and the orchestra waits two seconds before entering."
+   ],
+   "code": {
+    "file": "80chairs-code-1.13.7.zip",
+    "size": 15345011,
+    "sha256": "15476cb64a448e32bf6a250d519f39969577832310c467f007538890e61f8bcf"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.13.7-Linux.zip",
+     "size": 149821470,
+     "sha256": "9a2dc2a3174d9a158a5bfef1b408cbf6e636a78e83ce15cbaffc25039be3ac6b"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.13.7-Mac-Apple-chip.zip",
+     "size": 145573062,
+     "sha256": "4c76c0fe09f004f492f217cc6685a9c31c44cb6a85b9cd4ca279a5cce86ceb23"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.13.7-Mac-Intel-chip.zip",
+     "size": 152693413,
+     "sha256": "46fc2785a70352130778dcc8082597f17545b5e13ebafebc0e0e0a9e7c593d7a"
+    },
+    "Windows": {
+     "file": "80Chairs-1.13.7-Windows.zip",
+     "size": 173834942,
+     "sha256": "d400c6f73df995025f85bebb91fd2e4bcae7c612cbe301c366ec03371f8e937c"
+    }
+   }
+  },
+  {
    "version": "1.13.6",
    "date": "2027-01-01",
    "needs": 46,

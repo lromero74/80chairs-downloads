@@ -67,3 +67,10 @@ footer{background:var(--deep)}.bye{margin-bottom:44px}.bye p{font-size:19px}foot
 @media(max-height:560px) and (min-width:600px){.hall section{align-items:flex-start;padding-top:76px}h1{font-size:34px}.hall section>div{width:46%}}
 .credits{padding:clamp(110px,13vw,170px) var(--pad) clamp(64px,8vw,120px)}.credits section{margin-top:clamp(48px,6vw,80px)}.credits h2{font-size:clamp(26px,2.8vw,36px)}.credits ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:28px clamp(24px,4vw,56px);margin-top:28px}.credits li p{margin-top:4px;overflow-wrap:anywhere}.credits h3{font-size:18px;overflow-wrap:anywhere}.credits summary{cursor:pointer;padding:10px 0;font-weight:500}.credits details{margin-top:12px}.credits details p{margin-top:0;max-width:90ch;overflow-wrap:anywhere}
 .mail{font-weight:600;overflow-wrap:anywhere}
+
+.concert{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:clamp(24px,4vw,56px);margin:0 0 52px}
+.concert img{width:100%;height:auto;border-radius:14px}
+.concert h3{font-size:clamp(28px,3vw,40px)}
+.concert p{margin-top:12px;color:#e4e6ff}
+.concert .button{margin-top:20px}
+@media(max-width:820px){.concert{grid-template-columns:1fr}}
