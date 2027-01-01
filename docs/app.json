@@ -2,6 +2,42 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.13.4",
+   "date": "2026-12-31",
+   "needs": 46,
+   "notes": "Cinematic now uses your score to choose closer moving shots for bowed strings, trombones, cymbals and harps.",
+   "news": [
+    "With instruments showing in Cinematic, the camera can move closer to a row of bows, follow a trombone slide, anticipate a cymbal clash or look across a harp run. The music guides these shots in your own scores too."
+   ],
+   "code": {
+    "file": "80chairs-code-1.13.4.zip",
+    "size": 15339177,
+    "sha256": "1e8c617996c99b10392547aa30bf019373ce12598a820624075fa1b6b605dce2"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.13.4-Linux.zip",
+     "size": 149815636,
+     "sha256": "b45a3ca53e68ed2e8ac8c9b8a2abb7627dce7ee9ffbc1ce6dd80fa06a8674108"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.13.4-Mac-Apple-chip.zip",
+     "size": 145567226,
+     "sha256": "74d64a8dbce9da82d96028a3d70e33f493b6b16ae55e84918c2f69a3e80890fa"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.13.4-Mac-Intel-chip.zip",
+     "size": 152687581,
+     "sha256": "400e11b7db1f69fccf26618356e05d29126f0a856624c7d1561afcf71f17ecc9"
+    },
+    "Windows": {
+     "file": "80Chairs-1.13.4-Windows.zip",
+     "size": 173829108,
+     "sha256": "c0c701ffb7cb6b7e351ec01703a952d3afef130557029290ac28203194f4c76d"
+    }
+   }
+  },
+  {
    "version": "1.13.3",
    "date": "2026-12-31",
    "needs": 46,
