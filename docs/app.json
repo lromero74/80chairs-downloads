@@ -2,6 +2,43 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.13.8",
+   "date": "2027-01-02",
+   "needs": 46,
+   "notes": "Smaller iPhone warmup jobs for long passages, priority for the current piece, better local restart diagnostics and clearer score editing.",
+   "news": [
+    "On iPhone, long passages warm up in smaller sections to reduce memory use and unexpected restarts. The piece you choose goes first. Local diagnostics record how a long wait ends.",
+    "In the score editor, tempo marks and directions make room for high notes. The dotted-note button fits narrower windows."
+   ],
+   "code": {
+    "file": "80chairs-code-1.13.8.zip",
+    "size": 15346140,
+    "sha256": "0cefd4dadba2c16e124e9aa592fabcf4d60e6b16307e0196b9ca7a22457290c4"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.13.8-Linux.zip",
+     "size": 149822599,
+     "sha256": "e786899334af67488594b1c5a76930cda1d97f31add416aff37b0cc13a1aa5ee"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.13.8-Mac-Apple-chip.zip",
+     "size": 145574185,
+     "sha256": "f0fa82c4f4688f02d3596e7f35707a8f159d6c2c9fda593d78fe8afa9dcfa68d"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.13.8-Mac-Intel-chip.zip",
+     "size": 152694540,
+     "sha256": "59b9119b043c410c4d489a1c627aa6343e5e09bf42246c57a053f818d7bafe19"
+    },
+    "Windows": {
+     "file": "80Chairs-1.13.8-Windows.zip",
+     "size": 173836071,
+     "sha256": "dcacfac5fd92100aad285099b52f9769dfc5f52589999d4e6c908b85cac0b5d3"
+    }
+   }
+  },
+  {
    "version": "1.13.7",
    "date": "2027-01-01",
    "needs": 46,
