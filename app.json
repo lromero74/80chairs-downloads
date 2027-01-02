@@ -2,6 +2,43 @@
  "format": 1,
  "versions": [
   {
+   "version": "1.13.9",
+   "date": "2027-01-02",
+   "needs": 46,
+   "notes": "Restores full instrument sound on iPhone and improves room changes during playback.",
+   "news": [
+    "Restores the full sound of the orchestra on iPhone. A problem saving longer pieces could make them play with simpler sounds even at normal speed.",
+    "On iPhone, changing rooms fades out the previous room and continues from your place. Switching to or from the scoring stage keeps long passages in smaller sections while they warm up."
+   ],
+   "code": {
+    "file": "80chairs-code-1.13.9.zip",
+    "size": 15346746,
+    "sha256": "20d206c85cc236caff9a5cbe3e40cf1416ab151455a481c8b97704fa0d8fab2f"
+   },
+   "whole": {
+    "Linux": {
+     "file": "80Chairs-1.13.9-Linux.zip",
+     "size": 149823205,
+     "sha256": "47d36ac18837cda91124e65e4420a799954a163346bfa47a12123460ce6bcc03"
+    },
+    "Mac-Apple-chip": {
+     "file": "80Chairs-1.13.9-Mac-Apple-chip.zip",
+     "size": 145574782,
+     "sha256": "f3ec73e139f8291fbdf0501a2d632426787de9da21347827d6fbf3c542c8d2b9"
+    },
+    "Mac-Intel-chip": {
+     "file": "80Chairs-1.13.9-Mac-Intel-chip.zip",
+     "size": 152695139,
+     "sha256": "5d36078b9d6ed2365c514c8ef3ee1dcb8635906b95940012dda8273cd8ad257d"
+    },
+    "Windows": {
+     "file": "80Chairs-1.13.9-Windows.zip",
+     "size": 173836676,
+     "sha256": "918f9a7055bb1c98f8dd7c5c50a6d919ef50770c1145dd76900371816d41ac05"
+    }
+   }
+  },
+  {
    "version": "1.13.8",
    "date": "2027-01-02",
    "needs": 46,
