@@ -3,25 +3,21 @@
  "samples": [
   {
    "id": "new-year-new-orbit",
-   "version": 1,
+   "version": 2,
    "date": "2027-01-01",
-   "news": "Five movements to welcome 2027.",
+   "news": "A newly composed hour-long concert in 20 movements and four acts. At midnight, a single bell rings before the full orchestra enters.",
    "title": "New Year, New Orbit",
-   "by": "A 2027 New Year’s concert in five movements",
+   "by": "A New Year’s concert in four acts · 2027",
    "copyright": "© 2027 Louis Romero d/b/a Romero Tech Solutions. All rights reserved. Applies only to qualifying original human contributions.",
-   "length": 215.7,
-   "file": "new-year-new-orbit-v1.score",
-   "size": 963726,
-   "sha256": "a20bb5f6ec14dbd7131e0655b3ddd7a132335652c629b6b92aa055f3195f5403",
+   "length": 3601.3,
+   "file": "new-year-new-orbit-v2.score",
+   "size": 1432609,
+   "sha256": "6e44d8671bd79d6e68daf3c1d0a4dab308211283fb200a6955381e9ff9560f54",
    "program": {
-    "text": [
-     "The old year has one question left. A flute asks it, the garden clock ticks faster, and a cello makes the last minute stretch.",
-     "At midnight, listen for one bell. The orchestra holds its breath before the windows light up. By morning the question has a different shape."
-    ],
     "pictures": [
      {
       "caption": "Midnight above the concert hall",
-      "file": "new-year-new-orbit-v1-1.jpg",
+      "file": "new-year-new-orbit-v2-1.jpg",
       "size": 703580,
       "sha256": "031100d375e9307ca7b209cb12b29262bbe6104e6fd2b6ea6d88085fc4544521"
      }
@@ -32,20 +28,31 @@
       "Louis Romero"
      ],
      [
-      "Composition and orchestration",
-      "ChatGPT and Muse"
+      "Original composition and orchestration",
+      "ChatGPT"
      ],
      [
       "Cover illustration",
       "OpenAI image generation"
-     ],
-     [
-      "Presented by",
-      "Romero Tech Solutions"
      ]
+    ],
+    "text": [
+     "One window stays lit. From somewhere inside comes a little question, two quick notes and a leap. By the time the street fills up, strangers are answering each other across the square.",
+     "In Borrowed Seconds the dancers keep stealing time from each other. Listen for the moment the floor gets away from them.",
+     "An empty place at the table. Children drawing clouds with their breath. At midnight a single bell rings. The orchestra has been waiting all evening to finish the sentence.",
+     "On the way home, a cello remembers the dance. As morning comes through the east windows, there is one last question for the clarinet."
     ]
    },
-   "older": []
+   "older": [
+    {
+     "version": 1,
+     "date": "2027-01-01",
+     "news": "Five movements to welcome 2027.",
+     "file": "new-year-new-orbit-v1.score",
+     "size": 963726,
+     "sha256": "a20bb5f6ec14dbd7131e0655b3ddd7a132335652c629b6b92aa055f3195f5403"
+    }
+   ]
   },
   {
    "id": "the-moon-has-the-hiccups",
